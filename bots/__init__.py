@@ -1,0 +1,1 @@
+"""Idea Hunter Bot modules."""

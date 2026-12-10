@@ -1,4 +1,4 @@
-"""SQLite persistence layer with deduplication for raw signals and analyzed ideas."""
+"""SQLite persistence layer with deduplication and Blue Ocean Play Store competition verification."""
 
 from __future__ import annotations
 
@@ -68,6 +68,8 @@ class IdeaStore:
                 tech_stack TEXT NOT NULL DEFAULT '',
                 aso_seo_keywords_json TEXT NOT NULL DEFAULT '[]',
                 risks TEXT NOT NULL DEFAULT '',
+                competition_level TEXT NOT NULL DEFAULT 'Chưa kiểm chứng',
+                competition_proof TEXT NOT NULL DEFAULT '',
                 score_total INTEGER NOT NULL DEFAULT 0,
                 score_pain INTEGER NOT NULL DEFAULT 0,
                 score_money INTEGER NOT NULL DEFAULT 0,
@@ -93,10 +95,16 @@ class IdeaStore:
             CREATE INDEX IF NOT EXISTS idx_ideas_score ON analyzed_ideas(score_total DESC, created_at DESC);
             """
         )
+        # Auto-migrate older v1 DBs if columns don't exist yet
+        cur.execute("PRAGMA table_info(analyzed_ideas)")
+        cols = {row["name"] for row in cur.fetchall()}
+        if "competition_level" not in cols:
+            cur.execute("ALTER TABLE analyzed_ideas ADD COLUMN competition_level TEXT NOT NULL DEFAULT 'Chưa kiểm chứng'")
+        if "competition_proof" not in cols:
+            cur.execute("ALTER TABLE analyzed_ideas ADD COLUMN competition_proof TEXT NOT NULL DEFAULT ''")
         self.conn.commit()
 
     def upsert_signals(self, signals: list[dict[str, Any]]) -> tuple[int, int]:
-        """Insert new signals or refresh engagement/metadata without re-triggering already analyzed ones."""
         cur = self.conn.cursor()
         now = utc_now_iso()
         total = len(signals)
@@ -161,11 +169,14 @@ class IdeaStore:
             SELECT * FROM raw_signals
             WHERE analyzed = 0
             ORDER BY
-                CASE platform_hint
-                    WHEN 'iOS->Android Port' THEN 1
-                    WHEN 'Android' THEN 2
-                    WHEN 'Android + Web' THEN 3
-                    ELSE 4
+                CASE signal_type
+                    WHEN 'ios_strictly_missing_android' THEN 1
+                    WHEN 'abandoned_goldmine' THEN 2
+                    WHEN 'reddit_missing_app_request' THEN 3
+                    WHEN 'reddit_automation_hack' THEN 4
+                    WHEN 'low_competition_niche' THEN 5
+                    WHEN 'github_wrapper_candidate' THEN 6
+                    ELSE 7
                 END ASC,
                 engagement_score DESC,
                 collected_at DESC
@@ -213,6 +224,7 @@ class IdeaStore:
                     pain_summary, customer_quotes_json, clone_strategy,
                     mvp_features_json, monetization_model, tech_stack,
                     aso_seo_keywords_json, risks,
+                    competition_level, competition_proof,
                     score_total, score_pain, score_money, score_mvp,
                     score_competition, score_clone, created_at, updated_at
                 ) VALUES (
@@ -220,6 +232,7 @@ class IdeaStore:
                     ?, ?, ?, ?,
                     ?, ?, ?,
                     ?, ?, ?,
+                    ?, ?,
                     ?, ?,
                     ?, ?, ?, ?,
                     ?, ?, ?, ?
@@ -234,7 +247,10 @@ class IdeaStore:
                     tech_stack = excluded.tech_stack,
                     aso_seo_keywords_json = excluded.aso_seo_keywords_json,
                     risks = excluded.risks,
-                    score_total = MAX(analyzed_ideas.score_total, excluded.score_total),
+                    competition_level = excluded.competition_level,
+                    competition_proof = excluded.competition_proof,
+                    score_total = excluded.score_total,
+                    score_competition = excluded.score_competition,
                     updated_at = excluded.updated_at
                 """,
                 (
@@ -242,7 +258,7 @@ class IdeaStore:
                     title[:160],
                     (idea.get("tagline") or "")[:240],
                     idea.get("platform", "Android App"),
-                    idea.get("opportunity_type", "Clone & Improve"),
+                    idea.get("opportunity_type", "Ngách Siêu Hẹp"),
                     idea.get("market", "Global + VN"),
                     idea.get("source_bot", "store_clone_bot"),
                     idea.get("source_name", ""),
@@ -256,6 +272,8 @@ class IdeaStore:
                     idea.get("tech_stack", ""),
                     json.dumps(idea.get("aso_seo_keywords", []), ensure_ascii=False),
                     idea.get("risks", ""),
+                    idea.get("competition_level", "Chưa kiểm chứng"),
+                    idea.get("competition_proof", ""),
                     int(idea.get("score_total", 70)),
                     int(idea.get("score_pain", 14)),
                     int(idea.get("score_money", 14)),

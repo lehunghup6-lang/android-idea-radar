@@ -1,4 +1,4 @@
-"""Bot 4: DemandRadarBot — Google Autocomplete (US + VN) ASO/SEO demand clusters and Google Trends spikes."""
+"""Bot 4 (v2 Blue Ocean): Missing-App & Hyper-Niche Google Autocomplete (US + VN) + Google Trends."""
 
 from __future__ import annotations
 
@@ -14,16 +14,22 @@ from config import AUTOCOMPLETE_SEEDS, TRENDS_FEEDS, USER_AGENT
 
 HEADERS = {"User-Agent": USER_AGENT}
 
-# Rotating modifiers to discover fresh long-tail utility searches every day
-MODIFIERS_EN = ["pdf", "photo", "money", "notes", "music", "work", "sleep", "habit", "video", "file", "budget", "timer"]
-MODIFIERS_VN = ["tính", "quản lý", "chỉnh ảnh", "ghi chú", "lịch", "đếm", "học", "ngủ", "tiền", "tài liệu", "chấm công", "video"]
+# Niche/trade/automation modifiers rather than red-ocean generics
+MODIFIERS_EN = [
+    "track ", "calculate ", "log ", "remind ", "convert ", "count ",
+    "fish", "plant", "pet", "wood", "car", "shift", "rent", "garden",
+]
+MODIFIERS_VN = [
+    "thợ ", "chủ quán ", "phòng trọ ", "tính tiền ", "xe máy ", "cây cảnh ",
+    "thú cưng ", "nông ", "xây dựng ", "lịch trực ", "chụp ảnh thẻ ", "đọc tiền ",
+]
 
 TECH_TREND_KEYWORDS = {
     "app", "android", "iphone", "ios", "ai", "tool", "calculator", "converter",
-    "scanner", "tracker", "download", "video", "photo", "pdf", "editor", "game",
-    "vpn", "wifi", "calendar", "weather", "tax", "budget", "fitness", "sleep",
-    "ứng dụng", "phần mềm", "tải", "công cụ", "lịch", "tính", "chuyển đổi",
-    "ghép ảnh", "video", "học", "tra cứu", "giá vàng", "tỷ giá", "lãi suất",
+    "scanner", "tracker", "download", "video", "photo", "pdf", "editor",
+    "calendar", "tax", "budget", "fitness", "sleep", "pickleball",
+    "ứng dụng", "phần mềm", "công cụ", "lịch", "tính", "chuyển đổi",
+    "tra cứu", "giá vàng", "tỷ giá", "lãi suất", "tiền điện", "bảo hiểm",
 }
 
 
@@ -41,7 +47,7 @@ def _fetch_suggestions(query: str, lang: str) -> list[str]:
 
 
 def scan_autocomplete_demand(modifiers_per_seed: int = 2) -> list[dict[str, Any]]:
-    """Query Google Autocomplete for US & VN Android/Web utility search intent clusters."""
+    """Query Google Autocomplete for US & VN unmet-need and trade/hobbyist utility searches."""
     signals: list[dict[str, Any]] = []
     day_idx = datetime.datetime.now(datetime.timezone.utc).timetuple().tm_yday
 
@@ -49,7 +55,6 @@ def scan_autocomplete_demand(modifiers_per_seed: int = 2) -> list[dict[str, Any]
         mods = MODIFIERS_VN if lang == "vi" else MODIFIERS_EN
         collected: list[str] = []
 
-        # Base seed query + daily rotating modifiers
         queries = [seed]
         for i in range(modifiers_per_seed):
             mod = mods[(day_idx + i) % len(mods)]
@@ -63,30 +68,31 @@ def scan_autocomplete_demand(modifiers_per_seed: int = 2) -> list[dict[str, Any]
                         collected.append(s)
             except Exception as e:
                 print(f"[demand_radar_bot] Suggest '{q}' error: {e}")
-            time.sleep(0.25)
+            time.sleep(0.22)
 
         if not collected:
             continue
 
         platform = (
-            "WebApp"
+            "WebApp / PWA"
             if any(k in seed.lower() for k in ("online tool", "web công cụ"))
             else "Android"
         )
         signals.append(
             {
                 "source_bot": "demand_radar_bot",
-                "source_name": f"Google Autocomplete ({market})",
+                "source_name": f"Google Unmet Demand ({market})",
                 "signal_type": "search_demand_cluster",
                 "market": market,
                 "platform_hint": platform,
-                "title": f"[Search Demand {market}] Cụm từ khóa: '{seed.strip()}' ({len(collected)} gợi ý)",
+                "title": f"[Nhu cầu tìm kiếm {market}] '{seed.strip()}' ({len(collected)} cụm từ thật)",
                 "summary": (
-                    f"Người dùng {market} đang tìm kiếm thực tế trên Google quanh cụm '{seed.strip()}': "
-                    + " | ".join(collected[:18])
+                    f"Người dùng {market} đang tìm trên Google quanh cụm '{seed.strip()}' "
+                    "(ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): "
+                    + " | ".join(collected[:20])
                 ),
                 "url": f"https://www.google.com/search?q={quote_plus(seed.strip())}",
-                "engagement_score": 76.0 if market == "US" else 74.0,
+                "engagement_score": 78.0 if market == "VN" else 76.0,
                 "metadata": {
                     "seed": seed,
                     "lang": lang,
@@ -98,7 +104,6 @@ def scan_autocomplete_demand(modifiers_per_seed: int = 2) -> list[dict[str, Any]
 
 
 def scan_google_trends_rss() -> list[dict[str, Any]]:
-    """Fetch Google Trends Daily RSS (US + VN) and capture tech/utility/app-adjacent breakout topics."""
     signals: list[dict[str, Any]] = []
     for market, url in TRENDS_FEEDS:
         try:
@@ -111,22 +116,16 @@ def scan_google_trends_rss() -> list[dict[str, Any]]:
             continue
 
         matched_trends: list[str] = []
-        all_trends: list[str] = []
-        for item in items[:20]:
+        for item in items[:25]:
             title = (item.findtext("title") or "").strip()
             traffic = ""
             for child in item:
                 if child.tag.endswith("approx_traffic"):
                     traffic = (child.text or "").strip()
-            if not title:
-                continue
-            entry_str = f"{title} ({traffic})" if traffic else title
-            all_trends.append(entry_str)
-            if any(kw in title.lower() for kw in TECH_TREND_KEYWORDS):
-                matched_trends.append(entry_str)
+            if title and any(kw in title.lower() for kw in TECH_TREND_KEYWORDS):
+                matched_trends.append(f"{title} ({traffic})" if traffic else title)
 
-        chosen = matched_trends if matched_trends else all_trends[:8]
-        if chosen:
+        if matched_trends:
             signals.append(
                 {
                     "source_bot": "demand_radar_bot",
@@ -134,27 +133,20 @@ def scan_google_trends_rss() -> list[dict[str, Any]]:
                     "signal_type": "trends_spike",
                     "market": market,
                     "platform_hint": "Android + Web",
-                    "title": f"[Google Trends {market}] Xu hướng tìm kiếm nổi bật hôm nay",
-                    "summary": (
-                        f"Từ khóa đang tăng vọt trên Google Trends {market} "
-                        f"(có thể đánh ngách app ăn trend / tool tra cứu nhanh): "
-                        + " | ".join(chosen[:12])
-                    ),
+                    "title": f"[Google Trends Tech/Utility {market}] Từ khóa tăng vọt hôm nay",
+                    "summary": "Xu hướng tìm kiếm công cụ/tiện ích đang tăng mạnh: " + " | ".join(matched_trends[:12]),
                     "url": f"https://trends.google.com/trending?geo={market}",
-                    "engagement_score": 70.0 if matched_trends else 58.0,
-                    "metadata": {
-                        "matched_tech_trends": matched_trends,
-                        "top_trends": all_trends[:12],
-                    },
+                    "engagement_score": 72.0,
+                    "metadata": {"matched_tech_trends": matched_trends},
                 }
             )
     return signals
 
 
 def run(full: bool = False) -> list[dict[str, Any]]:
-    print("-> [Bot 4: demand_radar_bot] Scanning Google Autocomplete (US+VN) & Google Trends...")
+    print("-> [Bot 4 v2: demand_radar_bot] Scanning Unmet-Need Autocomplete (US+VN) & Tech Trends...")
     signals: list[dict[str, Any]] = []
     signals.extend(scan_autocomplete_demand(modifiers_per_seed=3 if full else 2))
     signals.extend(scan_google_trends_rss())
-    print(f"   [demand_radar_bot] Collected {len(signals)} raw signals.")
+    print(f"   [demand_radar_bot] Collected {len(signals)} demand signals.")
     return signals

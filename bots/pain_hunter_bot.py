@@ -1,4 +1,4 @@
-"""Bot 2: PainHunterBot — Mines real user pain points & app requests from Reddit (Arctic Shift + Pullpush) and Hacker News."""
+"""Bot 2 (v2 Blue Ocean): Mines Unmet App Requests (r/SomebodyMakeThis, r/AppIdeas, strict r/androidapps [Request]), Automation Workarounds (r/tasker, r/automateuser, r/shortcuts), and Ask HN."""
 
 from __future__ import annotations
 
@@ -8,9 +8,16 @@ from typing import Any
 
 import requests
 
-from config import HN_SEARCH_QUERIES, PAIN_INTENT_PATTERNS, REDDIT_SUBREDDITS, USER_AGENT
+from config import (
+    HN_SEARCH_QUERIES,
+    PAIN_INTENT_PATTERNS,
+    REDDIT_SUBREDDITS,
+    SELF_PROMO_PHRASES,
+    STRICT_REQUEST_PHRASES,
+    USER_AGENT,
+)
 
-HEADERS = {"User-Agent": "python:android-webapp-idea-radar:v1.0"}
+HEADERS = {"User-Agent": "python:android-webapp-idea-radar:v2.0"}
 
 
 def _score_pain_text(title: str, body: str) -> tuple[int, list[str]]:
@@ -18,15 +25,20 @@ def _score_pain_text(title: str, body: str) -> tuple[int, list[str]]:
     hits = [pat for pat in PAIN_INTENT_PATTERNS if pat in blob]
     bonus = 0
     if "?" in title:
-        bonus += 8
-    if any(k in blob for k in ("android", "play store", "apk", "mobile app", "offline")):
+        bonus += 10
+    if any(k in blob for k in ("android", "play store", "apk", "mobile app", "offline", "tasker", "shortcut")):
         bonus += 15
-    if any(k in blob for k in ("willing to pay", "would pay", "no subscription", "one-time", "alternative to")):
-        bonus += 18
+    if any(k in blob for k in ("willing to pay", "would pay", "no subscription", "one-time", "doesn't exist", "why is there no")):
+        bonus += 22
     return len(hits) * 8 + bonus, hits[:6]
 
 
-def _fetch_reddit_arctic_shift(subreddit: str, after_ts: int, limit: int = 25) -> tuple[bool, list[dict[str, Any]]]:
+def _is_self_promo(title: str, body: str) -> bool:
+    low = f"{title} {body[:200]}".lower()
+    return any(p in low for p in SELF_PROMO_PHRASES)
+
+
+def _fetch_reddit_arctic_shift(subreddit: str, after_ts: int, limit: int = 35) -> tuple[bool, list[dict[str, Any]]]:
     url = "https://arctic-shift.photon-reddit.com/api/posts/search"
     params = {
         "subreddit": subreddit,
@@ -34,7 +46,7 @@ def _fetch_reddit_arctic_shift(subreddit: str, after_ts: int, limit: int = 25) -
         "limit": str(limit),
         "sort": "desc",
     }
-    resp = requests.get(url, params=params, headers=HEADERS, timeout=8)
+    resp = requests.get(url, params=params, headers=HEADERS, timeout=9)
     if resp.status_code == 200:
         data = resp.json().get("data")
         if isinstance(data, list):
@@ -42,7 +54,7 @@ def _fetch_reddit_arctic_shift(subreddit: str, after_ts: int, limit: int = 25) -
     return False, []
 
 
-def _fetch_reddit_pullpush(subreddit: str, after_ts: int, limit: int = 20) -> list[dict[str, Any]]:
+def _fetch_reddit_pullpush(subreddit: str, after_ts: int, limit: int = 25) -> list[dict[str, Any]]:
     url = "https://api.pullpush.io/reddit/search/submission/"
     params = {
         "subreddit": subreddit,
@@ -57,17 +69,17 @@ def _fetch_reddit_pullpush(subreddit: str, after_ts: int, limit: int = 20) -> li
     return []
 
 
-def scan_reddit_pain_points(days_back: int = 10, max_per_sub: int = 5) -> list[dict[str, Any]]:
+def scan_reddit_blue_ocean(days_back: int = 14, max_per_sub: int = 5) -> list[dict[str, Any]]:
     signals: list[dict[str, Any]] = []
     after_ts = int(
         (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days_back)).timestamp()
     )
 
-    for sub, default_platform in REDDIT_SUBREDDITS:
+    for sub, default_platform, strict_request_only in REDDIT_SUBREDDITS:
         ok = False
         posts: list[dict[str, Any]] = []
         try:
-            ok, posts = _fetch_reddit_arctic_shift(sub, after_ts=after_ts, limit=30)
+            ok, posts = _fetch_reddit_arctic_shift(sub, after_ts=after_ts, limit=35)
         except Exception as e:
             print(f"[pain_hunter_bot] Arctic Shift r/{sub} error: {e}")
 
@@ -77,8 +89,7 @@ def scan_reddit_pain_points(days_back: int = 10, max_per_sub: int = 5) -> list[d
             except Exception as e:
                 print(f"[pain_hunter_bot] Pullpush fallback r/{sub} error: {e}")
 
-        # Polite delay to avoid Arctic Shift 422 throttling
-        time.sleep(0.9)
+        time.sleep(0.95)
 
         ranked: list[tuple[float, dict[str, Any]]] = []
         for p in posts:
@@ -87,25 +98,48 @@ def scan_reddit_pain_points(days_back: int = 10, max_per_sub: int = 5) -> list[d
             if not title or body in ("[removed]", "[deleted]"):
                 continue
 
+            # Drop self-promotion posts ("I built X") so we hunt MISSING apps, not clones of yesterday's launch!
+            if _is_self_promo(title, body):
+                continue
+
+            low_blob = f"{title} {body}".lower()
+            if strict_request_only:
+                if not any(req in low_blob for req in STRICT_REQUEST_PHRASES):
+                    continue
+
             pain_score, matched = _score_pain_text(title, body)
             upvotes = int(p.get("score") or 0)
             comments = int(p.get("num_comments") or 0)
 
-            # In pure idea/request subreddits, almost every non-removed post is relevant
-            is_idea_sub = sub in ("androidapps", "somebodymakethis", "appideas")
-            if not is_idea_sub and pain_score < 14 and upvotes < 10:
+            is_pure_idea_sub = sub in ("somebodymakethis", "appideas")
+            is_automation_sub = sub in ("tasker", "automateuser", "shortcuts")
+
+            if not (is_pure_idea_sub or strict_request_only) and pain_score < 14 and upvotes < 5:
                 continue
 
-            engagement = min(100.0, 50.0 + pain_score + min(25.0, upvotes * 0.4 + comments * 0.8))
+            if is_automation_sub:
+                sig_type = "reddit_automation_hack"
+                angle_note = (
+                    f"Người dùng trên r/{sub} đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG "
+                    "đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm!"
+                )
+            else:
+                sig_type = "reddit_missing_app_request"
+                angle_note = (
+                    f"Người dùng trên r/{sub} đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng."
+                )
+
+            engagement = min(100.0, 56.0 + pain_score + min(24.0, upvotes * 0.5 + comments * 1.0))
             permalink = p.get("permalink") or ""
             url = f"https://www.reddit.com{permalink}" if permalink.startswith("/") else (p.get("url") or "")
 
-            low_blob = f"{title} {body}".lower()
             platform = default_platform
-            if "android" in low_blob or sub == "androidapps":
+            if sub == "shortcuts":
+                platform = "iOS->Android Port"
+            elif "android" in low_blob or sub in ("androidapps", "tasker", "automateuser"):
                 platform = "Android"
-            elif any(w in low_blob for w in ("webapp", "web app", "saas", "browser", "extension")):
-                platform = "WebApp" if default_platform == "Web" else "Android + Web"
+            elif any(w in low_blob for w in ("webapp", "web app", "saas", "browser", "extension", "self-hosted")):
+                platform = "Android + Web" if "mobile" in low_blob or "app" in low_blob else "WebApp"
 
             ranked.append(
                 (
@@ -113,14 +147,14 @@ def scan_reddit_pain_points(days_back: int = 10, max_per_sub: int = 5) -> list[d
                     {
                         "source_bot": "pain_hunter_bot",
                         "source_name": f"Reddit r/{sub}",
-                        "signal_type": "reddit_pain_request",
+                        "signal_type": sig_type,
                         "market": "US",
                         "platform_hint": platform,
                         "title": f"[r/{sub}] {title}",
                         "summary": (
-                            f"Subreddit r/{sub} ({upvotes} pts, {comments} bình luận). "
-                            f"Tín hiệu khớp: {', '.join(matched) or 'idea thread'}. "
-                            f"Nội dung: {(body or title)[:1200]}"
+                            f"{angle_note} ({upvotes} pts, {comments} bình luận). "
+                            f"Tín hiệu: {', '.join(matched) or 'direct request'}. "
+                            f"Nội dung gốc: {(body or title)[:1200]}"
                         ),
                         "url": url,
                         "engagement_score": round(engagement, 1),
@@ -141,8 +175,8 @@ def scan_reddit_pain_points(days_back: int = 10, max_per_sub: int = 5) -> list[d
     return signals
 
 
-def scan_hacker_news(days_back: int = 14) -> list[dict[str, Any]]:
-    """Query Hacker News Algolia API for Ask HN pain requests and Show HN Android/Web launches."""
+def scan_hacker_news(days_back: int = 18) -> list[dict[str, Any]]:
+    """Query Hacker News Algolia API for Ask HN unmet tool wishes and Show HN offline/niche utilities."""
     signals: list[dict[str, Any]] = []
     after_ts = int(
         (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=days_back)).timestamp()
@@ -162,7 +196,7 @@ def scan_hacker_news(days_back: int = 14) -> list[dict[str, Any]]:
             print(f"[pain_hunter_bot] HN '{label}' error: {e}")
             continue
 
-        for h in hits[:6]:
+        for h in hits[:5]:
             oid = str(h.get("objectID") or "")
             if not oid or oid in seen_ids:
                 continue
@@ -176,10 +210,10 @@ def scan_hacker_news(days_back: int = 14) -> list[dict[str, Any]]:
 
             low = f"{title} {story_text}".lower()
             platform = "Android" if any(k in low for k in ("android", "mobile", "offline", "apk")) else "WebApp"
-            if "local-first" in low or "pwa" in low:
+            if "local-first" in low or "self-hosted" in low or "pwa" in low:
                 platform = "Android + Web"
 
-            engagement = min(98.0, 55.0 + min(30.0, points * 0.25) + min(15.0, comments * 0.25))
+            engagement = min(98.0, 58.0 + min(28.0, points * 0.25) + min(14.0, comments * 0.25))
             signals.append(
                 {
                     "source_bot": "pain_hunter_bot",
@@ -205,9 +239,9 @@ def scan_hacker_news(days_back: int = 14) -> list[dict[str, Any]]:
 
 
 def run(full: bool = False) -> list[dict[str, Any]]:
-    print("-> [Bot 2: pain_hunter_bot] Mining Reddit pain/request threads & Hacker News...")
+    print("-> [Bot 2 v2: pain_hunter_bot] Mining Missing-App Requests & Automation Workarounds (Reddit + HN)...")
     signals: list[dict[str, Any]] = []
-    signals.extend(scan_reddit_pain_points(days_back=14 if full else 10, max_per_sub=6 if full else 4))
-    signals.extend(scan_hacker_news(days_back=21 if full else 14))
-    print(f"   [pain_hunter_bot] Collected {len(signals)} raw signals.")
+    signals.extend(scan_reddit_blue_ocean(days_back=21 if full else 14, max_per_sub=6 if full else 4))
+    signals.extend(scan_hacker_news(days_back=25 if full else 18))
+    print(f"   [pain_hunter_bot] Collected {len(signals)} zero-to-one pain/request signals.")
     return signals

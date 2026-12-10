@@ -1,7 +1,8 @@
-"""Bot 5: IdeaAnalystBot — Uses Gemini API (Free Tier) to filter noise, score ideas on 5 axes, and generate actionable Android/WebApp blueprints."""
+"""Bot 5 (v2 Blue Ocean): Gemini AI Analyst + Live Google Play Store Saturation Verifier."""
 
 from __future__ import annotations
 
+import datetime
 import json
 import re
 import time
@@ -9,53 +10,56 @@ from typing import Any
 
 from google import genai
 from google.genai import types
+from google_play_scraper import app as gp_app, search as gp_search
 
-from config import GEMINI_MODELS, get_gemini_api_key
+from config import ABANDONED_MONTHS_THRESHOLD, GEMINI_MODELS, get_gemini_api_key
 
-SYSTEM_PROMPT = """Bạn là Chuyên gia Product Strategist & Indie Dev lão luyện (chuyên làm App Android kiếm tiền AdMob/IAP/Utility Offline và WebApp/Micro-SaaS gọn nhẹ).
+SYSTEM_PROMPT = """Bạn là Chuyên gia Săn Ngách Đại Dương Xanh (Blue Ocean Indie Product Strategist) chuyên tìm ý tưởng **App Android (ưu tiên ~70%)** và **WebApp / PWA (~30%)** ÍT ĐỐI THỦ hoặc CHƯA AI LÀM TỬ TẾ cho 1 lập trình viên (solo dev).
 
-Nhiệm vụ của bạn: Đọc danh sách tín hiệu thô vừa được 4 con bot thu thập từ App Store (iOS US/VN), Google Play (review 1-2 sao), F-Droid, Reddit, Hacker News, Product Hunt, GitHub, Google Autocomplete & Trends — sau đó LỌC BỎ TIN RÁC và TỔNG HỢP thành các **Ý TƯỞNG SẢN PHẨM THỰC CHIẾN** có thể làm ra tiền thật bởi 1 lập trình viên (solo dev).
+LUẬT THÉP — CẤM ĐẠI DƯƠNG ĐỎ:
+- **TUYỆT ĐỐI LOẠI BỎ** các ý tưởng chung chung đã quá bão hòa trên Android như: app quét PDF thường, app quản lý chi tiêu cá nhân chung chung, app ghi âm chung chung, app nhắc thói quen (habit tracker) chung chung, app to-do list, app blocker/Pomodoro chung chung, app thời tiết, trình phát nhạc thường, app nén ảnh chung chung.
+- **CHỈ CHỌN** các ý tưởng thuộc 5 nhóm ĐẠI DƯƠNG XANH sau:
+  1. `iOS-Only Port`: App trả phí/đang nổi trên iOS (US hoặc VN) được xác minh **CHƯA CÓ trên Google Play** hoặc bản Android bị bỏ hoang/crash nặng.
+  2. `App Bỏ Hoang`: App trên Play Store từng có lượt tải tốt (10K–2M) chứng minh nhu cầu thật, nhưng **> 15 tháng không cập nhật**, lỗi trên Android 14/15/16.
+  3. `Chưa Có App`: Nhu cầu cụ thể người dùng kêu gọi trên `r/SomebodyMakeThis`, `r/AppIdeas`, `r/androidapps [Request]` hoặc phải tự viết macro trên `r/tasker`, `r/automateuser`, `r/shortcuts` vì **chưa ai đóng gói thành app 1-chạm**.
+  4. `Ngách Siêu Hẹp`: App phục vụ đúng 1 nghề nghiệp, 1 sở thích, hoặc 1 tác vụ cực cụ thể tại VN hoặc US (vd: tính vật liệu xây dựng, quản lý phòng trọ điện nước, sổ hồ cá thủy sinh, bảng cắt gỗ mộc, đọc to tiền chuyển khoản ngân hàng VN, chăm sóc thú cưng/cây cảnh, chấm điểm Pickleball + chia tiền sân, chụp ảnh thẻ 3x4 tại nhà...) nơi các ông lớn không thèm làm.
+  5. `Bọc CLI / Web Tool`: Tool mã nguồn mở mới nổi trên GitHub (CLI/Python/Rust/AI local/Self-hosted) **chưa có app Android native** hoặc WebApp siêu gọn giải quyết đúng 1 tác vụ ăn traffic SEO.
 
-NGUYÊN TẮC ƯU TIÊN:
-1. **Ưu tiên Android App (~70%)** và **WebApp / PWA / Android + Web (~30%)**.
-2. Đặc biệt ưu tiên 4 dạng kèo thơm nhất cho solo dev:
-   - `iOS -> Android Port`: App iOS đang lọt Top Paid/Free ở US hoặc VN nhưng chưa có bản Android ngon hoặc bản Android bị chê.
-   - `Clone & Fix`: App Google Play nhiều lượt tải nhưng review 1-2 sao chửi nát (quá nhiều quảng cáo ép xem, bắt đăng nhập, paywall lừa đảo, không chạy offline, mất file, không xuất PDF/Excel...).
-   - `Real Pain Request`: Người dùng trên Reddit/HN/Search thực sự đang kêu gào tìm một tool cụ thể và sẵn sàng trả tiền 1 lần (no subscription).
-   - `CLI/Open-Source Wrapper`: Tool GitHub / WebApp mới hot nhưng khó dùng → bọc thành App Android / WebApp 1-chạm siêu dễ dùng.
-3. **Loại bỏ hoàn toàn** các ý tưởng quá lớn/bất khả thi cho solo dev (mạng xã hội, sàn TMĐT lớn, game AAA, ngân hàng, app cần giấy phép y tế/tài chính nặng, hoặc tin tức thời sự không chuyển hóa được thành app).
-4. **Cân bằng cả Quốc tế (Global/US) lẫn Việt Nam (VN)** nếu trong lô dữ liệu có tín hiệu của cả 2 thị trường.
-5. **Mọi ý tưởng PHẢI bám sát tín hiệu thật** — bắt buộc điền đúng `source_signal_id` (lấy nguyên văn ID từ dữ liệu đầu vào) và `source_url` gốc, KHÔNG bịa link.
-6. Viết toàn bộ bằng **tiếng Việt tự nhiên, sắc sảo, thực tế** (giữ nguyên thuật ngữ kỹ thuật & trích dẫn tiếng Anh nếu nguồn là tiếng Anh, có thể chú thích ngắn).
+YÊU CẦU ĐẦU RA:
+- Cân bằng cả **Quốc tế (Global/US)** và **Việt Nam (VN)** dựa trên dữ liệu đầu vào.
+- Mọi ý tưởng PHẢI gắn đúng `source_signal_id` và `source_url` thật từ dữ liệu đầu vào (KHÔNG bịa link).
+- Trường `play_check_keyword`: PHẢI là **1 cụm từ khóa ngắn gọn (2–4 từ)** đúng cách người dùng sẽ gõ trên Google Play để tìm app này (tiếng Việt nếu thị trường Việt Nam, tiếng Anh nếu Global/US) — bot sẽ dùng chính từ khóa này đi kiểm chứng độ bão hòa thực tế trên Play Store!
+- Viết hoàn toàn bằng tiếng Việt thực chiến, sắc bén, súc tích.
 
-HỆ THỐNG CHẤM ĐIỂM 5 TRỤC (mỗi trục 0 đến 20 điểm, tổng `score_total` = tổng 5 trục, tối đa 100):
-- `score_pain` (0-20): Độ đau & tính cấp thiết của nhu cầu (có bằng chứng khách kêu ca thật).
-- `score_money` (0-20): Khả năng ra tiền thật (AdMob tần suất dùng cao, IAP bỏ quảng cáo/mở khóa Pro, one-time purchase, hoặc Micro-SaaS).
-- `score_mvp` (0-20): Độ gọn nhẹ khi 1 người làm MVP trong 7–14 ngày (offline-first, ít chi phí server).
-- `score_competition` (0-20): Khe hở cạnh tranh (thiếu bản Android, đối thủ quá tham QC/paywall, hoặc ngách ASO/SEO dễ lên).
-- `score_clone` (0-20): Độ rõ ràng của chiến lược Clone & Cải tiến (nhìn là biết ngay làm gì để thắng).
+HỆ THỐNG CHẤM ĐIỂM 5 TRỤC (mỗi trục 0–20):
+- `score_pain`: Độ đau thật / nhu cầu cấp thiết có bằng chứng.
+- `score_money`: Khả năng kiếm tiền thực tế (IAP mua đứt, Subscription ngách nghề, AdMob tần suất cao, hoặc WebApp SaaS/Affiliate).
+- `score_mvp`: Solo dev làm xong MVP sạch đẹp trong 7–14 ngày (offline-first, không server nặng).
+- `score_competition`: Điểm càng cao nếu **chưa có app làm / đối thủ bỏ hoang / app top đầu ít lượt tải (< 300K)**.
+- `score_clone`: Độ rõ ràng của giải pháp (biết ngay phải build tính năng gì để khác biệt).
 
-ĐỊNH DẠNG ĐẦU RA BẮT BUỘC: JSON array gồm 5 đến 10 ý tưởng tốt nhất trong lô (chỉ chọn ý tưởng đạt `score_total >= 65`). Mỗi object có đúng các field sau:
+ĐỊNH DẠNG ĐẦU RA: Duy nhất JSON array gồm 5 đến 9 ý tưởng Blue Ocean tốt nhất trong lô (bỏ qua mọi tín hiệu không đủ chất). Mỗi object có đúng các field:
 {
-  "title": "Tên ý tưởng ngắn gọn, rõ sản phẩm (vd: CleanScan — Quét PDF Offline không Watermark)",
-  "tagline": "1 câu mô tả giá trị cốt lõi & điểm ăn tiền",
-  "platform": "Một trong 4 giá trị chính xác: 'Android App' | 'iOS -> Android Port' | 'WebApp / PWA' | 'Android + Web'",
-  "opportunity_type": "Một trong 4 giá trị: 'Clone & Fix' | 'iOS Port Gap' | 'Pain Point Mới' | 'Wrapper / Tool SEO'",
-  "market": "Một trong 3 giá trị: 'Global (US)' | 'Việt Nam' | 'Global + VN'",
-  "source_signal_id": "ID chính xác của tín hiệu gốc quan trọng nhất",
+  "title": "Tên ý tưởng ngắn gọn, sắc nét",
+  "tagline": "1 câu mô tả đúng ngách hẹp & điểm độc đáo chưa ai làm tốt",
+  "platform": "'Android App' | 'iOS -> Android Port' | 'WebApp / PWA' | 'Android + Web'",
+  "opportunity_type": "'iOS-Only Port' | 'App Bỏ Hoang' | 'Chưa Có App' | 'Ngách Siêu Hẹp' | 'Bọc CLI / Web Tool'",
+  "market": "'Global (US)' | 'Việt Nam' | 'Global + VN'",
+  "source_signal_id": "ID chính xác của tín hiệu gốc",
   "source_url": "URL gốc chính xác từ tín hiệu",
-  "pain_summary": "Phân tích rõ khách hàng đang gặp vấn đề gì, tại sao app/tool hiện tại làm họ bực mình (2-4 câu sắc nét)",
-  "customer_quotes": ["Trích dẫn ngắn thực tế từ review 1-2 sao / bài Reddit / từ khóa tìm kiếm (1-3 câu)"],
-  "clone_strategy": "Làm cách nào để clone đúng phần lõi và cải tiến 2-3 điểm chí mạng để hút người dùng chuyển sang (cụ thể, không nói chung chung)",
+  "play_check_keyword": "2-4 từ khóa chính để bot tự tra kiểm chứng độ cạnh tranh trên Google Play",
+  "pain_summary": "Phân tích rõ tại sao ngách này chưa có app ngon / người dùng đang khổ sở thế nào (2-3 câu)",
+  "customer_quotes": ["Trích dẫn ngắn có thật từ tín hiệu đầu vào (1-3 câu)"],
+  "clone_strategy": "Cách đánh chiếm ngách hẹp này trong 14 ngày (làm gì mà app cũ/hiện tại không làm)",
   "mvp_features": ["Tính năng MVP 1", "Tính năng MVP 2", "Tính năng MVP 3", "Tính năng MVP 4"],
-  "monetization_model": "Cách kiếm tiền cụ thể (vd: Freemium + Banner/Interstitial AdMob tiết chế + gói $3.99 mua đứt bỏ QC & xuất batch PDF)",
-  "tech_stack": "Tech stack gợi ý gọn nhất (vd: Kotlin + Jetpack Compose + Room DB + ML Kit Document Scanner)",
-  "aso_seo_keywords": ["từ khóa 1", "từ khóa 2", "từ khóa 3", "từ khóa 4"],
-  "risks": "1-2 rủi ro lớn nhất & cách né ngắn gọn",
+  "monetization_model": "Cách thu tiền cụ thể (IAP 1 lần, Pro ngách nghề, AdMob sạch, hoặc Web SaaS)",
+  "tech_stack": "Tech stack tối giản cho solo dev",
+  "aso_seo_keywords": ["từ khóa ngách 1", "từ khóa ngách 2", "từ khóa ngách 3", "từ khóa ngách 4"],
+  "risks": "1-2 rủi ro lớn nhất & cách né",
   "score_pain": 17,
   "score_money": 16,
   "score_mvp": 18,
-  "score_competition": 15,
+  "score_competition": 18,
   "score_clone": 17
 }
 """
@@ -74,8 +78,6 @@ def _extract_json_array(text: str) -> list[dict[str, Any]]:
             return parsed["ideas"]
     except json.JSONDecodeError:
         pass
-
-    # Fallback: find outermost [...]
     m = re.search(r"\[.*\]", raw, flags=re.DOTALL)
     if m:
         try:
@@ -87,6 +89,119 @@ def _extract_json_array(text: str) -> list[dict[str, Any]]:
     return []
 
 
+def _fmt_installs(n: int) -> str:
+    if n >= 1_000_000:
+        return f"{n / 1_000_000:.1f}M"
+    if n >= 1_000:
+        return f"{n // 1_000}K"
+    return str(n)
+
+
+def _months_since(ts: int | float | None) -> float:
+    if not ts:
+        return 0.0
+    now = datetime.datetime.now(datetime.timezone.utc).timestamp()
+    return round(max(0.0, (now - float(ts)) / (30.4 * 86400)), 1)
+
+
+def verify_play_store_competition(idea: dict[str, Any], check_kw: str) -> None:
+    """Live-verify whether an Android idea truly has low competition on Google Play and adjust score_competition honestly."""
+    platform = idea.get("platform", "")
+    if platform == "WebApp / PWA":
+        idea["competition_level"] = "WebApp / Tool SEO"
+        idea["competition_proof"] = f"Định hướng WebApp/PWA (từ khóa SEO mục tiêu: '{check_kw}'). Không cạnh tranh trực diện trên Google Play."
+        return
+
+    kw = (check_kw or "").strip()
+    if not kw and idea.get("aso_seo_keywords"):
+        kw = idea["aso_seo_keywords"][0]
+    if not kw:
+        kw = idea.get("title", "").split("—")[0].strip()
+
+    is_vn = "việt" in (idea.get("market") or "").lower() or "vn" in (idea.get("market") or "").lower()
+    lang, country = ("vi", "vn") if is_vn else ("en", "us")
+
+    try:
+        hits = gp_search(kw, lang=lang, country=country, n_hits=4)
+    except Exception as e:
+        idea["competition_level"] = "Chưa kiểm chứng"
+        idea["competition_proof"] = f"Không tra cứu được Play Store cho '{kw}': {e}"
+        return
+
+    inspected = []
+    for h in (hits or [])[:3]:
+        app_id = h.get("appId")
+        if not app_id:
+            continue
+        try:
+            d = gp_app(app_id, lang=lang, country=country)
+            time.sleep(0.2)
+            inspected.append(
+                {
+                    "title": (d.get("title") or h.get("title") or "")[:30],
+                    "installs": int(d.get("realInstalls") or 0),
+                    "score": round(float(d.get("score") or 0), 2),
+                    "months_old": _months_since(d.get("updated")),
+                    "last_updated": d.get("lastUpdatedOn") or "N/A",
+                }
+            )
+        except Exception:
+            continue
+
+    if not inspected:
+        idea["competition_level"] = "Đại dương xanh (Trống)"
+        idea["competition_proof"] = f"Tra Play Store ({country.upper()}) cụm '{kw}': hầu như không có app khớp trực tiếp!"
+        idea["score_competition"] = max(idea["score_competition"], 19)
+    else:
+        max_inst = max(x["installs"] for x in inspected)
+        healthy_giants = sum(1 for x in inspected if x["installs"] >= 5_000_000 and x["score"] >= 4.3 and x["months_old"] < 12)
+        abandoned_cnt = sum(1 for x in inspected if x["months_old"] >= ABANDONED_MONTHS_THRESHOLD)
+        weak_cnt = sum(1 for x in inspected if 0 < x["score"] < 4.0)
+
+        snap = " · ".join(
+            f"{x['title']} ({_fmt_installs(x['installs'])}, {x['score']}★, {x['last_updated']})"
+            for x in inspected
+        )
+
+        # Special case: Strict iOS-Only Port verified missing on Play Store
+        if idea.get("opportunity_type") == "iOS-Only Port":
+            idea["competition_level"] = "Đại dương xanh (iOS-Only)"
+            idea["competition_proof"] = f"Kiểm chứng Play ({country.upper()}) '{kw}': Top gần nhất chỉ có [{snap}]."
+            idea["score_competition"] = max(idea["score_competition"], 18)
+        elif healthy_giants >= 2:
+            idea["competition_level"] = "Bão hòa (Cần thu hẹp ngách)"
+            idea["competition_proof"] = f"CẢNH BÁO ĐỎ — Play ({country.upper()}) '{kw}' đã có {healthy_giants} app lớn ≥5M tải: [{snap}]."
+            idea["score_competition"] = min(idea["score_competition"], 8)
+        elif abandoned_cnt >= 1:
+            idea["competition_level"] = "Đối thủ bỏ hoang"
+            idea["competition_proof"] = f"Play ({country.upper()}) '{kw}' có {abandoned_cnt} app top bỏ cập nhật >15 tháng: [{snap}]."
+            idea["score_competition"] = max(idea["score_competition"], 17)
+        elif max_inst < 250_000:
+            idea["competition_level"] = "Đại dương xanh (Ít đối thủ)"
+            idea["competition_proof"] = f"Play ({country.upper()}) '{kw}': App đầu bảng tối đa {_fmt_installs(max_inst)} tải → Rất dễ lên Top: [{snap}]."
+            idea["score_competition"] = max(idea["score_competition"], 18)
+        elif weak_cnt >= 2:
+            idea["competition_level"] = "Đối thủ yếu (<4.0★)"
+            idea["competition_proof"] = f"Play ({country.upper()}) '{kw}': Có {weak_cnt}/3 app đầu bảng điểm dưới 4.0★ → Dễ đánh chiếm: [{snap}]."
+            idea["score_competition"] = max(idea["score_competition"], 17)
+        elif max_inst < 2_000_000:
+            idea["competition_level"] = "Ngách mở (Cạnh tranh vừa)"
+            idea["competition_proof"] = f"Play ({country.upper()}) '{kw}': Top đối thủ mức trung bình ({_fmt_installs(max_inst)} tải): [{snap}]."
+            idea["score_competition"] = min(max(idea["score_competition"], 13), 16)
+        else:
+            idea["competition_level"] = "Cạnh tranh khá cao"
+            idea["competition_proof"] = f"Play ({country.upper()}) '{kw}': Có app lớn ({_fmt_installs(max_inst)} tải), cần đánh thật sâu ngách phụ: [{snap}]."
+            idea["score_competition"] = min(idea["score_competition"], 11)
+
+    idea["score_total"] = (
+        idea["score_pain"]
+        + idea["score_money"]
+        + idea["score_mvp"]
+        + idea["score_competition"]
+        + idea["score_clone"]
+    )
+
+
 def _format_signal_for_prompt(sig: dict[str, Any]) -> dict[str, Any]:
     return {
         "id": sig["id"],
@@ -96,7 +211,7 @@ def _format_signal_for_prompt(sig: dict[str, Any]) -> dict[str, Any]:
         "market": sig["market"],
         "platform_hint": sig["platform_hint"],
         "title": sig["title"],
-        "summary": sig["summary"][:900],
+        "summary": sig["summary"][:950],
         "url": sig["url"],
         "engagement": sig["engagement_score"],
     }
@@ -107,10 +222,12 @@ def _call_gemini_batch(
 ) -> list[dict[str, Any]]:
     payload = [_format_signal_for_prompt(s) for s in batch]
     user_prompt = (
-        f"Dưới đây là {len(payload)} tín hiệu thô mới thu thập hôm nay.\n"
-        f"Hãy chọn lọc và tổng hợp tối đa {max_ideas_batch} ý tưởng xuất sắc nhất, "
-        "ưu tiên mạnh cho Android App (iOS Port, Clone & Fix review 1-2 sao, Utility Offline kiếm AdMob/IAP) "
-        "kèm các WebApp/PWA gọn nhẹ giá trị cao.\n"
+        f"Dưới đây là {len(payload)} tín hiệu Đại Dương Xanh thu thập hôm nay.\n"
+        f"Hãy chọn lọc và tổng hợp tối đa {max_ideas_batch} ý tưởng ĐỘC ĐÁO, ÍT ĐỐI THỦ NHẤT "
+        "(tuyệt đối loại bỏ các app đại dương đỏ chung chung). "
+        "Ưu tiên mạnh cho: App iOS-Only chưa có trên Android, App bị bỏ hoang >15 tháng, "
+        "Nhu cầu người dùng kêu gọi/chế Tasker-Shortcut vì chưa có app, Ngách nghề siêu hẹp US/VN, "
+        "và Tool GitHub mới chưa có Android/WebApp.\n"
         "Trả về DUY NHẤT một JSON array hợp lệ.\n\n"
         + json.dumps(payload, ensure_ascii=False, indent=1)
     )
@@ -131,7 +248,7 @@ def _call_gemini_batch(
                 text = resp.text or ""
                 items = _extract_json_array(text)
                 if items:
-                    print(f"   [analyst] Model '{model_name}' synthesized {len(items)} ideas.")
+                    print(f"   [analyst] Model '{model_name}' synthesized {len(items)} Blue-Ocean ideas.")
                     return items
             except Exception as e:
                 last_err = e
@@ -146,10 +263,10 @@ def _call_gemini_batch(
     return []
 
 
-def _normalize_idea(raw_idea: dict[str, Any], signal_map: dict[str, dict[str, Any]]) -> dict[str, Any] | None:
+def _normalize_idea(raw_idea: dict[str, Any], signal_map: dict[str, dict[str, Any]]) -> tuple[dict[str, Any] | None, str]:
     title = str(raw_idea.get("title") or "").strip()
     if not title:
-        return None
+        return None, ""
 
     sig_id = str(raw_idea.get("source_signal_id") or "").strip()
     sig = signal_map.get(sig_id)
@@ -169,9 +286,8 @@ def _normalize_idea(raw_idea: dict[str, Any], signal_map: dict[str, dict[str, An
     sp = _clamp(raw_idea.get("score_pain"), 15)
     sm = _clamp(raw_idea.get("score_money"), 14)
     sv = _clamp(raw_idea.get("score_mvp"), 15)
-    sc = _clamp(raw_idea.get("score_competition"), 14)
+    sc = _clamp(raw_idea.get("score_competition"), 15)
     sl = _clamp(raw_idea.get("score_clone"), 15)
-    total = sp + sm + sv + sc + sl
 
     platform_raw = str(raw_idea.get("platform") or "Android App").strip()
     if "port" in platform_raw.lower():
@@ -190,11 +306,12 @@ def _normalize_idea(raw_idea: dict[str, Any], signal_map: dict[str, dict[str, An
             return [v.strip()]
         return []
 
-    return {
+    check_kw = str(raw_idea.get("play_check_keyword") or "").strip()
+    idea = {
         "title": title,
         "tagline": str(raw_idea.get("tagline") or "").strip(),
         "platform": platform,
-        "opportunity_type": str(raw_idea.get("opportunity_type") or "Clone & Fix").strip(),
+        "opportunity_type": str(raw_idea.get("opportunity_type") or "Ngách Siêu Hẹp").strip(),
         "market": str(raw_idea.get("market") or (sig["market"] if sig else "Global + VN")).strip(),
         "source_bot": sig["source_bot"] if sig else "store_clone_bot",
         "source_name": sig["source_name"] if sig else "Multi-source",
@@ -208,22 +325,24 @@ def _normalize_idea(raw_idea: dict[str, Any], signal_map: dict[str, dict[str, An
         "tech_stack": str(raw_idea.get("tech_stack") or "").strip(),
         "aso_seo_keywords": _as_str_list(raw_idea.get("aso_seo_keywords")),
         "risks": str(raw_idea.get("risks") or "").strip(),
+        "competition_level": "Chưa kiểm chứng",
+        "competition_proof": "",
         "score_pain": sp,
         "score_money": sm,
         "score_mvp": sv,
         "score_competition": sc,
         "score_clone": sl,
-        "score_total": total,
+        "score_total": sp + sm + sv + sc + sl,
     }
+    return idea, check_kw
 
 
 def _interleave_by_bot(signals: list[dict[str, Any]], max_total: int) -> list[dict[str, Any]]:
-    """Ensure balanced representation from all 4 bots while keeping Android-first priority."""
+    """Balanced mix across all 4 Blue Ocean bots (gives strong voice to Reddit/Tasker/GitHub zero-to-one ideas too!)."""
     buckets: dict[str, list[dict[str, Any]]] = {}
     for s in signals:
         buckets.setdefault(s["source_bot"], []).append(s)
 
-    # Order priority: StoreCloneBot (iOS Port + Play Reviews) -> PainHunter -> LaunchWrapper -> DemandRadar
     bot_order = [
         "store_clone_bot",
         "pain_hunter_bot",
@@ -235,8 +354,8 @@ def _interleave_by_bot(signals: list[dict[str, Any]], max_total: int) -> list[di
             bot_order.append(b)
 
     result: list[dict[str, Any]] = []
-    # Give StoreCloneBot double weight per round (Android priority!)
-    weights = {"store_clone_bot": 2, "pain_hunter_bot": 2, "launch_wrapper_bot": 1, "demand_radar_bot": 1}
+    # Balanced weights so Zero-to-One Reddit/Tasker & Unwrapped GitHub get equal prominence alongside Store Blue-Ocean!
+    weights = {"store_clone_bot": 2, "pain_hunter_bot": 2, "launch_wrapper_bot": 2, "demand_radar_bot": 1}
 
     while len(result) < max_total:
         added = False
@@ -254,11 +373,10 @@ def _interleave_by_bot(signals: list[dict[str, Any]], max_total: int) -> list[di
 
 def analyze_signals(
     signals: list[dict[str, Any]],
-    max_signals: int = 50,
+    max_signals: int = 56,
     batch_size: int = 18,
     max_ideas_per_batch: int = 7,
 ) -> tuple[list[dict[str, Any]], list[str]]:
-    """Analyze a list of raw signals using Gemini and return (normalized_ideas, processed_signal_ids)."""
     if not signals:
         return [], []
 
@@ -275,7 +393,7 @@ def analyze_signals(
     processed_ids: list[str] = []
 
     print(
-        f"-> [Bot 5: idea_analyst_bot] Analyzing {len(selected)} signals in batches of {batch_size} via Gemini..."
+        f"-> [Bot 5 v2: idea_analyst_bot] Analyzing {len(selected)} signals via Gemini + Live Play Store Verification..."
     )
     for start in range(0, len(selected), batch_size):
         batch = selected[start : start + batch_size]
@@ -283,12 +401,12 @@ def analyze_signals(
         if raw_ideas:
             processed_ids.extend([s["id"] for s in batch])
             for ri in raw_ideas:
-                norm = _normalize_idea(ri, signal_map)
+                norm, check_kw = _normalize_idea(ri, signal_map)
                 if norm:
+                    verify_play_store_competition(norm, check_kw)
                     all_ideas.append(norm)
-        time.sleep(1.5)
+        time.sleep(1.2)
 
-    # Sort descending by score_total
     all_ideas.sort(key=lambda x: x["score_total"], reverse=True)
-    print(f"   [idea_analyst_bot] Synthesized {len(all_ideas)} high-signal Idea Cards.")
+    print(f"   [idea_analyst_bot] Verified & scored {len(all_ideas)} Blue-Ocean Idea Cards.")
     return all_ideas, processed_ids

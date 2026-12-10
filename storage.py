@@ -170,13 +170,14 @@ class IdeaStore:
             WHERE analyzed = 0
             ORDER BY
                 CASE signal_type
-                    WHEN 'ios_strictly_missing_android' THEN 1
-                    WHEN 'abandoned_goldmine' THEN 2
-                    WHEN 'reddit_missing_app_request' THEN 3
-                    WHEN 'reddit_automation_hack' THEN 4
-                    WHEN 'low_competition_niche' THEN 5
+                    WHEN 'rising_young_app' THEN 1
+                    WHEN 'ios_proven_demand_gap' THEN 2
+                    WHEN 'ios_proven_weak_android' THEN 3
+                    WHEN 'high_demand_abandoned' THEN 4
+                    WHEN 'high_demand_weak_leader' THEN 5
                     WHEN 'github_wrapper_candidate' THEN 6
-                    ELSE 7
+                    WHEN 'reddit_missing_app_request' THEN 7
+                    ELSE 8
                 END ASC,
                 engagement_score DESC,
                 collected_at DESC

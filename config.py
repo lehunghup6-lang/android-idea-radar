@@ -1,4 +1,4 @@
-"""Central configuration for IdeaRadar v2 — Blue Ocean & Low-Competition Android + WebApp Hunter."""
+"""Central configuration for IdeaRadar v3 — Goldilocks ('Vùng Vàng') High-Demand & Winnable Android + WebApp Hunter."""
 
 from __future__ import annotations
 
@@ -34,7 +34,6 @@ LOCAL_GEMINI_KEY_IDS = ["key_10", "key_02", "key_09", "key_01"]
 
 
 def get_gemini_api_key() -> str | None:
-    """Resolve Gemini API key from env (GitHub Actions) or local global key store."""
     env_key = os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")
     if os.getenv("GITHUB_ACTIONS") == "true" and env_key:
         return env_key.strip()
@@ -57,7 +56,6 @@ def get_gemini_api_key() -> str | None:
 
 
 def get_github_token() -> str | None:
-    """Resolve GitHub token from env (GitHub Actions) or local global GitHub skill."""
     env_tok = os.getenv("GH_TOKEN") or os.getenv("GITHUB_TOKEN")
     if env_tok:
         return env_tok.strip()
@@ -78,9 +76,17 @@ def get_github_token() -> str | None:
 
 
 # ---------------------------------------------------------------------------
-# Bot 1: StoreCloneBot v2 — Strict iOS-Only Exclusives & Abandoned/Micro-Niche Play Miner
+# Goldilocks ('Vùng Vàng') Thresholds — Rejects BOTH Ghost Towns AND Red Oceans!
 # ---------------------------------------------------------------------------
-# Dig deeper (limit=65) past mainstream mega-apps into indie paid/rising utility gems
+MIN_NICHE_TOP3_INSTALLS = 180_000       # Below 180K total across Top 3 = Ghost Town (too few users!)
+MAX_HEALTHY_GIANT_INSTALLS = 25_000_000 # >= 2 healthy giants above 25M with no young breakout = Red Ocean
+YOUNG_APP_MAX_AGE_MONTHS = 20.0         # Released within last ~1.5 years (2025-2026)
+YOUNG_APP_MIN_INSTALLS = 80_000         # Already hit >= 80K installs -> PROVEN Rising Breakout!
+ABANDONED_MONTHS_THRESHOLD = 12.0       # >= 12 months untouched while holding >= 100K installs
+IOS_MIN_PROVEN_RATINGS = 500            # Real iTunes Lookup userRatingCount gate (kills fake 3-rating VN charts!)
+IOS_BREAKOUT_MAX_MONTHS = 6.0           # Unless brand-new (< 6 months old) with >= 100 ratings
+IOS_BREAKOUT_MIN_RATINGS = 100
+
 APPLE_RSS_FEEDS = [
     ("US", "top-paid", "https://itunes.apple.com/us/rss/toppaidapplications/limit=65/json"),
     ("US", "top-free", "https://itunes.apple.com/us/rss/topfreeapplications/limit=65/json"),
@@ -88,7 +94,6 @@ APPLE_RSS_FEEDS = [
     ("VN", "top-free", "https://itunes.apple.com/vn/rss/topfreeapplications/limit=60/json"),
 ]
 
-# Skip giant brands, games, and red-ocean mega-apps
 SKIP_APP_KEYWORDS = {
     "tiktok", "facebook", "instagram", "whatsapp", "messenger", "telegram", "zalo",
     "youtube", "netflix", "spotify", "snapchat", "threads", "shopee", "lazada",
@@ -98,9 +103,8 @@ SKIP_APP_KEYWORDS = {
     "free fire", "lien quan", "genshin", "candy crush", "temu", "shein", "amazon",
     "uber", "capcut", "canva", "binance", "coinbase", "paypal", "cash app", "venmo",
     "discord", "reddit", "pinterest", "linkedin", "twitter", "zoom", "teams",
-    "duolingo", "tinder", "bumble", "be", "xanh sm", "vssid", "etax", "camscanner",
-    "adobe", "money lover", "notion", "evernote", "todoist", "goodnotes", "notability",
-    "shadowrocket", "quantumult", "stash", "surge", "clash", "vpn", "clash of clans",
+    "duolingo", "tinder", "bumble", "be", "xanh sm", "vssid", "etax",
+    "shadowrocket", "quantumult", "stash", "surge", "clash", "clash of clans",
     "stardew", "terraria", "balatro", "geometry dash", "bloons", "plague inc",
 }
 
@@ -112,67 +116,65 @@ USEFUL_IOS_GENRES = {
     "Giáo dục", "Lối sống", "Âm nhạc", "Kinh doanh", "Đồ họa & Thiết kế", "Thể thao",
 }
 
-# BLUE OCEAN Micro-Niches (Trade, Hobbyist, Local VN Shop/Worker, Single-Purpose Utilities)
-# Deliberately EXCLUDES saturated red-ocean categories (generic PDF scanner, generic expense tracker, generic voice recorder)
-PLAY_STORE_MICRO_NICHES = [
-    # US / Global High-Willingness-to-Pay Micro-Niches
-    ("US", "en", "us", "aquarium water parameter tracker"),
-    ("US", "en", "us", "woodworking cut list board foot calculator"),
-    ("US", "en", "us", "concrete brick tile construction calculator"),
-    ("US", "en", "us", "knitting crochet row counter pattern"),
-    ("US", "en", "us", "sourdough bread hydration baking timer"),
-    ("US", "en", "us", "fishing tide solunar logbook offline"),
-    ("US", "en", "us", "home inventory insurance photo log"),
-    ("US", "en", "us", "pet medication vet vaccine log offline"),
-    ("US", "en", "us", "lawn care fertilizer mowing log"),
-    ("US", "en", "us", "vinyl record comic collection barcode catalog"),
-    ("US", "en", "us", "contractor estimate job quote invoice offline"),
-    ("US", "en", "us", "car maintenance fuel service logbook offline"),
-    ("US", "en", "us", "pickleball tournament bracket scoreboard"),
-    ("US", "en", "us", "blood pressure glucose log export pdf"),
-    ("US", "en", "us", "camping rv packing checklist offline"),
-    ("US", "en", "us", "beekeeper hive inspection logbook"),
-    # Vietnam Hyper-Niches (huge real local demand, weak/outdated Play Store apps)
-    ("VN", "vi", "vn", "tính vật liệu xây dựng gạch cát xi măng"),
-    ("VN", "vi", "vn", "quản lý phòng trọ tính tiền điện nước"),
+# HIGH-DEMAND REAL-USAGE NICHES (Hundreds of thousands to millions of REAL active users,
+# where young 2025-2026 apps are breaking out OR incumbents have <4.0* ratings / heavy paywalls!)
+PLAY_STORE_GOLDILOCKS_NICHES = [
+    # US / Global High-Volume Utility & Prosumer Niches (10x-15x higher AdMob eCPM & IAP)
+    ("US", "en", "us", "screen translator comic game overlay"),
+    ("US", "en", "us", "universal tv remote cast screen"),
+    ("US", "en", "us", "bluetooth device finder lost earbuds"),
+    ("US", "en", "us", "car obd2 scanner diagnostics code"),
+    ("US", "en", "us", "gps speedometer hud offline"),
+    ("US", "en", "us", "decibel sound meter noise detector"),
+    ("US", "en", "us", "watermark object remover photo eraser"),
+    ("US", "en", "us", "passport id photo maker print"),
+    ("US", "en", "us", "video to mp3 audio extractor compressor"),
+    ("US", "en", "us", "invoice receipt maker small business"),
+    ("US", "en", "us", "pill reminder medication tracker"),
+    ("US", "en", "us", "teleprompter floating video script"),
+    ("US", "en", "us", "wifi analyzer signal strength scanner"),
+    ("US", "en", "us", "shift work calendar hourly wage"),
+    ("US", "en", "us", "mileage tracker business expense"),
+    ("US", "en", "us", "pdf sign fill form compress offline"),
+    ("US", "en", "us", "duplicate photo contact cleaner"),
+    ("US", "en", "us", "receipt scanner expense tracker"),
+    # Vietnam High-Volume Daily/Shop/Driver/Utility Niches (Proven 200K - 5M real user demand!)
     ("VN", "vi", "vn", "đọc thông báo chuyển khoản ngân hàng giọng nói"),
-    ("VN", "vi", "vn", "quản lý lịch hẹn khách tiệm nail tóc spa"),
-    ("VN", "vi", "vn", "sổ bảo dưỡng xe máy thay nhớt xăng"),
-    ("VN", "vi", "vn", "tính điểm pickleball cầu lông chia tiền sân"),
-    ("VN", "vi", "vn", "chụp ảnh thẻ 3x4 4x6 nền xanh tại nhà"),
-    ("VN", "vi", "vn", "sổ tiêm phòng chăm sóc thú cưng chó mèo"),
-    ("VN", "vi", "vn", "chăm sóc cây cảnh tưới nước lan bonsai"),
-    ("VN", "vi", "vn", "sổ ghi nợ thu chi tiệm tạp hóa offline"),
-    ("VN", "vi", "vn", "lịch trực ca kíp điều dưỡng bảo vệ"),
-    ("VN", "vi", "vn", "tính lãi suất vay mua nhà trả góp"),
+    ("VN", "vi", "vn", "tra cứu phạt nguội biển số xe ô tô xe máy"),
+    ("VN", "vi", "vn", "quản lý phòng trọ nhà trọ tính điện nước"),
+    ("VN", "vi", "vn", "tạo hóa đơn in bill bluetooth bán hàng"),
+    ("VN", "vi", "vn", "dịch màn hình chơi game đọc truyện"),
+    ("VN", "vi", "vn", "tạo ảnh thẻ 3x4 4x6 nền xanh tại nhà"),
+    ("VN", "vi", "vn", "điều khiển tivi điều hòa hồng ngoại"),
+    ("VN", "vi", "vn", "ôn thi bằng lái xe máy ô tô 600 câu"),
+    ("VN", "vi", "vn", "chấm công tính lương tăng ca công nhân"),
+    ("VN", "vi", "vn", "tính vật liệu xây dựng gạch sắt thép bê tông"),
+    ("VN", "vi", "vn", "xóa vật thể tách nền ảnh miễn phí"),
+    ("VN", "vi", "vn", "quản lý thu chi bán hàng tạp hóa"),
 ]
-
-# Saturated mega-categories to reject/penalize unless ultra-specialized
-RED_OCEAN_MAX_TOP_INSTALLS = 5_000_000  # Skip niches dominated by 5M+ healthy apps
-ABANDONED_MONTHS_THRESHOLD = 15         # Apps untouched for >= 15 months = Abandoned Goldmine!
 
 PAIN_REVIEW_TERMS = [
     "ad", "ads", "paywall", "subscription", "expensive", "offline", "login",
     "export", "crash", "bug", "android 14", "android 15", "android 16", "outdated",
     "abandoned", "stopped working", "won't open", "doesn't work", "missing", "wish",
-    "need", "greedy", "limit", "backup", "sync",
+    "need", "greedy", "limit", "backup", "sync", "scam", "weekly", "charge",
     "quảng cáo", "thu phí", "đắt", "bắt đăng nhập", "mất dữ liệu", "lỗi", "văng",
     "không mở được", "lâu rồi không cập nhật", "ngoại tuyến", "offline", "xuất file",
-    "pdf", "excel", "zalo", "thiếu", "ước gì", "cũ quá",
+    "pdf", "excel", "zalo", "thiếu", "ước gì", "cũ quá", "lag", "chậm",
 ]
 
 # ---------------------------------------------------------------------------
-# Bot 2: PainHunterBot v2 — Zero-to-One App Requests & Automation Hack Subreddits
+# Bot 2: PainHunterBot — High-Traction App Requests & Automation Workarounds
 # ---------------------------------------------------------------------------
 REDDIT_SUBREDDITS = [
-    ("somebodymakethis", "Both", False),   # People explicitly asking for an app that doesn't exist
-    ("appideas", "Both", False),           # Raw missing app ideas
-    ("androidapps", "Android", True),      # STRICT request-only mode (skip promo posts!)
-    ("tasker", "Android", False),          # People hacking Tasker scripts because NO standalone app exists!
-    ("automateuser", "Android", False),    # Android automation workarounds = missing app ideas!
-    ("shortcuts", "iOS->Android Port", False),  # Popular iOS Shortcuts missing on Android!
-    ("selfhosted", "Web", False),          # Self-hosted tools often missing an Android companion app
-    ("microsaas", "Web", False),           # Niche micro-SaaS problems
+    ("androidapps", "Android", True),
+    ("somebodymakethis", "Both", False),
+    ("appideas", "Both", False),
+    ("tasker", "Android", False),
+    ("automateuser", "Android", False),
+    ("shortcuts", "iOS->Android Port", False),
+    ("selfhosted", "Web", False),
+    ("microsaas", "Web", False),
 ]
 
 STRICT_REQUEST_PHRASES = [
@@ -192,10 +194,9 @@ PAIN_INTENT_PATTERNS = [
     "alternative to", "wish there was", "someone make", "somebody make",
     "why is there no", "why doesn't", "willing to pay", "would pay for",
     "without subscription", "no subscription", "one-time", "offline",
-    "automate", "automatically", "trigger", "when i receive", "every time",
-    "notification", "widget", "shortcut", "tasker", "script", "workaround",
-    "can't find", "cannot find", "missing", "companion app", "mobile client",
-    "android",
+    "automate", "automatically", "trigger", "notification", "widget",
+    "shortcut", "tasker", "workaround", "can't find", "cannot find",
+    "missing", "companion app", "mobile client", "android",
 ]
 
 HN_SEARCH_QUERIES = [
@@ -205,32 +206,30 @@ HN_SEARCH_QUERIES = [
 ]
 
 # ---------------------------------------------------------------------------
-# Bot 3: LaunchWrapperBot v2 — Unwrapped CLI/AI/Self-Hosted Tools & Web-Only Launches
+# Bot 3: LaunchWrapperBot — High-Star Unwrapped GitHub Tools (>100*) & PH Launches
 # ---------------------------------------------------------------------------
 GITHUB_SEARCH_QUERIES = [
-    ("CLI/Python/Rust tools (Wrap to App)", "cli+OR+tool+OR+converter+OR+downloader+OR+ocr+OR+transcription+stars:>50"),
-    ("Self-hosted missing Mobile Client", "self-hosted+OR+local-first+OR+homelab+stars:>40"),
-    ("On-device AI / Media / Utility", "whisper+OR+ollama+OR+llama+OR+ffmpeg+OR+pdf+tool+stars:>60"),
-    ("Niche Android / Kotlin / Flutter", "android+OR+kotlin+OR+flutter+utility+OR+offline+stars:>20"),
+    ("CLI/Media/OCR tools (>100★)", "cli+OR+tool+OR+converter+OR+downloader+OR+ocr+OR+transcription+stars:>100"),
+    ("Self-hosted missing Mobile App (>100★)", "self-hosted+OR+local-first+OR+homelab+stars:>100"),
+    ("On-device AI / Audio / Video (>100★)", "whisper+OR+ollama+OR+llama+OR+ffmpeg+OR+pdf+tool+stars:>100"),
+    ("Fast-growing Android Utility (>40★)", "android+OR+kotlin+OR+flutter+utility+OR+offline+stars:>40"),
 ]
 
 # ---------------------------------------------------------------------------
-# Bot 4: DemandRadarBot v2 — Missing-App & Niche Trade Search Demand (US + VN)
+# Bot 4: DemandRadarBot — High-Volume Daily Utility Search Demand (US + VN)
 # ---------------------------------------------------------------------------
 AUTOCOMPLETE_SEEDS = [
-    # US: High-intent unmet-need & niche utility queries
-    ("US", "en", "is there an app that "),
+    ("US", "en", "best free android app for "),
     ("US", "en", "app to automatically "),
-    ("US", "en", "android app for tracking "),
-    ("US", "en", "offline calculator app for "),
+    ("US", "en", "android alternative to "),
+    ("US", "en", "offline android app for "),
     ("US", "en", "free online tool to "),
-    ("US", "en", "simple logbook app for "),
-    # VN: Hyper-local unmet needs, trades, shop owners, daily tools
-    ("VN", "vi", "có app nào giúp "),
-    ("VN", "vi", "app dành cho "),
-    ("VN", "vi", "ứng dụng tính "),
-    ("VN", "vi", "phần mềm quản lý "),
-    ("VN", "vi", "cách tự động trên điện thoại "),
+    ("US", "en", "is there an app that "),
+    ("VN", "vi", "app đọc thông báo "),
+    ("VN", "vi", "app tra cứu "),
+    ("VN", "vi", "ứng dụng quản lý "),
+    ("VN", "vi", "app dịch màn hình "),
+    ("VN", "vi", "app tạo ảnh "),
     ("VN", "vi", "web công cụ miễn phí "),
 ]
 

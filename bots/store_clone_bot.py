@@ -1,4 +1,4 @@
-"""Bot 1 (v2 Blue Ocean): Strict iOS-Only Port Finder + Abandoned Google Play App Goldmine + Low-Competition Micro-Niche Scanner."""
+"""Bot 1 (v3 Goldilocks): Rising Young Apps (2025-2026 >=80K installs) + Proven-Demand iOS Ports (iTunes Lookup userRatingCount) + High-Demand Weak/Abandoned Play Leaders."""
 
 from __future__ import annotations
 
@@ -15,12 +15,18 @@ from google_play_scraper import Sort, app as gp_app, reviews, search as gp_searc
 from config import (
     ABANDONED_MONTHS_THRESHOLD,
     APPLE_RSS_FEEDS,
+    IOS_BREAKOUT_MAX_MONTHS,
+    IOS_BREAKOUT_MIN_RATINGS,
+    IOS_MIN_PROVEN_RATINGS,
+    MAX_HEALTHY_GIANT_INSTALLS,
+    MIN_NICHE_TOP3_INSTALLS,
     PAIN_REVIEW_TERMS,
-    PLAY_STORE_MICRO_NICHES,
-    RED_OCEAN_MAX_TOP_INSTALLS,
+    PLAY_STORE_GOLDILOCKS_NICHES,
     SKIP_APP_KEYWORDS,
     USEFUL_IOS_GENRES,
     USER_AGENT,
+    YOUNG_APP_MAX_AGE_MONTHS,
+    YOUNG_APP_MIN_INSTALLS,
 )
 
 HEADERS = {"User-Agent": USER_AGENT}
@@ -36,16 +42,56 @@ def _is_skipped_brand(name: str, artist: str = "") -> bool:
     return any(kw in blob for kw in SKIP_APP_KEYWORDS)
 
 
-def _months_since(ts: int | float | None) -> float | None:
+def _months_since_ts(ts: int | float | None) -> float | None:
     if not ts:
         return None
     now = datetime.datetime.now(datetime.timezone.utc).timestamp()
     return round(max(0.0, (now - float(ts)) / (30.4 * 86400)), 1)
 
 
+def parse_play_release_months(released_str: str | None) -> float | None:
+    """Parse Google Play released date in both English ('Oct 30, 2025') and Vietnamese ('15 thg 10, 2025')."""
+    if not released_str:
+        return None
+    s = released_str.strip()
+    dt: datetime.datetime | None = None
+
+    # Vietnamese format: '15 thg 10, 2025'
+    m_vi = re.match(r"^(\d{1,2})\s+thg\s+(\d{1,2}),?\s+(\d{4})$", s, flags=re.IGNORECASE)
+    if m_vi:
+        try:
+            dt = datetime.datetime(int(m_vi.group(3)), int(m_vi.group(2)), int(m_vi.group(1)), tzinfo=datetime.timezone.utc)
+        except ValueError:
+            dt = None
+
+    if dt is None:
+        for fmt in ("%b %d, %Y", "%B %d, %Y", "%d %b %Y", "%Y-%m-%d"):
+            try:
+                dt = datetime.datetime.strptime(s, fmt).replace(tzinfo=datetime.timezone.utc)
+                break
+            except ValueError:
+                continue
+
+    if dt is None:
+        return None
+    now = datetime.datetime.now(datetime.timezone.utc)
+    return round(max(0.0, (now - dt).days / 30.4), 1)
+
+
+def _months_since_iso(iso_str: str | None) -> float | None:
+    if not iso_str:
+        return None
+    try:
+        dt = datetime.datetime.strptime(iso_str[:10], "%Y-%m-%d").replace(tzinfo=datetime.timezone.utc)
+        now = datetime.datetime.now(datetime.timezone.utc)
+        return round(max(0.0, (now - dt).days / 30.4), 1)
+    except Exception:
+        return None
+
+
 def _fmt_installs(n: int | None) -> str:
     if not n:
-        return "N/A"
+        return "0"
     if n >= 1_000_000:
         return f"{n / 1_000_000:.1f}M"
     if n >= 1_000:
@@ -53,8 +99,31 @@ def _fmt_installs(n: int | None) -> str:
     return str(n)
 
 
-def _match_app_on_play_strict(app_name: str, country: str = "us") -> dict[str, Any]:
-    """Check if an iOS app truly lacks an Android version or has a broken/abandoned Android port."""
+def _batch_itunes_lookup(app_ids: list[str], country: str) -> dict[str, dict[str, Any]]:
+    """Query Apple iTunes Lookup API in one call to get REAL userRatingCount & releaseDate (kills fake top-chart illusions!)."""
+    if not app_ids:
+        return {}
+    out: dict[str, dict[str, Any]] = {}
+    for start in range(0, len(app_ids), 40):
+        chunk = app_ids[start : start + 40]
+        try:
+            r = requests.get(
+                "https://itunes.apple.com/lookup",
+                params={"id": ",".join(chunk), "country": country.lower()},
+                headers=HEADERS,
+                timeout=12,
+            )
+            r.raise_for_status()
+            for item in r.json().get("results", []):
+                tid = str(item.get("trackId") or "")
+                if tid:
+                    out[tid] = item
+        except Exception as e:
+            print(f"[store_clone_bot] iTunes Lookup ({country}) error: {e}")
+    return out
+
+
+def _match_app_on_play(app_name: str, country: str = "us") -> dict[str, Any]:
     base_name = re.split(r"[:\-–—|•]", app_name)[0].strip()
     query = base_name if len(base_name) >= 3 else app_name
     lang = "vi" if country.lower() == "vn" else "en"
@@ -80,7 +149,7 @@ def _match_app_on_play_strict(app_name: str, country: str = "us") -> dict[str, A
             if app_id:
                 try:
                     detail = gp_app(app_id, lang=lang, country=country.lower())
-                    months_old = _months_since(detail.get("updated"))
+                    months_old = _months_since_ts(detail.get("updated"))
                     real_installs = int(detail.get("realInstalls") or 0)
                     last_updated = detail.get("lastUpdatedOn") or ""
                 except Exception:
@@ -102,36 +171,36 @@ def _match_app_on_play_strict(app_name: str, country: str = "us") -> dict[str, A
 
 def _parse_apple_entries(data: dict[str, Any]) -> list[dict[str, Any]]:
     feed = data.get("feed", {})
-    if "entry" in feed and isinstance(feed["entry"], list):
-        parsed = []
-        for e in feed["entry"]:
-            name = (e.get("im:name", {}) or {}).get("label", "").strip()
-            artist = (e.get("im:artist", {}) or {}).get("label", "").strip()
-            cat = ((e.get("category", {}) or {}).get("attributes", {}) or {}).get("label", "")
-            price = (e.get("im:price", {}) or {}).get("label", "")
-            desc = (e.get("summary", {}) or {}).get("label", "").strip()
-            link_obj = e.get("link")
-            url = ""
-            if isinstance(link_obj, list) and link_obj:
-                url = (link_obj[0].get("attributes") or {}).get("href", "")
-            elif isinstance(link_obj, dict):
-                url = (link_obj.get("attributes") or {}).get("href", "")
-            parsed.append(
-                {
-                    "name": name,
-                    "artist": artist,
-                    "genres": [cat] if cat else [],
-                    "price": price,
-                    "description": desc[:500],
-                    "url": url,
-                }
-            )
-        return parsed
-    return []
+    parsed = []
+    for e in feed.get("entry", []) if isinstance(feed.get("entry"), list) else []:
+        app_id = ((e.get("id", {}) or {}).get("attributes", {}) or {}).get("im:id", "")
+        name = (e.get("im:name", {}) or {}).get("label", "").strip()
+        artist = (e.get("im:artist", {}) or {}).get("label", "").strip()
+        cat = ((e.get("category", {}) or {}).get("attributes", {}) or {}).get("label", "")
+        price = (e.get("im:price", {}) or {}).get("label", "")
+        desc = (e.get("summary", {}) or {}).get("label", "").strip()
+        link_obj = e.get("link")
+        url = ""
+        if isinstance(link_obj, list) and link_obj:
+            url = (link_obj[0].get("attributes") or {}).get("href", "")
+        elif isinstance(link_obj, dict):
+            url = (link_obj.get("attributes") or {}).get("href", "")
+        parsed.append(
+            {
+                "id": str(app_id),
+                "name": name,
+                "artist": artist,
+                "genres": [cat] if cat else [],
+                "price": price,
+                "description": desc[:480],
+                "url": url,
+            }
+        )
+    return parsed
 
 
-def scan_strict_ios_only_gaps(max_hits_per_feed: int = 4) -> list[dict[str, Any]]:
-    """STRICT Blue Ocean iOS->Android scanner: ONLY keeps iOS apps 100% missing on Play Store or broken/abandoned on Android."""
+def scan_ios_proven_demand_gaps(max_hits_per_feed: int = 3) -> list[dict[str, Any]]:
+    """Find iOS apps with PROVEN MASS DEMAND (iTunes Lookup userRatingCount >= 500 or fast breakout) missing/weak on Android."""
     signals: list[dict[str, Any]] = []
     seen_names: set[str] = set()
 
@@ -144,77 +213,96 @@ def scan_strict_ios_only_gaps(max_hits_per_feed: int = 4) -> list[dict[str, Any]
             print(f"[store_clone_bot] Apple RSS {market}/{chart_type} error: {e}")
             continue
 
-        found = 0
-        checked = 0
+        # Filter to useful non-giant genres first, then batch lookup REAL rating counts!
+        candidates = []
         for rank, item in enumerate(items, start=1):
-            if found >= max_hits_per_feed or checked >= 14:
-                break
-            name = item["name"]
-            artist = item["artist"]
-            genres = item["genres"]
-            price = item["price"]
-            desc = item["description"]
-            if not name or _is_skipped_brand(name, artist):
+            if not item["name"] or not item["id"] or _is_skipped_brand(item["name"], item["artist"]):
                 continue
-            if genres and not any(g in USEFUL_IOS_GENRES for g in genres):
+            if item["genres"] and not any(g in USEFUL_IOS_GENRES for g in item["genres"]):
                 continue
-            norm = _normalize_name(name)
+            norm = _normalize_name(item["name"])
             if norm in seen_names:
                 continue
-            seen_names.add(norm)
+            candidates.append((rank, item, norm))
 
+        # Always lookup in US too when VN has small rating count, to see true global user base
+        lookup_local = _batch_itunes_lookup([c[1]["id"] for c in candidates], country=market)
+        lookup_us = _batch_itunes_lookup([c[1]["id"] for c in candidates], country="us") if market != "US" else lookup_local
+
+        found = 0
+        checked = 0
+        for rank, item, norm in candidates:
+            if found >= max_hits_per_feed or checked >= 14:
+                break
+            info = lookup_local.get(item["id"]) or lookup_us.get(item["id"]) or {}
+            info_us = lookup_us.get(item["id"]) or {}
+
+            ratings_local = int(info.get("userRatingCount") or 0)
+            ratings_us = int(info_us.get("userRatingCount") or 0)
+            ratings_count = max(ratings_local, ratings_us)
+            ios_score = round(float(info.get("averageUserRating") or info_us.get("averageUserRating") or 0), 2)
+            release_date = (info.get("releaseDate") or info_us.get("releaseDate") or "")[:10]
+            age_months = _months_since_iso(release_date) or 99.0
+            price_fmt = info.get("formattedPrice") or item["price"]
+
+            # STRICT PROVEN DEMAND GATE: Kill fake 3-rating illusions!
+            is_proven_big = ratings_count >= IOS_MIN_PROVEN_RATINGS
+            is_fast_breakout = age_months <= IOS_BREAKOUT_MAX_MONTHS and ratings_count >= IOS_BREAKOUT_MIN_RATINGS
+            if not (is_proven_big or is_fast_breakout):
+                continue
+
+            seen_names.add(norm)
             checked += 1
-            gp_check = _match_app_on_play_strict(name, country=market.lower())
+            gp_check = _match_app_on_play(item["name"], country=market.lower())
             time.sleep(0.3)
 
             status = gp_check.get("status")
             android_score = gp_check.get("android_score", 5.0)
             months_old = gp_check.get("months_since_update") or 0
 
-            # STRICT RULE: Skip if a healthy, actively updated Android version already exists!
             if status == "missing_on_android":
                 gap_note = (
-                    f"XÁC MINH 100% CHƯA CÓ TRÊN GOOGLE PLAY {market}! "
-                    f"(Kết quả gần nhất trên Play: '{gp_check.get('closest_android', 'None')}'). "
-                    "Kèo iOS-Only độc quyền cực thơm để Port đầu tiên sang Android."
+                    f"CẦU ĐÃ CHỨNG MINH ({ratings_count:,} đánh giá thật trên iOS, {ios_score}★, phát hành {release_date}) "
+                    f"NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Google Play {market}!"
                 )
-                engagement = 97 if chart_type == "top-paid" else 88
-                signal_type = "ios_strictly_missing_android"
-            elif status == "exists" and ((0 < android_score < 3.85) or months_old >= ABANDONED_MONTHS_THRESHOLD):
+                engagement = 97.0 if ratings_count >= 2000 else 92.0
+                signal_type = "ios_proven_demand_gap"
+            elif status == "exists" and ((0 < android_score < 3.95) or months_old >= ABANDONED_MONTHS_THRESHOLD):
                 gap_note = (
-                    f"Bản Android ({gp_check.get('android_title')}) cực yếu hoặc bị bỏ hoang: "
-                    f"{android_score}★, cập nhật cuối {gp_check.get('last_updated') or 'N/A'} ({months_old} tháng trước)."
+                    f"CẦU LỚN ĐÃ CHỨNG MINH ({ratings_count:,} đánh giá iOS, {ios_score}★) "
+                    f"NHƯNG bản Android ({gp_check.get('android_title')}) cực yếu/cũ: "
+                    f"{android_score}★, cập nhật cuối {gp_check.get('last_updated') or 'N/A'}."
                 )
-                engagement = 90
-                signal_type = "ios_abandoned_or_broken_android"
+                engagement = 93.0
+                signal_type = "ios_proven_weak_android"
             else:
-                # Healthy Android version already exists -> DROP IT!
                 continue
 
             found += 1
-            price_tag = f" | Giá: {price}" if price and price.lower() != "free" else ""
+            price_tag = f" | {price_fmt}" if price_fmt and price_fmt.lower() != "free" else ""
             summary = (
-                f"App iOS-Only #{rank} bảng {chart_type} tại {market}: {name}{price_tag} (Dev: {artist}). "
-                f"Thể loại: {', '.join(genres)}. {gap_note} "
-                + (f"Mô tả App Store: {desc}" if desc else "")
+                f"App iOS ĐÔNG KHÁCH THẬT #{rank} ({market} {chart_type}): {item['name']}{price_tag} "
+                f"— {ratings_count:,} ratings ({ios_score}★), phát hành {release_date}. "
+                f"Thể loại: {', '.join(item['genres'])}. {gap_note} "
+                + (f"Mô tả: {item['description']}" if item["description"] else "")
             )
             signals.append(
                 {
                     "source_bot": "store_clone_bot",
-                    "source_name": f"App Store {market} iOS-Only ({chart_type})",
+                    "source_name": f"App Store {market} Proven ({ratings_count:,}★)",
                     "signal_type": signal_type,
                     "market": market,
                     "platform_hint": "iOS->Android Port",
-                    "title": f"[iOS-ONLY #{rank} {market}{price_tag}] {name} — {', '.join(genres[:2])}",
+                    "title": f"[iOS {ratings_count:,} ratings{price_tag}] {item['name']} — {', '.join(item['genres'][:2])}",
                     "summary": summary.strip(),
                     "url": item["url"],
                     "engagement_score": engagement,
                     "metadata": {
                         "ios_rank": rank,
-                        "chart_type": chart_type,
-                        "price": price,
-                        "artist": artist,
-                        "genres": genres,
+                        "ios_ratings_count": ratings_count,
+                        "ios_score": ios_score,
+                        "release_date": release_date,
+                        "price": price_fmt,
                         "play_check": gp_check,
                     },
                 }
@@ -222,15 +310,21 @@ def scan_strict_ios_only_gaps(max_hits_per_feed: int = 4) -> list[dict[str, Any]
     return signals
 
 
-def scan_abandoned_and_low_comp_niches(niches_per_run: int = 10) -> list[dict[str, Any]]:
-    """Scan Blue-Ocean Micro-Niches on Google Play: find Abandoned Apps (>15m untouched) or Low-Competition niches (<500K top installs). Auto-rejects Red Ocean!"""
+def scan_play_goldilocks_niches(niches_per_run: int = 12) -> list[dict[str, Any]]:
+    """Goldilocks ('Vùng Vàng') Play Store Scanner:
+    - REJECTS Ghost Towns (Top 3 combined installs < 180K)
+    - REJECTS Pure Red Oceans (>=3 healthy giants >=25M with no young breakout)
+    - HUNTS: (1) Rising Young Apps (released 2025-2026 & already >=80K installs!)
+             (2) High-Demand Abandoned Apps (>=100K installs, untouched >=12m)
+             (3) High-Demand Weak Leaders (niche 200K-20M installs, major app <4.0★)
+    """
     signals: list[dict[str, Any]] = []
     day_idx = datetime.datetime.now(datetime.timezone.utc).timetuple().tm_yday
 
-    us_niches = [n for n in PLAY_STORE_MICRO_NICHES if n[0] == "US"]
-    vn_niches = [n for n in PLAY_STORE_MICRO_NICHES if n[0] == "VN"]
-    pick_us = max(2, niches_per_run // 2)
-    pick_vn = max(2, niches_per_run - pick_us)
+    us_niches = [n for n in PLAY_STORE_GOLDILOCKS_NICHES if n[0] == "US"]
+    vn_niches = [n for n in PLAY_STORE_GOLDILOCKS_NICHES if n[0] == "VN"]
+    pick_us = max(3, (niches_per_run * 7) // 12)
+    pick_vn = max(3, niches_per_run - pick_us)
 
     selected = []
     for i in range(min(pick_us, len(us_niches))):
@@ -242,44 +336,42 @@ def scan_abandoned_and_low_comp_niches(niches_per_run: int = 10) -> list[dict[st
 
     for market, lang, country, query in selected:
         try:
-            hits = gp_search(query, lang=lang, country=country, n_hits=6)
+            hits = gp_search(query, lang=lang, country=country, n_hits=8)
         except Exception as e:
-            print(f"[store_clone_bot] Play micro-niche '{query}' error: {e}")
+            print(f"[store_clone_bot] Play search '{query}' error: {e}")
             continue
 
-        # Inspect top 4 results' REAL installs and LAST UPDATED date!
         inspected: list[dict[str, Any]] = []
-        healthy_giants = 0
-
-        for h in (hits or [])[:5]:
+        for h in (hits or [])[:6]:
             app_id = h.get("appId")
             title = h.get("title", "")
             if not app_id or _is_skipped_brand(title):
                 continue
             try:
                 detail = gp_app(app_id, lang=lang, country=country)
-                time.sleep(0.25)
+                time.sleep(0.22)
             except Exception:
                 continue
 
             real_installs = int(detail.get("realInstalls") or 0)
+            ratings_cnt = int(detail.get("ratings") or 0)
             score = round(float(detail.get("score") or 0), 2)
-            months_old = _months_since(detail.get("updated"))
-            last_updated = detail.get("lastUpdatedOn") or "Unknown"
-
-            if real_installs >= RED_OCEAN_MAX_TOP_INSTALLS and score >= 4.35 and (months_old or 0) < 12:
-                healthy_giants += 1
+            months_since_upd = _months_since_ts(detail.get("updated")) or 0.0
+            age_months = parse_play_release_months(detail.get("released"))
+            released_str = detail.get("released") or "N/A"
+            last_updated = detail.get("lastUpdatedOn") or "N/A"
 
             inspected.append(
                 {
                     "app_id": app_id,
                     "title": detail.get("title") or title,
                     "real_installs": real_installs,
+                    "ratings_cnt": ratings_cnt,
                     "score": score,
-                    "months_old": months_old or 0.0,
+                    "months_since_upd": months_since_upd,
+                    "age_months": age_months,
+                    "released": released_str,
                     "last_updated": last_updated,
-                    "contains_ads": bool(detail.get("containsAds")),
-                    "offers_iap": bool(detail.get("offersIAP")),
                     "summary": (detail.get("summary") or "")[:200],
                 }
             )
@@ -287,21 +379,58 @@ def scan_abandoned_and_low_comp_niches(niches_per_run: int = 10) -> list[dict[st
         if not inspected:
             continue
 
-        # ANTI-RED-OCEAN RULE: If >= 2 healthy mega-giants dominate this niche, SKIP IT!
-        if healthy_giants >= 2:
-            print(f"   [store_clone_bot] Skipped red-ocean niche '{query}' ({healthy_giants} mega-apps >=5M).")
+        top3_demand = sum(sorted((x["real_installs"] for x in inspected), reverse=True)[:3])
+        healthy_giants = sum(
+            1 for x in inspected
+            if x["real_installs"] >= MAX_HEALTHY_GIANT_INSTALLS and x["score"] >= 4.4 and x["months_since_upd"] < 12
+        )
+
+        # 1) Check for Rising Young Breakout Apps (2025-2026 released & already >= 80K installs!)
+        young_breakouts = [
+            x for x in inspected
+            if x["age_months"] is not None
+            and x["age_months"] <= YOUNG_APP_MAX_AGE_MONTHS
+            and YOUNG_APP_MIN_INSTALLS <= x["real_installs"] <= 15_000_000
+        ]
+        # 2) Check for High-Demand Abandoned Apps (>= 80K installs & >= 12m untouched)
+        abandoned_big = [
+            x for x in inspected
+            if x["real_installs"] >= 80_000 and x["months_since_upd"] >= ABANDONED_MONTHS_THRESHOLD
+        ]
+        # 3) Check for High-Demand Weak Leaders (>= 100K installs & rating < 4.1★)
+        weak_big = [
+            x for x in inspected
+            if x["real_installs"] >= 100_000 and 0 < x["score"] < 4.15
+        ]
+
+        # GATE 1: Kill Ghost Towns!
+        if top3_demand < MIN_NICHE_TOP3_INSTALLS and not young_breakouts:
+            print(f"   [store_clone_bot] Skipped GHOST TOWN '{query}' (Top3 total only {_fmt_installs(top3_demand)}).")
             continue
 
-        # Prioritize: (1) Abandoned Goldmines (10K-3M installs, >=15 months without update), (2) Weak/Low-comp leaders
-        abandoned = [
-            x for x in inspected
-            if x["months_old"] >= ABANDONED_MONTHS_THRESHOLD and x["real_installs"] >= 5_000
-        ]
-        max_installs_in_niche = max((x["real_installs"] for x in inspected), default=0)
+        # GATE 2: Kill Pure Red Oceans (unless a young 2025-2026 app JUST broke in!)
+        if healthy_giants >= 3 and not young_breakouts:
+            print(f"   [store_clone_bot] Skipped RED OCEAN '{query}' ({healthy_giants} healthy giants >=25M).")
+            continue
 
-        targets = abandoned[:1] if abandoned else sorted(inspected, key=lambda x: (x["score"] or 5.0, -x["real_installs"]))[:1]
+        chosen_targets: list[tuple[str, dict[str, Any]]] = []
+        if young_breakouts:
+            young_breakouts.sort(key=lambda x: x["real_installs"], reverse=True)
+            chosen_targets.append(("rising_young_app", young_breakouts[0]))
+        if abandoned_big and (not chosen_targets or abandoned_big[0]["app_id"] != chosen_targets[0][1]["app_id"]):
+            abandoned_big.sort(key=lambda x: x["real_installs"], reverse=True)
+            chosen_targets.append(("high_demand_abandoned", abandoned_big[0]))
+        if not chosen_targets and weak_big:
+            weak_big.sort(key=lambda x: x["score"])
+            chosen_targets.append(("high_demand_weak_leader", weak_big[0]))
+        if not chosen_targets:
+            # Fallback to highest-demand mid-size app (<15M) in proven niche
+            mids = [x for x in inspected if 100_000 <= x["real_installs"] <= 15_000_000]
+            if mids:
+                mids.sort(key=lambda x: (x["score"] or 5.0))
+                chosen_targets.append(("high_demand_weak_leader", mids[0]))
 
-        for target in targets:
+        for sig_type, target in chosen_targets[:2]:
             app_id = target["app_id"]
             if app_id in seen_app_ids:
                 continue
@@ -316,69 +445,66 @@ def scan_abandoned_and_low_comp_niches(niches_per_run: int = 10) -> list[dict[st
                         lang=lang,
                         country=country,
                         sort=Sort.NEWEST,
-                        count=10,
+                        count=12,
                         filter_score_with=star,
                     )
                     for rv in revs or []:
                         text = (rv.get("content") or "").strip().replace("\n", " ")
-                        if len(text) < 20:
+                        if len(text) < 22:
                             continue
                         low = text.lower()
                         for t in PAIN_REVIEW_TERMS:
                             if t in low:
                                 pain_counter[t] += 1
-                        bad_reviews.append(f"[{star}★] {text[:200]}")
+                        bad_reviews.append(f"[{star}★] {text[:210]}")
                 except Exception:
                     continue
-                time.sleep(0.25)
+                time.sleep(0.22)
 
-            is_abandoned = target["months_old"] >= ABANDONED_MONTHS_THRESHOLD
-            is_low_comp = max_installs_in_niche < 500_000
-
-            if is_abandoned:
-                sig_type = "abandoned_goldmine"
-                badge_txt = (
-                    f"APP BỊ BỎ RƠI ({target['months_old']} tháng chưa update, lần cuối {target['last_updated']}) "
-                    f"nhưng từng đạt {_fmt_installs(target['real_installs'])} lượt tải!"
+            if sig_type == "rising_young_app":
+                headline = (
+                    f"APP TRẺ BÙNG NỔ (Mới ra {target['released']} — {target['age_months']} tháng tuổi "
+                    f"nhưng đã đạt {_fmt_installs(target['real_installs'])} lượt tải, {target['score']}★)!"
+                )
+                engagement = 98.0
+                tag_prefix = f"APP TRẺ {_fmt_installs(target['real_installs'])}"
+            elif sig_type == "high_demand_abandoned":
+                headline = (
+                    f"ĐÔNG KHÁCH NHƯNG BỊ BỎ HOANG ({_fmt_installs(target['real_installs'])} lượt tải, "
+                    f"nhưng {target['months_since_upd']} tháng chưa update từ {target['last_updated']})!"
                 )
                 engagement = 94.0
-            elif is_low_comp:
-                sig_type = "low_competition_niche"
-                badge_txt = (
-                    f"NGÁCH ÍT ĐỐI THỦ (App lớn nhất cả ngách chỉ {_fmt_installs(max_installs_in_niche)} tải, "
-                    f"target {target['score']}★) → Rất dễ leo Top #1 ASO!"
-                )
-                engagement = 89.0
+                tag_prefix = f"BỎ HOANG {_fmt_installs(target['real_installs'])}"
             else:
-                sig_type = "weak_niche_leader"
-                badge_txt = (
-                    f"NGÁCH NGỎ (App đầu bảng {_fmt_installs(target['real_installs'])} tải, điểm {target['score']}★, "
-                    f"update {target['last_updated']})."
+                headline = (
+                    f"ĐÔNG KHÁCH NHƯNG ĐỐI THỦ YẾU ({_fmt_installs(target['real_installs'])} lượt tải, "
+                    f"rating chỉ {target['score']}★, khách chửi nhiều)!"
                 )
-                engagement = 82.0
+                engagement = 90.0
+                tag_prefix = f"ĐÔNG KHÁCH {_fmt_installs(target['real_installs'])} | {target['score']}★"
 
-            competitor_snapshot = ", ".join(
-                f"{x['title'][:28]} ({_fmt_installs(x['real_installs'])}, {x['score']}★, upd {x['last_updated']})"
+            top_pains = [k for k, _ in pain_counter.most_common(6)]
+            quote_block = " | ".join(bad_reviews[:6]) if bad_reviews else "App mới tăng trưởng cực nhanh."
+            comp_snap = ", ".join(
+                f"{x['title'][:26]} ({_fmt_installs(x['real_installs'])}, {x['score']}★, ra {x['released']})"
                 for x in inspected[:3]
             )
-            quote_block = " | ".join(bad_reviews[:5]) if bad_reviews else "Chưa có nhiều review mới (dấu hiệu ngách trống/app cũ)."
-            top_pains = [k for k, _ in pain_counter.most_common(5)]
 
             summary = (
-                f"Micro-Niche ({market}): '{query}'. {badge_txt} "
-                f"Đối thủ Top 3 thực tế trên Play Store: [{competitor_snapshot}]. "
-                f"App mẫu: {target['title']} ({target['summary']}). "
-                f"Lỗi khách phàn nàn: {', '.join(top_pains) or 'thiếu app hiện đại'}. "
-                f"Review 1-2★: {quote_block}"
+                f"Ngách VÙNG VÀNG ({market}): '{query}' — Tổng cầu Top 3: {_fmt_installs(top3_demand)} lượt tải thật. "
+                f"{headline} App mục tiêu: {target['title']} ({target['summary']}). "
+                f"Top 3 thực tế trên Play Store: [{comp_snap}]. "
+                f"Lỗi khách phàn nàn nhiều nhất: {', '.join(top_pains) or 'tối ưu UX/giá'}. "
+                f"Review 1-2★ mới nhất: {quote_block}"
             )
             signals.append(
                 {
                     "source_bot": "store_clone_bot",
-                    "source_name": f"Play Blue-Ocean ({market})",
+                    "source_name": f"Play Vùng Vàng ({market})",
                     "signal_type": sig_type,
                     "market": market,
                     "platform_hint": "Android",
-                    "title": f"[{'BỎ HOANG' if is_abandoned else 'NGÁCH MỞ'} {market} | {_fmt_installs(target['real_installs'])}] {query} — {target['title']}",
+                    "title": f"[{tag_prefix} | {market}] {target['title']} — {query}",
                     "summary": summary,
                     "url": f"https://play.google.com/store/apps/details?id={app_id}",
                     "engagement_score": engagement,
@@ -386,9 +512,10 @@ def scan_abandoned_and_low_comp_niches(niches_per_run: int = 10) -> list[dict[st
                         "app_id": app_id,
                         "niche_query": query,
                         "real_installs": target["real_installs"],
-                        "max_niche_installs": max_installs_in_niche,
-                        "months_since_update": target["months_old"],
-                        "last_updated": target["last_updated"],
+                        "top3_demand": top3_demand,
+                        "released": target["released"],
+                        "age_months": target["age_months"],
+                        "months_since_upd": target["months_since_upd"],
                         "rating": target["score"],
                         "top_pain_terms": top_pains,
                     },
@@ -397,45 +524,10 @@ def scan_abandoned_and_low_comp_niches(niches_per_run: int = 10) -> list[dict[st
     return signals
 
 
-def scan_fdroid_niche_utilities(limit: int = 5) -> list[dict[str, Any]]:
-    """Parse F-Droid Atom feed for specialized single-purpose offline Android tools."""
-    signals: list[dict[str, Any]] = []
-    try:
-        resp = requests.get("https://f-droid.org/feed.xml", headers=HEADERS, timeout=12)
-        resp.raise_for_status()
-        root = ET.fromstring(resp.content)
-        ns = {"atom": "http://www.w3.org/2005/Atom"}
-        for entry in root.findall("atom:entry", ns)[:limit]:
-            title = (entry.findtext("atom:title", "", ns) or "").strip()
-            link_el = entry.find("atom:link", ns)
-            url = link_el.attrib.get("href", "") if link_el is not None else ""
-            clean = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", entry.findtext("atom:summary", "", ns) or "")).strip()
-            if not title or len(clean) < 25:
-                continue
-            signals.append(
-                {
-                    "source_bot": "store_clone_bot",
-                    "source_name": "F-Droid Niche Utility",
-                    "signal_type": "fdroid_niche_utility",
-                    "market": "US",
-                    "platform_hint": "Android",
-                    "title": f"[F-Droid] {title}",
-                    "summary": f"Tiện ích mã nguồn mở chuyên biệt trên F-Droid (chưa thương mại hóa đẹp trên Play Store): {clean[:500]}",
-                    "url": url,
-                    "engagement_score": 68.0,
-                    "metadata": {"source": "fdroid"},
-                }
-            )
-    except Exception as e:
-        print(f"[store_clone_bot] F-Droid RSS error: {e}")
-    return signals
-
-
 def run(full: bool = False) -> list[dict[str, Any]]:
-    print("-> [Bot 1 v2: store_clone_bot] Hunting Strict iOS-Only Gaps + Abandoned Apps (>15m) + Low-Comp Micro-Niches...")
+    print("-> [Bot 1 v3 Goldilocks] Hunting Rising Young Apps (2025-2026) + Proven-Demand iOS Ports + Weak High-Demand Leaders...")
     signals: list[dict[str, Any]] = []
-    signals.extend(scan_strict_ios_only_gaps(max_hits_per_feed=5 if full else 3))
-    signals.extend(scan_abandoned_and_low_comp_niches(niches_per_run=16 if full else 10))
-    signals.extend(scan_fdroid_niche_utilities(limit=6 if full else 4))
-    print(f"   [store_clone_bot] Collected {len(signals)} verified Blue-Ocean signals.")
+    signals.extend(scan_ios_proven_demand_gaps(max_hits_per_feed=4 if full else 3))
+    signals.extend(scan_play_goldilocks_niches(niches_per_run=18 if full else 12))
+    print(f"   [store_clone_bot] Collected {len(signals)} proven-demand Goldilocks signals.")
     return signals

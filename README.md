@@ -1,43 +1,37 @@
-# IdeaRadar v2 — Săn Ý Tưởng Đại Dương Xanh (Android & WebApp)
+# IdeaRadar v3 — Săn Kèo Vùng Vàng (Đông Khách Thật · Vào Được)
 
-Hệ thống **5 con Bot tự động (Blue Ocean Edition)** chuyên săn ý tưởng **App Android (ưu tiên)** & **WebApp / PWA** **ÍT ĐỐI THỦ / CHƯA CÓ APP / APP CŨ BỊ BỎ HOANG** cho cả thị trường **Quốc tế (US/Global)** lẫn **Việt Nam (VN)** — tích hợp **kiểm chứng độ bão hòa trực tiếp trên Google Play Store** cho từng ý tưởng.
-
----
-
-## Điểm khác biệt của v2 (Chống Đại Dương Đỏ)
-
-1. **Tự động loại bỏ đại dương đỏ:** Không lãng phí thời gian vào các ngách bão hòa (`PDF scanner`, `sổ thu chi thường`, `ghi âm thường`, `to-do list`...). Nếu Top Google Play đã có ≥ 2 app khỏe mạnh `≥ 5M` lượt tải, bot tự loại hoặc phạt mạnh điểm cạnh tranh.
-2. **Săn App Bị Bỏ Rơi (`Abandoned Goldmine`):** Kiểm tra trực tiếp `lastUpdatedOn` & `realInstalls` trên Play Store — săn các app từng đạt `10K–2M` tải nhưng **> 15 tháng dev không cập nhật** (đang lỗi trên Android 14/15/16).
-3. **Lọc gắt `iOS-Only Port`:** Quét sâu Top 65 iOS Paid/Free (US + VN) và **chỉ giữ lại app 100% vắng bóng trên Google Play** (hoặc bản Android `< 3.85★` / bỏ hoang).
-4. **Đào nhu cầu *"Chưa có app"* & Automation Hacks:** Quét `r/SomebodyMakeThis`, `r/AppIdeas`, `r/androidapps` (chỉ lấy bài `[Request]`, loại bỏ bài tự quảng cáo), **`r/tasker`**, **`r/AutomateUser`**, **`r/shortcuts`** (những việc người dùng phải tự chế macro phức tạp vì chưa ai đóng gói thành app 1-chạm).
-5. **Kiểm chứng Google Play trực tiếp sau khi AI chấm điểm:** Mỗi ý tưởng Android được bot tự tra từ khóa ASO chính trên Play Store và gắn nhãn minh bạch (*Đại dương xanh · Đối thủ bỏ hoang · Ngách mở · Bão hòa*) kèm Top 3 đối thủ thực tế (lượt tải, rating, ngày cập nhật cuối).
+Hệ thống **5 con Bot tự động (Goldilocks "Vùng Vàng" Edition)** săn ý tưởng **App Android (ưu tiên)** & **WebApp / PWA** cho cả thị trường **Quốc tế (US/Global)** lẫn **Việt Nam (VN)** — loại bỏ **cả 2 thái cực**:
+- ❌ **Sa mạc ít người xài (Ghost Town):** Tổng lượt tải Top 3 Google Play `< 180K` hoặc app iOS chỉ có vài chục đánh giá ảo.
+- ❌ **Đại dương đỏ bão hòa (Red Ocean):** Ngách bị ≥ 2 ông lớn `≥ 25M` tải (`≥ 4.4★`) khóa chặt mà không có app trẻ nào bứt phá.
 
 ---
 
-## Kiến Trúc 5 Con Bot
+## 3 Mỏ Vàng Vùng Vàng (Cầu Đã Lớn, Cung Đang Hở)
 
-| Bot | File | Nhiệm vụ chính |
-|---|---|---|
-| **Bot 1 — StoreCloneBot v2** | `bots/store_clone_bot.py` | Săn **iOS-Only Exclusives (US + VN)**, **App Play Store bỏ hoang (>15 tháng)** & **Ngách nghề siêu hẹp** (vật liệu xây dựng, phòng trọ, hồ cá, mộc, tiệm nail/tóc, đọc tiền CK ngân hàng, chụp ảnh thẻ, thú cưng, cây cảnh...). |
-| **Bot 2 — PainHunterBot v2** | `bots/pain_hunter_bot.py` | Săn bài kêu gọi tạo app (`r/somebodymakethis`, `r/appideas`, strict `[Request]` trên `r/androidapps`), **Automation Workarounds (`r/tasker`, `r/automateuser`, `r/shortcuts`)** & **Hacker News (`Ask HN` / `Show HN`)**. |
-| **Bot 3 — LaunchWrapperBot v2** | `bots/launch_wrapper_bot.py` | Săn tool **GitHub mới tạo 30 ngày** (CLI/Python/Rust/AI local/Self-hosted **chưa có app Android**) & **Product Hunt** (tool Web/iOS/Mac chưa có bản Android). |
-| **Bot 4 — DemandRadarBot v2** | `bots/demand_radar_bot.py` | Quét **Google Autocomplete** theo cụm tìm kiếm *"có app nào giúp..."*, *"is there an app that..."*, *"app dành cho..."* (US + VN) & **Google Trends Tech/Utility**. |
-| **Bot 5 — IdeaAnalystBot v2** | `analyst.py` | **Gemini Free Tier** lọc rác, cấm đại dương đỏ, chấm 5 trục (/100) + **Live Play Store Competition Verifier** → xuất **Web Dashboard** (`docs/index.html`) và **Báo cáo Markdown** (`reports/LATEST.md`). |
+1. **App Trẻ Bùng Nổ (`Rising Young App` — Chuẩn AppMagic/SensorTower):**
+   - Đọc trực tiếp ngày phát hành (`released`) + lượt tải thật (`realInstalls`) trên Google Play (cả US & VN).
+   - Săn các app **mới ra mắt 2025–2026** nhưng đã cán mốc **`80K – 15M` lượt tải thật** → Chứng minh cùng lúc: **cực đông người xài** VÀ **người mới vẫn lên Top dễ dàng**.
+2. **iOS Đông Khách Thật → Android (`iOS Proven Demand`):**
+   - Dùng **Apple iTunes Lookup API** kiểm tra **`userRatingCount` thật** (loại bỏ hoàn toàn các app top Paid ảo chỉ có 3–30 đánh giá).
+   - Chỉ giữ app có **`≥ 500` đánh giá thật** (hoặc app mới `< 6` tháng tăng tốc `≥ 100` ratings) mà Google Play chưa có hoặc bản Android `< 3.95★`.
+3. **Đông Khách Nhưng Đối Thủ Yếu / Bỏ Hoang (`200K – 20M` tải):**
+   - Tổng cầu Top 3 `≥ 180K` lượt tải thật, nhưng đối thủ đang bị `< 4.1★` (quảng cáo bẩn, paywall cắt cổ, lag) hoặc bỏ cập nhật `> 12` tháng.
+   - Kèm **Bot 2 (`Reddit [Request]/Tasker/HN`)**, **Bot 3 (`GitHub >100★/Product Hunt`)**, **Bot 4 (`Google Search/Trends`)** và **Bot 5 (`Gemini AI + Dual Live Play Store Verifier`)**.
 
 ---
 
-## Chạy Cục Bộ & Tự Động Trên GitHub
+## Chạy Cục Bộ & Tự Động Hằng Ngày
 
 ```powershell
-# Chạy cục bộ 1 lệnh
+# Chạy toàn bộ 5 bot + kiểm chứng Play Store + dựng Dashboard
 python run_all.py
 
-# Quét sâu hơn (nhiều ngách hơn)
+# Quét sâu mở rộng
 python run_all.py --full
 
-# Chạy xong gửi Top ý tưởng qua Telegram
+# Chạy kèm gửi Top ý tưởng qua Telegram
 python run_all.py --telegram
 ```
 
-- **Web Dashboard online (tự cập nhật 07:00 sáng mỗi ngày):** https://lehunghup6-lang.github.io/android-idea-radar/
+- **Web Dashboard online (tự cập nhật 07:00 sáng hằng ngày):** https://lehunghup6-lang.github.io/android-idea-radar/
 - **Lịch chạy GitHub Actions:** `.github/workflows/daily_hunt.yml` (`0 0 * * *` UTC = 07:00 sáng giờ VN).

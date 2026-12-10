@@ -1,8 +1,8 @@
 # Báo Cáo Săn Ý Tưởng Android & WebApp — 2026-12-10
 
-- **Thời gian cập nhật (UTC):** `2026-12-10 04:42 UTC`
-- **Tín hiệu quét phiên này:** `75` (mới: `75`)
-- **Tổng ý tưởng trong kho:** `19` (Android ưu tiên: `18` | WebApp/PWA: `1`)
+- **Thời gian cập nhật (UTC):** `2026-12-10 04:48 UTC`
+- **Tín hiệu quét phiên này:** `83` (mới: `14`)
+- **Tổng ý tưởng trong kho:** `30` (Android ưu tiên: `26` | WebApp/PWA: `4`)
 
 ---
 
@@ -10,31 +10,47 @@
 
 | # | Điểm | Nền tảng | Thị trường | Ý tưởng | Loại cơ hội | Nguồn |
 |---:|---:|---|---|---|---|---|
-| 1 | **89** | Android App | Global + VN | RollieCam — Máy Ảnh Film 35mm Retro Vintage | Clone & Fix | [App Store VN (top-paid)](https://apps.apple.com/vn/app/rollies-35mm-film-camera/id6805318319?uo=2) |
-| 2 | **89** | Android App | Global (US) | ShiftMate — Quản Lý & Đổi Ca Làm Việc Cho Nhân Viên | Clone & Fix | [App Store US (top-paid)](https://apps.apple.com/us/app/hotschedules/id294934058?uo=2) |
-| 3 | **88** | Android App | Global (US) | PocketStudio — App Vẽ & Minh Họa Chuyên Nghiệp Cho Android (Procreate Alternative) | iOS Port Gap | [App Store US (top-paid)](https://apps.apple.com/us/app/procreate-pocket/id916366645?uo=2) |
-| 4 | **88** | iOS -> Android Port | Global (US) | RetroPod — Trình Phát Nhạc Vòng Xoay Cổ Điển Cho Android | iOS Port Gap | [App Store US (top-paid)](https://apps.apple.com/us/app/ivypod/id6823045499?uo=2) |
-| 5 | **88** | Android App | Việt Nam | ShiftLog — Sổ Chấm Công Ca & Tính Lương OT Cá Nhân Offline | Clone & Fix | [Google Play VN Reviews](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack) |
-| 6 | **87** | iOS -> Android Port | Việt Nam | YoungPhoto Android — App Bố Cục & Filter Chụp Ảnh Chuẩn KOL | iOS Port Gap | [App Store VN (top-paid)](https://apps.apple.com/vn/app/youngphoto-aesthetic-camera/id6763737180?uo=2) |
-| 7 | **87** | Android App | Global + VN | CleanScan — Quét PDF Offline Không Quảng Cáo Ép & Không Watermark | Clone & Fix | [Google Play US Reviews](https://play.google.com/store/apps/details?id=com.intsig.camscanner) |
-| 8 | **87** | Android App | Global (US) | SimpleMile — Quản Lý Số KM & Chi Phí Xe Công Tác Mua Đứt | Clone & Fix | [Google Play US Reviews](https://play.google.com/store/apps/details?id=com.mobiledatalabs.mileiq) |
-| 9 | **87** | Android App | Việt Nam | Sổ Thu Chi Offline — Quản Lý Tiền Cá Nhân Không Khóa Dữ Liệu | Clone & Fix | [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.bookmark.money) |
-| 10 | **87** | Android App | Global (US) | QuickRec — Ghi Âm Tức Thì Không Quảng Cáo Ép Mở App | Clone & Fix | [Google Play US Reviews](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder) |
-| 11 | **86** | Android App | Việt Nam | PickleScore & BoardPay — App Tính Điểm Pickleball & Tính Tiền Đánh Bài Offline | Pain Point Mới | [Google Autocomplete (VN)](https://www.google.com/search?q=app+t%C3%ADnh) |
-| 12 | **85** | Android App | Global + VN | DailyMoney — Quản Lý Chi Tiêu Offline Theo Ngày | Clone & Fix | [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.happy.money_manager) |
-| 13 | **85** | Android App | Global (US) | WhisperLite — Ghi Âm & Bóc Băng AI Offline 100% | Wrapper / Tool SEO | [Dev.to #android](https://dev.to/codenameone/run-an-llm-and-whisper-on-the-phone-with-no-server-bill-d2m) |
-| 14 | **84** | Android App | Global (US) | DeskCat Companion — Thú Cung Desktop 3D & Mèo Gõ Phím AI | Wrapper / Tool SEO | [GitHub Trending (Android fast-growing)](https://github.com/qianyiai/KuroCat) |
-| 15 | **84** | Android App | Global (US) | PureFocus — App Blocker & Đồng Hồ Tập Trung Riêng Tư | Clone & Fix | [Google Play US Reviews](https://play.google.com/store/apps/details?id=cc.forestapp) |
-| 16 | **84** | Android + Web | Global (US) | TeleFetch — Telegram Batch & Resumable Downloader | Wrapper / Tool SEO | [GitHub Trending (Offline/Local-first tools)](https://github.com/beautifulrem/tdl-next) |
-| 17 | **84** | WebApp / PWA | Global (US) | UnBroker — Tool Tự Động Xóa Dữ Liệu Cá Nhân Khỏi Data Brokers | Wrapper / Tool SEO | [GitHub Trending (CLI/Python wrapper candidates)](https://github.com/gary23w/f-ck_data_brokers) |
-| 18 | **82** | Android App | Global (US) | StreamTube Native — Trình Xem Video Không Quảng Cáo & Chạy Nền | Wrapper / Tool SEO | [GitHub Trending (Android fast-growing)](https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop) |
-| 19 | **80** | Android App | Global (US) | ShieldOps — Kiểm Soát Quyền & Quyền Riêng Tư App Android | Wrapper / Tool SEO | [GitHub Trending (Android fast-growing)](https://github.com/ybblab/Jiumi) |
+| 1 | **90** | Android App | Việt Nam | Sổ Thu Chi Local — Quản lý Chi tiêu Offline Không Cần Tài Khoản | Clone & Fix | [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.blodhgard.easybudget) |
+| 2 | **89** | Android App | Global + VN | RollieCam — Máy Ảnh Film 35mm Retro Vintage | Clone & Fix | [App Store VN (top-paid)](https://apps.apple.com/vn/app/rollies-35mm-film-camera/id6805318319?uo=2) |
+| 3 | **89** | Android App | Global (US) | ShiftMate — Quản Lý & Đổi Ca Làm Việc Cho Nhân Viên | Clone & Fix | [App Store US (top-paid)](https://apps.apple.com/us/app/hotschedules/id294934058?uo=2) |
+| 4 | **88** | Android App | Global + VN | ScrollStitch Android — Ghép Ảnh Màn Hình Dài Tự Động Từ Video Quay Màn Hình | iOS Port Gap | [Reddit r/saas](https://www.reddit.com/r/SaaS/comments/1yh3v4h/im_tired_of_screenshoting_chats/) |
+| 5 | **88** | Android App | Global + VN | MacroSnap — Tính Calo Offline & Quét Món Ăn Bằng AI (BYOK) | Wrapper / Tool SEO | [GitHub Trending (WebApp Micro-SaaS/PWA)](https://github.com/NathanP278/openCalory) |
+| 6 | **88** | Android App | Global (US) | PocketStudio — App Vẽ & Minh Họa Chuyên Nghiệp Cho Android (Procreate Alternative) | iOS Port Gap | [App Store US (top-paid)](https://apps.apple.com/us/app/procreate-pocket/id916366645?uo=2) |
+| 7 | **88** | iOS -> Android Port | Global (US) | RetroPod — Trình Phát Nhạc Vòng Xoay Cổ Điển Cho Android | iOS Port Gap | [App Store US (top-paid)](https://apps.apple.com/us/app/ivypod/id6823045499?uo=2) |
+| 8 | **88** | Android App | Việt Nam | ShiftLog — Sổ Chấm Công Ca & Tính Lương OT Cá Nhân Offline | Clone & Fix | [Google Play VN Reviews](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack) |
+| 9 | **87** | Android App | Global + VN | FocusQuiz Locker — Khóa App Nghiện Bằng Bài Tập & Flashcard | Pain Point Mới | [Reddit r/sideproject](https://www.reddit.com/r/SideProject/comments/1yh9y4l/i_built_a_free_100_offline_android_app_that_locks/) |
+| 10 | **87** | iOS -> Android Port | Việt Nam | YoungPhoto Android — App Bố Cục & Filter Chụp Ảnh Chuẩn KOL | iOS Port Gap | [App Store VN (top-paid)](https://apps.apple.com/vn/app/youngphoto-aesthetic-camera/id6763737180?uo=2) |
+| 11 | **87** | Android App | Global + VN | CleanScan — Quét PDF Offline Không Quảng Cáo Ép & Không Watermark | Clone & Fix | [Google Play US Reviews](https://play.google.com/store/apps/details?id=com.intsig.camscanner) |
+| 12 | **87** | Android App | Global (US) | SimpleMile — Quản Lý Số KM & Chi Phí Xe Công Tác Mua Đứt | Clone & Fix | [Google Play US Reviews](https://play.google.com/store/apps/details?id=com.mobiledatalabs.mileiq) |
+| 13 | **87** | Android App | Việt Nam | Sổ Thu Chi Offline — Quản Lý Tiền Cá Nhân Không Khóa Dữ Liệu | Clone & Fix | [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.bookmark.money) |
+| 14 | **87** | Android App | Global (US) | QuickRec — Ghi Âm Tức Thì Không Quảng Cáo Ép Mở App | Clone & Fix | [Google Play US Reviews](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder) |
+| 15 | **86** | Android App | Việt Nam | PickleScore & BoardPay — App Tính Điểm Pickleball & Tính Tiền Đánh Bài Offline | Pain Point Mới | [Google Autocomplete (VN)](https://www.google.com/search?q=app+t%C3%ADnh) |
+| 16 | **85** | Android App | Global + VN | DailyMoney — Quản Lý Chi Tiêu Offline Theo Ngày | Clone & Fix | [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.happy.money_manager) |
+| 17 | **85** | Android App | Global (US) | WhisperLite — Ghi Âm & Bóc Băng AI Offline 100% | Wrapper / Tool SEO | [Dev.to #android](https://dev.to/codenameone/run-an-llm-and-whisper-on-the-phone-with-no-server-bill-d2m) |
+| 18 | **84** | WebApp / PWA | Global (US) | LocalWebTools — Bộ Công Cụ PDF & Media Client-Side Siêu Tốc | Wrapper / Tool SEO | [Google Autocomplete (US)](https://www.google.com/search?q=free+online+tool+to) |
+| 19 | **84** | Android App | Global (US) | SlowFade Blocker — Giảm Nghiện Điện Thoại Bằng Ma Sát Tăng Dần | Pain Point Mới | [Reddit r/sideproject](https://www.reddit.com/r/SideProject/comments/1yh9utn/i_was_tired_of_app_blockers_treating_adults_like/) |
+| 20 | **84** | Android App | Việt Nam | LingoPath VN — Luyện Đề TOEIC/IELTS AI & Học Từ Vựng Thuật Toán FSRS | Wrapper / Tool SEO | [GitHub Trending (WebApp Micro-SaaS/PWA)](https://github.com/luohui1/CETPath) |
 
 ---
 
 ## Chi Tiết Blueprint Top 12 Ý Tưởng
 
-### 1. RollieCam — Máy Ảnh Film 35mm Retro Vintage — `89/100`
+### 1. Sổ Thu Chi Local — Quản lý Chi tiêu Offline Không Cần Tài Khoản — `90/100`
+> Ghi chép thu chi 1-chạm, theo dõi nợ gối đầu, xuất báo cáo PDF/Excel 100% offline không lo mất dữ liệu
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Việt Nam`
+- **Điểm thành phần (/20):** Pain `19` · Tiền `17` · MVP nhanh `19` · Khe cạnh tranh `16` · Clone `19`
+- **Nguồn gốc:** [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.blodhgard.easybudget)
+- **Nỗi đau thực tế:** Nhiều app quản lý chi tiêu Top Play Store bị người dùng Việt chửi gay gắt vì ép đăng ký tài khoản, tự động mất dữ liệu khi chuyển năm mới hoặc đăng nhập lại, vừa vào tạo 3-4 danh mục đã ép mua gói Pro 400k/năm. Ngoài ra, người dùng không thể xuất báo cáo PDF/Excel để in ấn hoặc nộp cho kế toán gia đình.
+- **Trích dẫn khách hàng:** "Mới tạo 3 cái, thêm mục thứ 4 là bắt nạp nâng cấp, chưa trải nghiệm đc gì, làm mất hứng"; "Tôi bỏ 14.000 won để mua bản cao cấp nhưng lại không thể xuất được file báo cáo thu chi ra bản in. Sau khi đăng nhập lại thì mọi dữ liệu đã biến mất"; "do có chứa quảng cáo toàn màn hình nên dẹp qua 1 bên, còn giá thì quá cao"
+- **Chiến lược Clone & Cải tiến:** Clone giao diện nhập thu chi siêu nhanh (3 giây/giao dịch), loại bỏ hoàn toàn bắt buộc đăng nhập. Mọi dữ liệu lưu SQLite local + backup Google Drive cá nhân. Mở rộng tính năng theo dõi sổ nợ/cho vay gối đầu (điểm các app đối thủ thiếu) và cho phép xuất PDF/Excel miễn phí.
+- **Tính năng MVP (7–14 ngày):** Nhập thu/chi nhanh với gợi ý danh mục thông minh · Sổ quản lý nợ & cho vay (thêm khoản nợ vào hồ sơ có sẵn, nhắc lịch trả nợ) · Xuất báo cáo PDF/Excel theo tháng/năm chuẩn in ấn · Sao lưu & khôi phục 1-chạm qua Google Drive cá nhân (hoặc file JSON local)
+- **Mô hình kiếm tiền:** AdMob Banner nhẹ cuối màn hình + Interstitial Ad chỉ xuất hiện khi ấn Xuất Báo Cáo. Gói IAP $2.99 / 69k VNĐ mua đứt 1 lần bỏ quảng cáo vĩnh viễn.
+- **Tech Stack gợi ý:** `Kotlin + Jetpack Compose + Room DB + MPAndroidChart + Apache POI (xuất Excel/PDF)`
+- **Từ khóa ASO / SEO:** `quan ly chi tieu offline`, `so thu chi khong dang nhap`, `quan ly tai chinh ca nhan excel`, `so no cho vay offline`
+- **Rủi ro & Cách né:** Cạnh tranh từ các app ngân hàng có tính năng phân tích chi tiêu. Né bằng cách nhấn mạnh tính riêng tư tuyệt đối (100% offline, không đồng bộ cloud server thứ 3).
+
+### 2. RollieCam — Máy Ảnh Film 35mm Retro Vintage — `89/100`
 > Tạo ra những bức ảnh màu film 35mm chân thực ngay khi chụp mà không cần chỉnh sửa hậu kỳ complex
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Global + VN`
@@ -49,7 +65,7 @@
 - **Từ khóa ASO / SEO:** `35mm film camera app`, `retro vintage camera android`, `kodak film filter app`, `máy ảnh film vintage`
 - **Rủi ro & Cách né:** Cần tối ưu thuật toán xử lý màu/shader filter để chụp không bị giật lag trên máy Android yếu.
 
-### 2. ShiftMate — Quản Lý & Đổi Ca Làm Việc Cho Nhân Viên — `89/100`
+### 3. ShiftMate — Quản Lý & Đổi Ca Làm Việc Cho Nhân Viên — `89/100`
 > Ứng dụng xếp lịch làm việc, tính lương theo giờ và đổi ca 1-chạm mượt mà dành cho nhân viên ca kíp
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Global (US)`
@@ -64,7 +80,37 @@
 - **Từ khóa ASO / SEO:** `shift work calendar android`, `employee scheduling app`, `hotschedules alternative`, `shift planner hourly wage tracker`
 - **Rủi ro & Cách né:** Cần đảm bảo tính năng Remind/Notification hoạt động chính xác 100% trên các dòng máy Android có cơ chế diệt app ngầm nặng (Xiaomi, Oppo).
 
-### 3. PocketStudio — App Vẽ & Minh Họa Chuyên Nghiệp Cho Android (Procreate Alternative) — `88/100`
+### 4. ScrollStitch Android — Ghép Ảnh Màn Hình Dài Tự Động Từ Video Quay Màn Hình — `88/100`
+> Tự động trích xuất và ghép hội thoại dài (Claude, ChatGPT, Zalo) sắc nét 1-chạm không cắt thủ công
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `iOS Port Gap` | **Thị trường:** `Global + VN`
+- **Điểm thành phần (/20):** Pain `18` · Tiền `16` · MVP nhanh `19` · Khe cạnh tranh `17` · Clone `18`
+- **Nguồn gốc:** [Reddit r/saas](https://www.reddit.com/r/SaaS/comments/1yh3v4h/im_tired_of_screenshoting_chats/)
+- **Nỗi đau thực tế:** Người dùng thường xuyên phải chụp màn hình hàng chục tấm hội thoại dài với AI (Claude/ChatGPT) hoặc tin nhắn Zalo/Telegram để chia sẻ. Việc chụp từng tấm rồi cắt ghép thủ công tốn thời gian và dễ lệch khớp, trong khi tính năng cuộn màn hình mặc định trên nhiều dòng Android hay bị lỗi trôi khung.
+- **Trích dẫn khách hàng:** "I always found taking long screenshots on iPhone more complicated than it should be. Especially when I want to discuss something in Reddit with Claude."; "No manually cropping and stitching screenshots. Just scroll, come back, and your long screenshot is ready."
+- **Chiến lược Clone & Cải tiến:** Mang trải nghiệm mượt mà từ bản iOS sang Android: Cho phép người dùng bật quay màn hình nhanh, cuộn đoạn chat, app tự phân tích các frame trùng lập bằng thuật toán Computer Vision để nối thành 1 tấm ảnh dọc duy nhất, tự xóa thông tin nhạy cảm (blur tên/số điện thoại) chỉ bằng 1 nút bấm.
+- **Tính năng MVP (7–14 ngày):** Trích xuất frame từ video quay màn hình và tự ghép thành ảnh dài (Auto Stitching) · Công cụ làm mờ (Blur/Pixelate) vùng thông tin cá nhân bảo mật · Xuất ảnh chất lượng nguyên bản (PNG/JPEG HD) không chèn watermark · Lưu lịch sử ảnh đã ghép hoàn toàn offline trên máy
+- **Mô hình kiếm tiền:** Freemium: Tải miễn phí ghép tối đa 5 ảnh/ngày có banner AdMob nhẹ. Gói Pro $2.99 (hoặc 49.000 VNĐ mua đứt 1 lần) mở khóa ghép không giới hạn, xuất ảnh siêu phân giải và blur tự động.
+- **Tech Stack gợi ý:** `Kotlin + Jetpack Compose + OpenCV / MediaCodec (xử lý video offline) + Room Database`
+- **Từ khóa ASO / SEO:** `long screenshot stitcher`, `ghép ảnh màn hình dài`, `chat screenshot merger`, `tailor screenshot android`
+- **Rủi ro & Cách né:** Cần tối ưu thuật toán OpenCV trên các dòng máy Android cấu hình yếu để tránh trễ frame khi ghép video độ phân giải cao.
+
+### 5. MacroSnap — Tính Calo Offline & Quét Món Ăn Bằng AI (BYOK) — `88/100`
+> App đếm Calo & Macro hoàn toàn offline, tự động điều chỉnh TDEE, hỗ trợ nhúng API Key cá nhân để AI nhận diện món ăn Việt & Quốc tế
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Wrapper / Tool SEO` | **Thị trường:** `Global + VN`
+- **Điểm thành phần (/20):** Pain `18` · Tiền `17` · MVP nhanh `17` · Khe cạnh tranh `18` · Clone `18`
+- **Nguồn gốc:** [GitHub Trending (WebApp Micro-SaaS/PWA)](https://github.com/NathanP278/openCalory)
+- **Nỗi đau thực tế:** Các app đếm calo phổ biến như MyFitnessPal hay FatSecret liên tục ép người dùng trả tiền theo tháng ($10-$20/tháng), chèn quảng cáo tràn màn hình và bắt buộc kết nối mạng mới dùng được. Người tập gym/giảm cân muốn một app đếm calo nhanh gọn, bảo mật dữ liệu trên máy và không có chi phí ẩn.
+- **Trích dẫn khách hàng:** "Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE and BYOK AI meal scanning."
+- **Chiến lược Clone & Cải tiến:** Đóng gói mã nguồn openCalory thành App Android Native offline hoàn chỉnh. Thêm sẵn cơ sở dữ liệu món ăn Việt Nam (Phở, Cơm tấm, Bún bò...) offline. Cho phép người dùng nhập API Key Gemini/OpenAI của chính họ (BYOK) để chụp ảnh món ăn và phân tích Macro miễn phí vô thời hạn.
+- **Tính năng MVP (7–14 ngày):** Nhật ký ghi chép Calo & Macro (Protein, Carbs, Fat) hoạt động 100% offline · Thuật toán Adaptive TDEE tự điều chỉnh lượng calo khuyến nghị dựa trên cân nặng hàng tuần · Quét ảnh bữa ăn bằng AI (hỗ trợ nhập Gemini API Key cá nhân) · Cơ sở dữ liệu 500+ món ăn Việt Nam & món Tây phổ biến sẵn trong máy
+- **Mô hình kiếm tiền:** Bán app dạng Paid ($1.99 trên Google Play) hoặc Freemium (miễn phí ghi chép thủ công, IAP $3.99 mở khóa tính năng AI Meal Scanning & Backup Google Drive).
+- **Tech Stack gợi ý:** `Flutter / Kotlin + SQLite + Gemini Flash API (BYOK) + openCalory core logic`
+- **Từ khóa ASO / SEO:** `offline calorie counter`, `đếm calo không quảng cáo`, `macro tracker BYOK AI`, `tính calo món ăn việt nam`
+- **Rủi ro & Cách né:** Người dùng phổ thông có thể thấy thao tác lấy API Key Gemini hơi phức tạp; cần làm video hướng dẫn 3 bước đơn giản ngay trong app.
+
+### 6. PocketStudio — App Vẽ & Minh Họa Chuyên Nghiệp Cho Android (Procreate Alternative) — `88/100`
 > Trải nghiệm vẽ kĩ thuật số mượt mà như Procreate dành riêng cho máy tính bảng & điện thoại Android
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `iOS Port Gap` | **Thị trường:** `Global (US)`
@@ -79,7 +125,7 @@
 - **Từ khóa ASO / SEO:** `procreate for android`, `android alternative to procreate`, `drawing app for android stylus`, `s-pen drawing app`
 - **Rủi ro & Cách né:** Tối ưu hiệu năng rendering đồ họa trên nhiều dòng máy Android giá rẻ đòi hỏi làm chủ C++/OpenGL.
 
-### 4. RetroPod — Trình Phát Nhạc Vòng Xoay Cổ Điển Cho Android — `88/100`
+### 7. RetroPod — Trình Phát Nhạc Vòng Xoay Cổ Điển Cho Android — `88/100`
 > Sống lại ký ức nghe nhạc đĩa quay iPod Classic với phản hồi rung haptic chân thực và bộ phát nhạc offline
 
 - **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Port Gap` | **Thị trường:** `Global (US)`
@@ -94,7 +140,7 @@
 - **Từ khóa ASO / SEO:** `ipod classic player android`, `clickwheel music player`, `retropod android`, `offline music player with haptics`
 - **Rủi ro & Cách né:** Cần tránh vi phạm bản quyền thương hiệu iPod/Apple bằng cách dùng tên và thiết kế cách điệu.
 
-### 5. ShiftLog — Sổ Chấm Công Ca & Tính Lương OT Cá Nhân Offline — `88/100`
+### 8. ShiftLog — Sổ Chấm Công Ca & Tính Lương OT Cá Nhân Offline — `88/100`
 > Theo dõi giờ làm ca, tăng ca OT và tự tính bảng lương chuẩn 100% không lo app công ty lag hay mất dữ liệu
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Việt Nam`
@@ -109,7 +155,22 @@
 - **Từ khóa ASO / SEO:** `cham cong ca nhan`, `tinh luong ot`, `tinh luong tang ca`, `so cham cong offline`
 - **Rủi ro & Cách né:** Người dùng nhầm lẫn app này với app chấm công bắt buộc của doanh nghiệp. Cách né: Ghi rõ 'Sổ Tay Theo Dõi Lương OT Cá Nhân' ngay trên icon và tên app.
 
-### 6. YoungPhoto Android — App Bố Cục & Filter Chụp Ảnh Chuẩn KOL — `87/100`
+### 9. FocusQuiz Locker — Khóa App Nghiện Bằng Bài Tập & Flashcard — `87/100`
+> Khóa TikTok/Instagram/Game cho đến khi giải đúng 3 câu trắc nghiệm thi thử hoặc từ vựng tiếng Anh
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Pain Point Mới` | **Thị trường:** `Global + VN`
+- **Điểm thành phần (/20):** Pain `18` · Tiền `16` · MVP nhanh `17` · Khe cạnh tranh `18` · Clone `18`
+- **Nguồn gốc:** [Reddit r/sideproject](https://www.reddit.com/r/SideProject/comments/1yh9y4l/i_built_a_free_100_offline_android_app_that_locks/)
+- **Nỗi đau thực tế:** Các ứng dụng chặn app thông thường dễ dàng bị gỡ bỏ hoặc bỏ qua vì không có động lực đủ mạnh. Học sinh, sinh viên và người đi làm muốn bớt lướt mạng xã hội nhưng cần một 'ma sát có ích' giúp ôn luyện kiến thức (IELTS, SAT, THPT QG, Từ vựng) mỗi khi định mở app giải trí.
+- **Trích dẫn khách hàng:** "I got tired of mindlessly opening Instagram while studying... Whenever you try to open a locked app, you have to solve a set of questions first."; "Works 100% offline, anti-cheat blocks Google Lens, split screen, pop-up view so you can't cheat."
+- **Chiến lược Clone & Cải tiến:** Sử dụng Android Accessibility API & UsageStats Manager để bắt sự kiện mở app. Hiển thị màn hình khóa với 3 câu trắc nghiệm (Tùy chọn: Từ vựng IELTS/TOEIC, Công thức Toán/Lý, Kiến thức chung). Thêm bộ chống gian lận (chặn chụp màn hình, chặn chia màn hình).
+- **Tính năng MVP (7–14 ngày):** Chọn app cần khóa (Mạng xã hội, Game, Browser) · Bộ ngân hàng câu hỏi offline (IELTS Vocabulary, THPT QG, General Quiz) + Tự thêm bộ từ vựng CSV · Cơ chế Chống gian lận (Anti-cheat: chặn Google Lens, Split Screen, Pop-up) · Thời gian xả hơi (Cooldown timer) 10-30 phút sau khi giải đúng trước khi khóa lại
+- **Mô hình kiếm tiền:** Freemium với bộ câu hỏi cơ bản. Gói Pro $4.99 mua đứt mở khóa tính năng tự nhập bộ thẻ Flashcard/Anki cá nhân & thống kê tỷ lệ làm đúng.
+- **Tech Stack gợi ý:** `Kotlin + Jetpack Compose + AccessibilityService + Room DB + Android WorkManager`
+- **Từ khóa ASO / SEO:** `app blocker study quiz`, `khoa app hoc tu vung`, `focus app locker offline`, `khoa tiktok bang bai tap`
+- **Rủi ro & Cách né:** Android OS thường kill AccessibilityService trên một số dòng máy (Xiaomi/Oppo). Né bằng cách tích hợp hướng dẫn cấp quyền Auto-start chi tiết.
+
+### 10. YoungPhoto Android — App Bố Cục & Filter Chụp Ảnh Chuẩn KOL — `87/100`
 > Khung gợi ý canh góc chụp & bộ lọc màu aesthetic trực tiếp khi bấm máy
 
 - **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Port Gap` | **Thị trường:** `Việt Nam`
@@ -124,7 +185,7 @@
 - **Từ khóa ASO / SEO:** `app chụp ảnh aesthetic`, `bố cục chụp ảnh đẹp`, `filter chụp ảnh tone hàn quốc`, `camera canh góc chụp`
 - **Rủi ro & Cách né:** Cần tối ưu hiệu năng CameraX trên nhiều dòng máy Android giá rẻ để tránh giật lag khi render filter real-time.
 
-### 7. CleanScan — Quét PDF Offline Không Quảng Cáo Ép & Không Watermark — `87/100`
+### 11. CleanScan — Quét PDF Offline Không Quảng Cáo Ép & Không Watermark — `87/100`
 > Ứng dụng quét tài liệu siêu tốc, xử lý 100% offline, xuất PDF nét không dán logo
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Global + VN`
@@ -139,7 +200,7 @@
 - **Từ khóa ASO / SEO:** `offline pdf scanner no watermark`, `quet tai lieu pdf khong quang cao`, `camscanner alternative offline`, `scan phap ly khong logo`
 - **Rủi ro & Cách né:** Từ khóa ngách Scan PDF cạnh tranh cao, cần tập trung SEO từ khóa 'Offline No Watermark' và 'Privacy First'.
 
-### 8. SimpleMile — Quản Lý Số KM & Chi Phí Xe Công Tác Mua Đứt — `87/100`
+### 12. SimpleMile — Quản Lý Số KM & Chi Phí Xe Công Tác Mua Đứt — `87/100`
 > Tự động ghi chép hành trình lái xe để trừ thuế, không thu phí tháng cắt cổ
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Global (US)`
@@ -153,63 +214,3 @@
 - **Tech Stack gợi ý:** `Kotlin + Fused Location Provider + Activity Recognition API + Room Database`
 - **Từ khóa ASO / SEO:** `mileage tracker one time payment`, `offline mileage log irs`, `simple trip log expense`, `mileiq alternative no subscription`
 - **Rủi ro & Cách né:** Tối ưu hóa mức tiêu thụ pin khi ứng dụng chạy ngầm GPS liên tục.
-
-### 9. Sổ Thu Chi Offline — Quản Lý Tiền Cá Nhân Không Khóa Dữ Liệu — `87/100`
-> Ghi chép thu chi 100% offline, không bắt đăng ký tài khoản, không khóa tính năng cơ bản
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Việt Nam`
-- **Điểm thành phần (/20):** Pain `18` · Tiền `16` · MVP nhanh `18` · Khe cạnh tranh `17` · Clone `18`
-- **Nguồn gốc:** [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.bookmark.money)
-- **Nỗi đau thực tế:** Money Lover bị người dùng VN tẩy chay vì giá bản VIP/Subscription quá đắt, khóa xem lại lịch sử giao dịch cũ nếu không trả tiền, và các bản cập nhật gần đây liên tục dính lỗi làm loạn số dư giữa các ví.
-- **Trích dẫn khách hàng:** "Bản free gần như không dùng được, lock hầu hết mọi thứ qua bản premium."; "Nếu ko nộp tiền nó sẽ khóa và ko xem lại được chi tiết chi tiêu đã sử dụng."; "Update lỗi tùm lum, tự copy giao dịch ở những ví khác ra cho nhau làm dư 148 triệu."
-- **Chiến lược Clone & Cải tiến:** Tạo app quản lý chi tiêu cực kỳ tối giản, lấy cảm hứng từ các app offline Nhật Bản. Toàn bộ dữ liệu lưu local trên máy (Room DB), hỗ trợ backup qua Google Drive cá nhân của người dùng. Không có server trung gian, không lo sập hay mất dữ liệu.
-- **Tính năng MVP (7–14 ngày):** Nhập thu/chi 3 giây với bàn phím tích hợp máy tính · Quản lý nhiều ví (Tiền mặt, Tài khoản ngân hàng, Thẻ tín dụng) · Báo cáo biểu đồ tròn/cột trực quan theo tháng & danh mục · Sao lưu & khôi phục 1-chạm qua Google Drive cá nhân hoặc xuất Excel
-- **Mô hình kiếm tiền:** AdMob Banner/Native tiết chế nhẹ nhàng. Gói Pro 69.000đ mua đứt bỏ quảng cáo + tạo không giới hạn ví & danh mục.
-- **Tech Stack gợi ý:** `Kotlin + Jetpack Compose + Room DB + Google Drive REST API (for backup)`
-- **Từ khóa ASO / SEO:** `quan ly chi tieu cá nhan offline`, `so thu chi khong quang cao`, `app quan ly tien bao mat`, `thay the money lover offline`
-- **Rủi ro & Cách né:** Người dùng Việt Nam hay quên sao lưu dữ liệu khi đổi máy, cần có tính năng nhắc nhở Auto-backup vào Drive.
-
-### 10. QuickRec — Ghi Âm Tức Thì Không Quảng Cáo Ép Mở App — `87/100`
-> Bấm ghi âm trong 0.5s từ Widget, không bao giờ hiện quảng cáo ngáng đường lúc khẩn cấp
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Global (US)`
-- **Điểm thành phần (/20):** Pain `18` · Tiền `16` · MVP nhanh `19` · Khe cạnh tranh `16` · Clone `18`
-- **Nguồn gốc:** [Google Play US Reviews](https://play.google.com/store/apps/details?id=com.coffeebeanventures.easyvoicerecorder)
-- **Nỗi đau thực tế:** Easy Voice Recorder (100M+ tải) vừa thay đổi cấu trúc quảng cáo cực kỳ ức chế: quảng cáo hiện ngay lập tức khi người dùng vừa bật app định bấm ghi âm cuộc hẹn/bác sĩ/bài giảng, làm lỡ mất khoảnh khắc quan trọng.
-- **Trích dẫn khách hàng:** "Having to navigate an ad just when I want to start recording my doctor is incredibly inconvenient. Put it AFTER I STOP!!!"; "Constantly runs ads while doing anything... relentless ads. Sad."; "Seems to never stop recording, turns itself on in background."
-- **Chiến lược Clone & Cải tiến:** Tối ưu cho tốc độ và sự tiện lợi: Đảm bảo khi mở app hoặc bấm Quick Tile / Widget là ghi âm NGAY LẬP TỨC. Tuyệt đối KHÔNG bao giờ đặt quảng cáo trước hoặc trong lúc bắt đầu ghi âm (chỉ đặt banner tĩnh ở danh sách file lưu).
-- **Tính năng MVP (7–14 ngày):** Ghi âm 1-chạm từ Quick Settings Tile trên thanh thông báo hoặc Widget màn hình chính · Định dạng mã hóa âm thanh chất lượng cao (M4A/WAV) và lọc tiếng ồn · Tự động ngắt khoảng lặng (Skip Silence) · Chuyển âm thanh thành văn bản (Speech-to-Text) bằng Android On-device Speech Recognizer
-- **Mô hình kiếm tiền:** AdMob Banner nhỏ ở màn hình danh sách file đã ghi. Gói Pro $2.99 mua đứt xóa sạch QC & thêm tính năng cắt chỉnh file ghi âm.
-- **Tech Stack gợi ý:** `Kotlin + Android AudioRecord/MediaRecorder + Jetpack Glance (Widgets) + On-device Speech API`
-- **Từ khóa ASO / SEO:** `instant voice recorder widget`, `quick audio recorder no ads`, `offline dictaphone speech to text`, `easy voice recorder alternative`
-- **Rủi ro & Cách né:** Cần đảm bảo xử lý foreground service ghi âm mượt mà trên các dòng máy tùy biến pin nặng như Xiaomi/Samsung.
-
-### 11. PickleScore & BoardPay — App Tính Điểm Pickleball & Tính Tiền Đánh Bài Offline — `86/100`
-> Bộ công cụ tính điểm trận đấu Pickleball, Bida và chia tiền bài phạt cực nhanh không cần Wifi
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Pain Point Mới` | **Thị trường:** `Việt Nam`
-- **Điểm thành phần (/20):** Pain `17` · Tiền `16` · MVP nhanh `19` · Khe cạnh tranh `18` · Clone `16`
-- **Nguồn gốc:** [Google Autocomplete (VN)](https://www.google.com/search?q=app+t%C3%ADnh)
-- **Nỗi đau thực tế:** Xu hướng chơi Pickleball, Bida và các trò chơi nhóm (Tiến lên, Xì dách, Poker) tại VN tăng vọt. Người chơi liên tục tìm kiếm app tính điểm và tính tiền phạt, nhưng các app hiện tại rác quảng cáo popup video làm gián đoạn cuộc chơi, giao diện phức tạp hoặc bắt tạo tài khoản.
-- **Trích dẫn khách hàng:** "Cụm từ khóa tìm kiếm hot: 'app tính điểm pickleball', 'app tính tiền đánh bài', 'app tính điểm bida'"
-- **Chiến lược Clone & Cải tiến:** Tích hợp 3 chế độ đếm điểm phổ biến nhất vào 1 app siêu nhẹ: Pickleball Scoreboard (hiển thị giao diện to ngang màn hình), Bida Counter, và Bảng Tải/Tính Tiền Đánh Bài (tự cân bằng thu chi giữa các người chơi). Offline 100%, thao tác chạm to rõ.
-- **Tính năng MVP (7–14 ngày):** Bảng điểm Pickleball giao diện ngang, font to rõ, đọc tỷ số bằng giọng nói tiếng Việt · Bộ tính tiền đánh bài Tiến lên / Xì dách: nhập phạt/thắng, tự động tính tổng nợ/nhận của từng người · Lưu lịch sử trận đấu và chia sẻ ảnh kết quả thắng/thua lên mạng xã hội · Chế độ Bida phỏm/nhà nghề đếm lượt cơ
-- **Mô hình kiếm tiền:** Banner AdMob nằm dưới đáy màn hình không che nút bấm + Rewarded Ad để mở hiệu ứng âm thanh/giao diện đẹp. Gói $1.99 xóa QC trọn đời.
-- **Tech Stack gợi ý:** `Flutter / Kotlin + SQLite + Text-To-Speech API có sẵn của Android`
-- **Từ khóa ASO / SEO:** `app tinh diem pickleball`, `app tinh tien danh bai`, `dem diem bida`, `bang diem danh bai offline`
-- **Rủi ro & Cách né:** Chính sách Google Play về ứng dụng bài bạc. Cách né: Đổi ngôn ngữ UI thành 'Bảng đếm điểm nhóm / Boardgame Score Tracker', tuyệt đối không dùng từ ngữ cá độ cờ bạc.
-
-### 12. DailyMoney — Quản Lý Chi Tiêu Offline Theo Ngày — `85/100`
-> Sổ thu chi tối giản tập trung vào lịch xem chi tiêu từng ngày, không ép liên kết ngân hàng
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Clone & Fix` | **Thị trường:** `Global + VN`
-- **Điểm thành phần (/20):** Pain `17` · Tiền `17` · MVP nhanh `18` · Khe cạnh tranh `16` · Clone `17`
-- **Nguồn gốc:** [Google Play VN Reviews](https://play.google.com/store/apps/details?id=com.happy.money_manager)
-- **Nỗi đau thực tế:** Các app quản lý chi tiêu nửa triệu lượt tải trên Play Store bị người dùng chửi thậm tệ vì thiếu góc nhìn chi tiêu theo từng ngày (chỉ xem được tổng tuần/tháng), đòi tiền đăng ký hằng tháng quá đắt và lỗi không khôi phục được gói mua.
-- **Trích dẫn khách hàng:** "Thiếu mất mục chi tiêu hiển thị theo ngày, không xem dc ngày hôm qua hôm nay, chỉ xem đc tuần trước tuần này và tháng trước tháng này, quá thiếu xót"; "Lấy tiền thì nhanh lắm, khôi phục mua hàng thì lỗi"
-- **Chiến lược Clone & Cải tiến:** Tạo app quản lý chi tiêu Offline-first với giao diện Calendar/Timeline là màn hình chính. Người dùng bấm vào bất kỳ ngày nào trong tháng là thấy ngay lịch sử thu chi của ngày đó. Khóa dữ liệu bằng vân tay local.
-- **Tính năng MVP (7–14 ngày):** Giao diện Lịch (Calendar View) trực quan: Mỗi ngày hiển thị tổng thu/chi ngay trong ô lịch · Nhập giao dịch siêu nhanh dưới 3 giây với bàn phím số tích hợp máy tính · Biểu đồ phân tích danh mục thu chi dạng hình tròn / cột đơn giản · Backup & Restore file mã hóa lên Google Drive cá nhân
-- **Mô hình kiếm tiền:** Freemium: Sử dụng đầy đủ tính năng cốt lõi. Gói Pro $3.99 one-time purchase để xóa quảng cáo, mở khóa xuất báo cáo PDF và bảo mật Biometric.
-- **Tech Stack gợi ý:** `Android Kotlin + Jetpack Compose + Room DB + Google Drive REST API`
-- **Từ khóa ASO / SEO:** `quan ly chi tieu offline`, `daily expense tracker calendar`, `so thu chi theo ngay`, `money manager offline`
-- **Rủi ro & Cách né:** Thị trường app chi tiêu cạnh tranh cao. Cách né: Đánh trúng ngách 'Calendar View Offline' và cam kết 'Mua 1 lần dùng mãi mãi' (No Subscription).

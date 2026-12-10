@@ -1,15 +1,59 @@
 {
-  "generated_at": "2026-12-10 04:44 UTC",
+  "generated_at": "2026-12-10 04:48 UTC",
   "stats": {
-    "total_ideas": 19,
-    "android_ideas": 18,
+    "total_ideas": 30,
+    "android_ideas": 26,
     "ios_ports": 2,
-    "web_ideas": 2,
-    "vn_ideas": 7,
-    "top_score": 89,
-    "total_signals": 75
+    "web_ideas": 6,
+    "vn_ideas": 13,
+    "top_score": 90,
+    "total_signals": 89
   },
   "ideas": [
+    {
+      "id": "d8e1e15755a6561100",
+      "title": "Sổ Thu Chi Local — Quản lý Chi tiêu Offline Không Cần Tài Khoản",
+      "tagline": "Ghi chép thu chi 1-chạm, theo dõi nợ gối đầu, xuất báo cáo PDF/Excel 100% offline không lo mất dữ liệu",
+      "platform": "Android App",
+      "opportunity_type": "Clone & Fix",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "Google Play VN Reviews",
+      "source_url": "https://play.google.com/store/apps/details?id=com.blodhgard.easybudget",
+      "pain_summary": "Nhiều app quản lý chi tiêu Top Play Store bị người dùng Việt chửi gay gắt vì ép đăng ký tài khoản, tự động mất dữ liệu khi chuyển năm mới hoặc đăng nhập lại, vừa vào tạo 3-4 danh mục đã ép mua gói Pro 400k/năm. Ngoài ra, người dùng không thể xuất báo cáo PDF/Excel để in ấn hoặc nộp cho kế toán gia đình.",
+      "clone_strategy": "Clone giao diện nhập thu chi siêu nhanh (3 giây/giao dịch), loại bỏ hoàn toàn bắt buộc đăng nhập. Mọi dữ liệu lưu SQLite local + backup Google Drive cá nhân. Mở rộng tính năng theo dõi sổ nợ/cho vay gối đầu (điểm các app đối thủ thiếu) và cho phép xuất PDF/Excel miễn phí.",
+      "monetization_model": "AdMob Banner nhẹ cuối màn hình + Interstitial Ad chỉ xuất hiện khi ấn Xuất Báo Cáo. Gói IAP $2.99 / 69k VNĐ mua đứt 1 lần bỏ quảng cáo vĩnh viễn.",
+      "tech_stack": "Kotlin + Jetpack Compose + Room DB + MPAndroidChart + Apache POI (xuất Excel/PDF)",
+      "risks": "Cạnh tranh từ các app ngân hàng có tính năng phân tích chi tiêu. Né bằng cách nhấn mạnh tính riêng tư tuyệt đối (100% offline, không đồng bộ cloud server thứ 3).",
+      "score_total": 90,
+      "score_pain": 19,
+      "score_money": 17,
+      "score_mvp": 19,
+      "score_competition": 16,
+      "score_clone": 19,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "53fd5db8910bf18a298c"
+      ],
+      "customer_quotes": [
+        "Mới tạo 3 cái, thêm mục thứ 4 là bắt nạp nâng cấp, chưa trải nghiệm đc gì, làm mất hứng",
+        "Tôi bỏ 14.000 won để mua bản cao cấp nhưng lại không thể xuất được file báo cáo thu chi ra bản in. Sau khi đăng nhập lại thì mọi dữ liệu đã biến mất",
+        "do có chứa quảng cáo toàn màn hình nên dẹp qua 1 bên, còn giá thì quá cao"
+      ],
+      "mvp_features": [
+        "Nhập thu/chi nhanh với gợi ý danh mục thông minh",
+        "Sổ quản lý nợ & cho vay (thêm khoản nợ vào hồ sơ có sẵn, nhắc lịch trả nợ)",
+        "Xuất báo cáo PDF/Excel theo tháng/năm chuẩn in ấn",
+        "Sao lưu & khôi phục 1-chạm qua Google Drive cá nhân (hoặc file JSON local)"
+      ],
+      "aso_seo_keywords": [
+        "quan ly chi tieu offline",
+        "so thu chi khong dang nhap",
+        "quan ly tai chinh ca nhan excel",
+        "so no cho vay offline"
+      ]
+    },
     {
       "id": "654e7a989e8841f092",
       "title": "RollieCam — Máy Ảnh Film 35mm Retro Vintage",
@@ -96,6 +140,91 @@
         "employee scheduling app",
         "hotschedules alternative",
         "shift planner hourly wage tracker"
+      ]
+    },
+    {
+      "id": "3fabc8383da22aed17",
+      "title": "ScrollStitch Android — Ghép Ảnh Màn Hình Dài Tự Động Từ Video Quay Màn Hình",
+      "tagline": "Tự động trích xuất và ghép hội thoại dài (Claude, ChatGPT, Zalo) sắc nét 1-chạm không cắt thủ công",
+      "platform": "Android App",
+      "opportunity_type": "iOS Port Gap",
+      "market": "Global + VN",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/saas",
+      "source_url": "https://www.reddit.com/r/SaaS/comments/1yh3v4h/im_tired_of_screenshoting_chats/",
+      "pain_summary": "Người dùng thường xuyên phải chụp màn hình hàng chục tấm hội thoại dài với AI (Claude/ChatGPT) hoặc tin nhắn Zalo/Telegram để chia sẻ. Việc chụp từng tấm rồi cắt ghép thủ công tốn thời gian và dễ lệch khớp, trong khi tính năng cuộn màn hình mặc định trên nhiều dòng Android hay bị lỗi trôi khung.",
+      "clone_strategy": "Mang trải nghiệm mượt mà từ bản iOS sang Android: Cho phép người dùng bật quay màn hình nhanh, cuộn đoạn chat, app tự phân tích các frame trùng lập bằng thuật toán Computer Vision để nối thành 1 tấm ảnh dọc duy nhất, tự xóa thông tin nhạy cảm (blur tên/số điện thoại) chỉ bằng 1 nút bấm.",
+      "monetization_model": "Freemium: Tải miễn phí ghép tối đa 5 ảnh/ngày có banner AdMob nhẹ. Gói Pro $2.99 (hoặc 49.000 VNĐ mua đứt 1 lần) mở khóa ghép không giới hạn, xuất ảnh siêu phân giải và blur tự động.",
+      "tech_stack": "Kotlin + Jetpack Compose + OpenCV / MediaCodec (xử lý video offline) + Room Database",
+      "risks": "Cần tối ưu thuật toán OpenCV trên các dòng máy Android cấu hình yếu để tránh trễ frame khi ghép video độ phân giải cao.",
+      "score_total": 88,
+      "score_pain": 18,
+      "score_money": 16,
+      "score_mvp": 19,
+      "score_competition": 17,
+      "score_clone": 18,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "2bd21e1eb54401f6c63a"
+      ],
+      "customer_quotes": [
+        "I always found taking long screenshots on iPhone more complicated than it should be. Especially when I want to discuss something in Reddit with Claude.",
+        "No manually cropping and stitching screenshots. Just scroll, come back, and your long screenshot is ready."
+      ],
+      "mvp_features": [
+        "Trích xuất frame từ video quay màn hình và tự ghép thành ảnh dài (Auto Stitching)",
+        "Công cụ làm mờ (Blur/Pixelate) vùng thông tin cá nhân bảo mật",
+        "Xuất ảnh chất lượng nguyên bản (PNG/JPEG HD) không chèn watermark",
+        "Lưu lịch sử ảnh đã ghép hoàn toàn offline trên máy"
+      ],
+      "aso_seo_keywords": [
+        "long screenshot stitcher",
+        "ghép ảnh màn hình dài",
+        "chat screenshot merger",
+        "tailor screenshot android"
+      ]
+    },
+    {
+      "id": "b01d1fb92dd6eeebb3",
+      "title": "MacroSnap — Tính Calo Offline & Quét Món Ăn Bằng AI (BYOK)",
+      "tagline": "App đếm Calo & Macro hoàn toàn offline, tự động điều chỉnh TDEE, hỗ trợ nhúng API Key cá nhân để AI nhận diện món ăn Việt & Quốc tế",
+      "platform": "Android App",
+      "opportunity_type": "Wrapper / Tool SEO",
+      "market": "Global + VN",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub Trending (WebApp Micro-SaaS/PWA)",
+      "source_url": "https://github.com/NathanP278/openCalory",
+      "pain_summary": "Các app đếm calo phổ biến như MyFitnessPal hay FatSecret liên tục ép người dùng trả tiền theo tháng ($10-$20/tháng), chèn quảng cáo tràn màn hình và bắt buộc kết nối mạng mới dùng được. Người tập gym/giảm cân muốn một app đếm calo nhanh gọn, bảo mật dữ liệu trên máy và không có chi phí ẩn.",
+      "clone_strategy": "Đóng gói mã nguồn openCalory thành App Android Native offline hoàn chỉnh. Thêm sẵn cơ sở dữ liệu món ăn Việt Nam (Phở, Cơm tấm, Bún bò...) offline. Cho phép người dùng nhập API Key Gemini/OpenAI của chính họ (BYOK) để chụp ảnh món ăn và phân tích Macro miễn phí vô thời hạn.",
+      "monetization_model": "Bán app dạng Paid ($1.99 trên Google Play) hoặc Freemium (miễn phí ghi chép thủ công, IAP $3.99 mở khóa tính năng AI Meal Scanning & Backup Google Drive).",
+      "tech_stack": "Flutter / Kotlin + SQLite + Gemini Flash API (BYOK) + openCalory core logic",
+      "risks": "Người dùng phổ thông có thể thấy thao tác lấy API Key Gemini hơi phức tạp; cần làm video hướng dẫn 3 bước đơn giản ngay trong app.",
+      "score_total": 88,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 17,
+      "score_competition": 18,
+      "score_clone": 18,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "81dc02627f485f5a0c7b"
+      ],
+      "customer_quotes": [
+        "Free, self-hostable, offline-first calorie & macro tracker PWA with adaptive TDEE and BYOK AI meal scanning."
+      ],
+      "mvp_features": [
+        "Nhật ký ghi chép Calo & Macro (Protein, Carbs, Fat) hoạt động 100% offline",
+        "Thuật toán Adaptive TDEE tự điều chỉnh lượng calo khuyến nghị dựa trên cân nặng hàng tuần",
+        "Quét ảnh bữa ăn bằng AI (hỗ trợ nhập Gemini API Key cá nhân)",
+        "Cơ sở dữ liệu 500+ món ăn Việt Nam & món Tây phổ biến sẵn trong máy"
+      ],
+      "aso_seo_keywords": [
+        "offline calorie counter",
+        "đếm calo không quảng cáo",
+        "macro tracker BYOK AI",
+        "tính calo món ăn việt nam"
       ]
     },
     {
@@ -228,6 +357,49 @@
         "tinh luong ot",
         "tinh luong tang ca",
         "so cham cong offline"
+      ]
+    },
+    {
+      "id": "a127666b7d94f8ff26",
+      "title": "FocusQuiz Locker — Khóa App Nghiện Bằng Bài Tập & Flashcard",
+      "tagline": "Khóa TikTok/Instagram/Game cho đến khi giải đúng 3 câu trắc nghiệm thi thử hoặc từ vựng tiếng Anh",
+      "platform": "Android App",
+      "opportunity_type": "Pain Point Mới",
+      "market": "Global + VN",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/sideproject",
+      "source_url": "https://www.reddit.com/r/SideProject/comments/1yh9y4l/i_built_a_free_100_offline_android_app_that_locks/",
+      "pain_summary": "Các ứng dụng chặn app thông thường dễ dàng bị gỡ bỏ hoặc bỏ qua vì không có động lực đủ mạnh. Học sinh, sinh viên và người đi làm muốn bớt lướt mạng xã hội nhưng cần một 'ma sát có ích' giúp ôn luyện kiến thức (IELTS, SAT, THPT QG, Từ vựng) mỗi khi định mở app giải trí.",
+      "clone_strategy": "Sử dụng Android Accessibility API & UsageStats Manager để bắt sự kiện mở app. Hiển thị màn hình khóa với 3 câu trắc nghiệm (Tùy chọn: Từ vựng IELTS/TOEIC, Công thức Toán/Lý, Kiến thức chung). Thêm bộ chống gian lận (chặn chụp màn hình, chặn chia màn hình).",
+      "monetization_model": "Freemium với bộ câu hỏi cơ bản. Gói Pro $4.99 mua đứt mở khóa tính năng tự nhập bộ thẻ Flashcard/Anki cá nhân & thống kê tỷ lệ làm đúng.",
+      "tech_stack": "Kotlin + Jetpack Compose + AccessibilityService + Room DB + Android WorkManager",
+      "risks": "Android OS thường kill AccessibilityService trên một số dòng máy (Xiaomi/Oppo). Né bằng cách tích hợp hướng dẫn cấp quyền Auto-start chi tiết.",
+      "score_total": 87,
+      "score_pain": 18,
+      "score_money": 16,
+      "score_mvp": 17,
+      "score_competition": 18,
+      "score_clone": 18,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "0eca00152e25af1be2a8"
+      ],
+      "customer_quotes": [
+        "I got tired of mindlessly opening Instagram while studying... Whenever you try to open a locked app, you have to solve a set of questions first.",
+        "Works 100% offline, anti-cheat blocks Google Lens, split screen, pop-up view so you can't cheat."
+      ],
+      "mvp_features": [
+        "Chọn app cần khóa (Mạng xã hội, Game, Browser)",
+        "Bộ ngân hàng câu hỏi offline (IELTS Vocabulary, THPT QG, General Quiz) + Tự thêm bộ từ vựng CSV",
+        "Cơ chế Chống gian lận (Anti-cheat: chặn Google Lens, Split Screen, Pop-up)",
+        "Thời gian xả hơi (Cooldown timer) 10-30 phút sau khi giải đúng trước khi khóa lại"
+      ],
+      "aso_seo_keywords": [
+        "app blocker study quiz",
+        "khoa app hoc tu vung",
+        "focus app locker offline",
+        "khoa tiktok bang bai tap"
       ]
     },
     {
@@ -577,6 +749,136 @@
       ]
     },
     {
+      "id": "7c43a6fe397957da5d",
+      "title": "LocalWebTools — Bộ Công Cụ PDF & Media Client-Side Siêu Tốc",
+      "tagline": "Nén PDF, cắt video, tách nhạc MP3, xóa phông ảnh 100% xử lý tại trình duyệt — Không mất dung lượng, không lo lộ dữ liệu",
+      "platform": "WebApp / PWA",
+      "opportunity_type": "Wrapper / Tool SEO",
+      "market": "Global (US)",
+      "source_bot": "demand_radar_bot",
+      "source_name": "Google Autocomplete (US)",
+      "source_url": "https://www.google.com/search?q=free+online+tool+to",
+      "pain_summary": "Hàng triệu lượt tìm kiếm mỗi ngày về 'free online tool to reduce pdf/merge video/extract audio'. Các trang hiện tại như Smallpdf, ILovePDF bị giới hạn lượt dùng, bắt trả phí tháng đắt đỏ, ép tạo tài khoản và bắt upload file lên server gây lo ngại lộ tài liệu mật.",
+      "clone_strategy": "Tạo WebApp PWA sử dụng công nghệ WebAssembly (Wasm) để chạy toàn bộ thuật toán nén/cắt/gộp trực tiếp trên CPU trình duyệt người dùng. Trang web load cực nhanh, không tốn chi phí server lưu trữ, riêng tư 100%. Mỗi tool dựng 1 landing page chuẩn SEO.",
+      "monetization_model": "Google AdSense hiển thị banner tối ưu CTR xung quanh khu vực kéo thả file. Nút 'Buy Me A Coffee' / Gói Pro $9.99 mua đứt bản Desktop App (Electron/Tauri).",
+      "tech_stack": "Next.js / Vite + TailwindCSS + FFmpeg.wasm + pdf-lib + WebAssembly",
+      "risks": "Cạnh tranh SEO khốc liệt với các trang web lâu đời. Né bằng cách đánh vào long-tail keywords 'no upload server', 'privacy first', 'unlimited free'.",
+      "score_total": 84,
+      "score_pain": 17,
+      "score_money": 17,
+      "score_mvp": 18,
+      "score_competition": 15,
+      "score_clone": 17,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "165333c82ed8d0da82db"
+      ],
+      "customer_quotes": [
+        "free online tool to combine pdf files",
+        "free online tool to reduce pdf file size",
+        "free online tool to extract audio from video",
+        "free online tool to remove background from image"
+      ],
+      "mvp_features": [
+        "Tool gộp & giảm dung lượng PDF (sử dụng pdf-lib Wasm)",
+        "Tool tách nhạc MP3 & Cắt Video (sử dụng FFmpeg.wasm)",
+        "Tool cắt/thay đổi kích thước ảnh hộ chiếu (Passport Photo Maker)",
+        "Chạy PWA offline hoàn toàn sau lần load đầu tiên"
+      ],
+      "aso_seo_keywords": [
+        "free online pdf merger offline",
+        "compress pdf browser only",
+        "extract audio from video no upload",
+        "free online passport photo maker"
+      ]
+    },
+    {
+      "id": "7114c2681cf2500045",
+      "title": "SlowFade Blocker — Giảm Nghiện Điện Thoại Bằng Ma Sát Tăng Dần",
+      "tagline": "Không khóa cứng ép buộc. Làm ứng dụng nghiện chạy chậm dần, chuyển trắng đen để bạn tự chán và tự thoát",
+      "platform": "Android App",
+      "opportunity_type": "Pain Point Mới",
+      "market": "Global (US)",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/sideproject",
+      "source_url": "https://www.reddit.com/r/SideProject/comments/1yh9utn/i_was_tired_of_app_blockers_treating_adults_like/",
+      "pain_summary": "Các app blocker truyền thống dùng bức tường chặn đứng (blocking wall) khiến người dùng cảm thấy bị gò bó như trẻ con, dẫn đến phản ứng ngược là gỡ cài đặt app blocker sau vài ngày. Người trưởng thành cần một phương pháp tinh tế hơn: giảm dần trải nghiệm app nghiện để tâm trí tự mất hứng thú.",
+      "clone_strategy": "Tạo app cai nghiện smartphone dựa trên nguyên lý Tâm lý học Hành vi. Thay vì chặn app, ứng dụng sẽ áp dụng ma sát tăng dần theo thời gian lướt: sau 10 phút chuyển màn hình app sang Trắng Đen, sau 15 phút tăng thời gian hoãn đếm ngược (delay 10s trước khi mở lại screen), sau 20 phút giảm âm lượng.",
+      "monetization_model": "Freemium: Miễn phí 2 app nghiện. Bản Pro IAP $3.99/năm hoặc $7.99 trọn đời để tùy chỉnh các cấp độ ma sát (Grayscale, Slowdown, Custom Delay).",
+      "tech_stack": "Kotlin + Android AccessibilityService + UsageStats + Jetpack DataStore",
+      "risks": "Cần quyền Accessibility & Secure Settings (cho Grayscale). Né rủi ro Google Play gỡ app bằng cách giải thích minh bạch trong chính sách quyền riêng tư.",
+      "score_total": 84,
+      "score_pain": 17,
+      "score_money": 16,
+      "score_mvp": 18,
+      "score_competition": 17,
+      "score_clone": 16,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "3b8e46df47cb755109ce"
+      ],
+      "customer_quotes": [
+        "I was tired of app blockers treating adults like kids... existing app blockers don't really help me. It has always been too much or too little friction",
+        "gradually degrading the experience of the user in order to help them ease off the app instead of just a blocking wall"
+      ],
+      "mvp_features": [
+        "Cài đặt hạn mức thời gian cho từng nhóm ứng dụng nghiện",
+        "Chế độ Trắng Đen tự động (Grayscale filter via Accessibility/Secure Settings)",
+        "Màn hình chờ tăng dần (Delay barrier: 5s -> 15s -> 30s trước khi phản hồi tác vụ)",
+        "Báo cáo xu hướng thời gian lướt app hàng tuần"
+      ],
+      "aso_seo_keywords": [
+        "smart app blocker friction",
+        "digital wellbeing grayscale blocker",
+        "cai nghien dien thoai thong minh",
+        "gentle screen time limit"
+      ]
+    },
+    {
+      "id": "c4ddf82395f2155f6e",
+      "title": "LingoPath VN — Luyện Đề TOEIC/IELTS AI & Học Từ Vựng Thuật Toán FSRS",
+      "tagline": "Ứng dụng làm đề thi thật TOEIC/IELTS có AI giải thích chi tiết câu sai và ôn từ vựng theo ngắt quãng tối ưu FSRS",
+      "platform": "Android App",
+      "opportunity_type": "Wrapper / Tool SEO",
+      "market": "Việt Nam",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub Trending (WebApp Micro-SaaS/PWA)",
+      "source_url": "https://github.com/luohui1/CETPath",
+      "pain_summary": "Học sinh, sinh viên Việt Nam ôn thi TOEIC/IELTS gặp khó khăn vì các app luyện đề hiện tại chủ yếu đưa ra đáp án A/B/C/D mà không giải thích chi tiết tại sao sai. Bên cạnh đó, việc học từ vựng bằng Flashcard thông thường không hiệu quả bằng thuật toán ngắt quãng hiện đại FSRS (Free Spaced Repetition Scheduler).",
+      "clone_strategy": "Tận dụng tư tưởng kiến trúc open-source CETPath nhưng bản địa hóa 100% cho đề thi TOEIC & IELTS tại Việt Nam. Kết hợp AI (Gemini Flash) làm trợ lý ảo đóng vai giáo viên chấm bài, giải thích đáp án ngữ pháp/từ vựng theo ngữ cảnh đề thi và tích hợp thuật toán FSRS giúp ghi nhớ từ vựng lâu gấp 3 lần Anki.",
+      "monetization_model": "AdMob Banner/Rewarded Video khi làm đề thi miễn phí. Gói VIP IAP (49.000 VNĐ/tháng hoặc 199.000 VNĐ/năm) để dùng AI giải thích không giới hạn và tải đề về làm offline.",
+      "tech_stack": "Flutter / React Native + SQLite + FSRS Algorithm Engine + Gemini 1.5 Flash API",
+      "risks": "Chi phí API AI có thể tăng nếu người dùng hỏi liên tục; cần dùng Gemini 1.5 Flash giá siêu rẻ và cache câu trả lời phổ biến.",
+      "score_total": 84,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 16,
+      "score_competition": 16,
+      "score_clone": 17,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "c2546744b6e5f92309e0"
+      ],
+      "customer_quotes": [
+        "AI 驱动的四六级与考研英语真题工具 · 原卷做题、AI 助教讲题与记忆树背词."
+      ],
+      "mvp_features": [
+        "Kho đề thi TOEIC/IELTS mô phỏng thực tế làm trực tiếp trên điện thoại",
+        "AI Assistant giải thích chi tiết từng câu hỏi khi người dùng làm sai",
+        "Cây ký ức từ vựng (Memory Tree) vận hành bằng thuật toán FSRS tối ưu khoảng cách ôn tập",
+        "Thống kê điểm yếu kỹ năng (Listening/Reading/Grammar) theo thời gian thực"
+      ],
+      "aso_seo_keywords": [
+        "luyện đề toeic ai",
+        "học từ vựng fsrs",
+        "luyện thi ielts có giải thích",
+        "app giải đề tiếng anh ai"
+      ]
+    },
+    {
       "id": "ede9e5999880bf7634",
       "title": "DeskCat Companion — Thú Cung Desktop 3D & Mèo Gõ Phím AI",
       "tagline": "Chú mèo 3D tương tác đáng yêu trên màn hình điện thoại Android, nhảy múa khi gõ phím và hỗ trợ trò chuyện AI",
@@ -749,6 +1051,177 @@
       ]
     },
     {
+      "id": "5b61f3f0ab720230bb",
+      "title": "RivalAI Habit — AI Thách Thức & Giám Sát Thói Quản",
+      "tagline": "Trợ lý AI 'đối đầu' không vuốt ve: Khiêu khích, bắt chụp ảnh xác minh và phạt tiền/điểm nếu bạn thất bại",
+      "platform": "Android + Web",
+      "opportunity_type": "Pain Point Mới",
+      "market": "Global (US)",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/somebodymakethis",
+      "source_url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1yfd88n/would_you_actually_use_an_ai_that_doesnt_believe/",
+      "pain_summary": "Người dùng chán ngấy các chatbot AI hoặc ứng dụng quản lý thói quen quá ngọt ngào và luôn đồng ý với mọi lý do bào chữa. Khi người dùng hứa dậy sớm lúc 6h sáng hay tập 10,000 bước nhưng bỏ cuộc, không có công cụ nào đứng ra 'thách thức' hay yêu cầu bằng chứng thực tế.",
+      "clone_strategy": "Xây dựng AI Habit Companion có tính cách 'Rival/Skeptical' (Thách thức & Nghi ngờ). Khi đặt thói quen (VD: chạy bộ 3km), AI sẽ yêu cầu ảnh chụp màn hình ứng dụng Strava hoặc ảnh check-in phòng gym (phân tích qua Gemini Vision API). AI ghi nhớ mọi lời hứa lèo trong quá khứ để khích bác.",
+      "monetization_model": "Freemium: Miễn phí 3 thói quen với mô hình AI tiêu chuẩn. Gói Sub $2.99/tháng hoặc $19.99/năm để dùng Gemini 1.5 Flash Vision không giới hạn + chọn nhân vật AI đối thủ custom.",
+      "tech_stack": "Flutter / React Native + Gemini 1.5 Flash API + Supabase / Firebase",
+      "risks": "Chi phí Token API nếu người dùng gửi quá nhiều ảnh. Né bằng cách nén ảnh trước khi gửi và dùng mô hình nhẹ như Gemini Flash 1.5.",
+      "score_total": 83,
+      "score_pain": 16,
+      "score_money": 17,
+      "score_mvp": 16,
+      "score_competition": 18,
+      "score_clone": 16,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "e91139741b0d6d5f8711"
+      ],
+      "customer_quotes": [
+        "I got a bit bored of how agreeable most AI chatbots are. No matter what you tell them, they’re almost always supportive. So I thought, what if an AI actually doubted you?",
+        "It can call you out, challenge you and make a bet with you. Your phone then verifies whether you actually did it."
+      ],
+      "mvp_features": [
+        "Thiết lập mục tiêu thói quen & chọn mức độ AI 'Cà khịa' (Sarcastic / Strict Coach)",
+        "Xác minh hoàn thành bằng hình ảnh (Gemini Vision AI) hoặc GPS Check-in",
+        "Hệ thống điểm Rivals: Đánh bại AI để nhận Huy chương, thua sẽ bị AI trêu chọc",
+        "Lịch sử theo dõi chuỗi thói quen (Streak tracker) tích hợp bộ nhớ dài hạn của AI"
+      ],
+      "aso_seo_keywords": [
+        "ai habit tracker challenge",
+        "strict accountability partner app",
+        "ai tracker verify with photo",
+        "habits tracker rival ai"
+      ]
+    },
+    {
+      "id": "8af965655598dc5a94",
+      "title": "InfoMaker Lite — Tạo & Xuất Biểu Đồ Infographic HD Không Khóa Paywall",
+      "tagline": "WebApp tinh gọn giúp tạo Infographic & Chart chuyên nghiệp cho newsletter, tải file SVG/PNG HD không dính watermark",
+      "platform": "WebApp / PWA",
+      "opportunity_type": "Pain Point Mới",
+      "market": "Global (US)",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/saas",
+      "source_url": "https://www.reddit.com/r/SaaS/comments/1yh63nj/before_i_pay_is_venngage_worth_it_reviews_and/",
+      "pain_summary": "Những người làm Newsletter, Creator và Marketer nhỏ lẻ cần thiết kế 3-5 infographic hoặc biểu đồ mỗi tháng. Các công cụ lớn như Venngage hay Canva thu phí đăng ký tháng đắt đỏ ($15-$30/tháng) và khóa tính năng xuất file chất lượng cao đằng sau paywall, đồng thời quá rườm rà khi chỉ muốn sửa 1 con số trong biểu đồ.",
+      "clone_strategy": "Tạo WebApp chuyên biệt cho 'Quick Data Infographics'. Cung cấp 20+ template infographic tối giản, chuẩn tỷ lệ Newsletter/Social Media. Khi chỉnh sửa dữ liệu hay tiêu đề, layout tự động co giãn (auto-responsive text) không làm vỡ giao diện. Cho phép xuất file PNG HD/SVG hoàn toàn miễn phí.",
+      "monetization_model": "Freemium: Miễn phí toàn bộ tính năng cốt lõi. Gói One-Time Pass $9.99 (trả 1 lần dùng vĩnh viễn) để mở khóa trọn bộ 100+ template Premium và bộ icon vector độc quyền.",
+      "tech_stack": "Next.js + TailwindCSS + Fabric.js / Recharts + Canvas2Image",
+      "risks": "Cần thiết kế các template ban đầu thật đẹp và hiện đại để cạnh tranh về mặt thẩm mỹ với Canva.",
+      "score_total": 83,
+      "score_pain": 17,
+      "score_money": 16,
+      "score_mvp": 18,
+      "score_competition": 16,
+      "score_clone": 16,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "10ef5aa20148cabd9324"
+      ],
+      "customer_quotes": [
+        "I make about 6 infographics a month for our newsletter. I use a free tool now, but I’m annoyed since the downloads are locked.",
+        "I just wanna know what happens when you change a chart or shorten a heading. Do you have to start over?"
+      ],
+      "mvp_features": [
+        "Kho 20 mẫu Infographic & Chart tối giản cho Newsletter (Bar, Pie, Timeline, Comparison)",
+        "Auto-layout Engine: Tự động căn chỉnh bố cục khi thay đổi độ dài văn bản hoặc số liệu",
+        "Xuất file độ phân giải cao PNG / SVG / PDF không watermark",
+        "Lưu dự án trực tiếp vào LocalStorage của trình duyệt không cần tạo tài khoản"
+      ],
+      "aso_seo_keywords": [
+        "free infographic maker no watermark",
+        "newsletter chart generator",
+        "venngage alternative free",
+        "quick infographic editor"
+      ]
+    },
+    {
+      "id": "a0123c350addda8504",
+      "title": "DeskDisplay Remote — Biến Điện Thoại Cũ Thành Màn Hình Phụ PC",
+      "tagline": "Tận dụng máy Android cũ làm bảng điều khiển để bàn: Theo dõi CPU/RAM, Spotify, Phím tắt & Widget thông minh qua Wi-Fi local",
+      "platform": "Android App",
+      "opportunity_type": "Wrapper / Tool SEO",
+      "market": "Global + VN",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/somebodymakethis",
+      "source_url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1ygvaiy/morty8170emberdeck_a_free_dashboard_for_the_small/",
+      "pain_summary": "Nhiều người sở hữu điện thoại/máy tính bảng Android cũ bỏ trống trong ngăn kéo. Họ muốn làm một màn hình phụ trên bàn làm việc để xem thông số phần cứng máy tính, điều khiển nhạc Spotify, xem đồng hồ Pomodoro mà không muốn tốn vài triệu mua thiết bị Stream Deck chuyên dụng.",
+      "clone_strategy": "Tạo giải pháp 2 thành phần: Một ứng dụng Android cực gọn nhẹ (chạy mượt trên Android cũ v7.0+) và một ứng dụng khay hệ thống (Tray Agent) trên Windows/Mac. Hai bên kết nối trực tiếp qua Wi-Fi nội bộ bằng WebSocket, hiển thị dashboard cảm ứng tức thì.",
+      "monetization_model": "Miễn phí 1 bố cục màn hình cơ bản. Gói Pro IAP $4.99 mua đứt mở khóa không giới hạn trang Widget, giao diện Cyberpunk/Retro tùy chỉnh.",
+      "tech_stack": "Android (Kotlin / Webview PWA) + PC Server (Node.js / Rust / Go) + WebSockets",
+      "risks": "Phụ thuộc vào kết nối mạng LAN/Firewall của Windows. Né bằng cách tích hợp tính năng tự động tìm kiếm IP (mDNS / UDP Broadcast) và hướng dẫn cấp quyền Firewall 1-click.",
+      "score_total": 82,
+      "score_pain": 17,
+      "score_money": 15,
+      "score_mvp": 16,
+      "score_competition": 17,
+      "score_clone": 17,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "b3e69c48084c40456739"
+      ],
+      "customer_quotes": [
+        "Couldn’t find a second-screen dashboard we liked... Fully customizable dashboards, widgets, hardware and FPS monitoring, Spotify integration",
+        "It’s free, open source, supports touchscreens... No account or telemetry."
+      ],
+      "mvp_features": [
+        "Bảng theo dõi phần cứng PC (CPU %, RAM %, GPU Temp)",
+        "Widget điều khiển nhạc Spotify (Play/Pause, Next, Artwork)",
+        "Bàn phím tắt tùy chỉnh 6-12 nút (Mute Mic, Launch App, Macro phím)",
+        "Chế độ bảo vệ màn hình AMOLED chống lưu ảnh (OLED Burn-in Protection)"
+      ],
+      "aso_seo_keywords": [
+        "turn old android to pc monitor",
+        "stream deck alternative free android",
+        "pc hardware monitor remote app",
+        "man hinh phu cho pc tu dien thoai cu"
+      ]
+    },
+    {
+      "id": "8648bd12e5ffb66ece",
+      "title": "WebCheck 1-Touch — Kiểm Tra Nhanh 7 Lỗi SEO & HTML Trước Khi Export Site",
+      "tagline": "WebApp & Chrome Extension kiểm tra tức thì 7 tiêu chuẩn HTML/SEO chí mạng trước khi publish website",
+      "platform": "WebApp / PWA",
+      "opportunity_type": "Pain Point Mới",
+      "market": "Global (US)",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "source_url": "https://www.producthunt.com/products/e-roe-website-check-up",
+      "pain_summary": "Các Web Developer, Indie Hacker và Freelancer thường quên kiểm tra các thẻ Meta cơ bản, Alt text của ảnh, Open Graph image, hoặc liên kết vỡ trước khi bấm 'Publish'. Các tool audit SEO hiện tại như Ahrefs/Semrush quá cồng kềnh, đắt đỏ và chỉ quét sau khi trang web đã lên production.",
+      "clone_strategy": "Tạo một Micro WebTool & Widget thả URL/HTML vào là kiểm tra ngay 7 chỉ số cốt lõi trong 2 giây: (1) Missing Meta Title/Description, (2) Missing Image Alt Text, (3) Open Graph Preview (Facebook/Twitter share), (4) Broken Internal Links, (5) Canonical Tag Check, (6) Heading H1 Structure, (7) Favicon & Viewport Status.",
+      "monetization_model": "Miễn phí 100% bản WebApp để kéo traffic SEO. Bán Chrome Extension Pro $5 (One-time purchase trên Chrome Web Store) hỗ trợ tự động cảnh báo lỗi ngay khi bật localhost.",
+      "tech_stack": "HTML5 / Vanilla JS / Node.js Cheerio (Web Scraper) + Chrome Extension Manifest V3",
+      "risks": "Rào cản kỹ thuật thấp nên dễ bị clone; lợi thế cạnh tranh sẽ nằm ở tốc độ quét cực nhanh và UX đơn giản.",
+      "score_total": 82,
+      "score_pain": 15,
+      "score_money": 14,
+      "score_mvp": 20,
+      "score_competition": 17,
+      "score_clone": 16,
+      "created_at": "2026-12-10T04:48:26Z",
+      "updated_at": "2026-12-10T04:48:26Z",
+      "source_signal_ids": [
+        "e462ff531bc4c2791255"
+      ],
+      "customer_quotes": [
+        "Seven HTML checks before you publish a webpage."
+      ],
+      "mvp_features": [
+        "Dán URL hoặc mã HTML để quét tức thì 7 lỗi cơ bản",
+        "Trình xem trước hiển thị thực tế khi share link lên Facebook/Twitter/LinkedIn",
+        "Xuất báo cáo Checklist dưới dạng Markdown / PDF ngắn gọn",
+        "Chrome Extension hỗ trợ bấm 1-click quét ngay trang đang dev (localhost supported)"
+      ],
+      "aso_seo_keywords": [
+        "pre publish html checker",
+        "quick seo audit tool",
+        "open graph preview checker",
+        "website launch checklist"
+      ]
+    },
+    {
       "id": "8dd573c14d884d963b",
       "title": "StreamTube Native — Trình Xem Video Không Quảng Cáo & Chạy Nền",
       "tagline": "Xem video mượt mà, tích hợp SponsorBlock tự bỏ qua quảng cáo tài trợ và phát nhạc khi tắt màn hình",
@@ -838,6 +1311,315 @@
   ],
   "signals": [
     {
+      "id": "3b8e46df47cb755109ce",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/sideproject",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Android",
+      "title": "[r/sideproject] I was tired of app blockers treating adults like kids - so I built an app - Peephole",
+      "summary": "Subreddit r/sideproject (1 pts, 0 bình luận). Tín hiệu khớp: tired of, built a, i built, blocker, android. Nội dung: Sorry for the AI generated promo video but I hope you guys get the essence of the whole thing.\n\nI built this android app with just one purpose in mind - the existing app blockers don't really help me. It has always been too much or too little friction, both makes you delete the app in the end. So I thought of gradually degrading the experience of the user in order to help them ease off the app instead of just a blocking wall or a small friction that becomes routine overtime. \n\nAlso I have used ads as a way to disincentivize people. And since people hate ads, it incentivizes the developer i.e. me and disincentivizes the user. \n\nHere is the google play link - [https://play.google.com/store/apps/details?id=com.dhirav.peephole](https://play.google.com/store/apps/details?id=com.dhirav.peephole)\n\nLet me know what you guys think and any form of feedback is appreciated.\n\nThanks for giving time to this post. Lots of Love.",
+      "url": "https://www.reddit.com/r/SideProject/comments/1yh9utn/i_was_tired_of_app_blockers_treating_adults_like/",
+      "engagement_score": 100.0,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "sideproject",
+        "upvotes": 1,
+        "comments": 0,
+        "matched_signals": [
+          "tired of",
+          "built a",
+          "i built",
+          "blocker",
+          "android"
+        ]
+      }
+    },
+    {
+      "id": "0eca00152e25af1be2a8",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/sideproject",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Android",
+      "title": "[r/sideproject] I built a free, 100% offline Android app that locks Instagram/Youtube until you solve JEE/NEET questions (no Google Lens or Split-Screen cheating)",
+      "summary": "Subreddit r/sideproject (1 pts, 0 bình luận). Tín hiệu khớp: tired of, built a, i built, android. Nội dung: I got tired of mindlessly opening Instagram while studying, so I built an Android app locker called \\*\\*Redempt X\\*\\*. Whenever you try to open a locked app, you have to solve a set of JEE Mains, JEE Advanced, NEET (Phy/Chem/Bio), or Logical Reasoning questions first.\n\n\\*\\*What it does:\\*\\*\n\n\\- \\*\\*Real exam questions (100% offline):\\*\\* Works without internet, no login, no ads.\n\n\\- \\*\\*Mistake Review:\\*\\* If you get a question wrong, it shows your pick vs. the right answer at the end of the set before giving you a fresh set.\n\n\\- \\*\\*Anti-Cheat:\\*\\* Blocks screenshots, Google Lens / Circle to Search, Split Screen, and Pop-up View so you can't cheat your way through.\n\n\\- \\*\\*Cooldown Timer:\\*\\* Once unlocked, you get a configurable gap (default 10 mins) before it re-locks.\n\n\\*\\*Download & Security:\\*\\*\n\n\\- \\*\\*GitHub + APK Download:\\*\\* [https://github.com/Shoyeab266/Redempt-X/releases](https://github.com/Shoyeab266/Redempt-X/releases)\n\n\\- \\*\\*VirusTotal Scan:\\*\\* [https://www.virustotal.com/gui/file/8a25e3c948b049a84cd88b09373b1d8553a1383bd90b2b78d11e5cfb284d342e?nocache=1](https://www.virustotal.com/gui/file/8a25e3c948b049a84cd88b09373b1d8553a1383bd90b2b78d11e5cfb284d342e?nocache=",
+      "url": "https://www.reddit.com/r/SideProject/comments/1yh9y4l/i_built_a_free_100_offline_android_app_that_locks/",
+      "engagement_score": 97.4,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "sideproject",
+        "upvotes": 1,
+        "comments": 0,
+        "matched_signals": [
+          "tired of",
+          "built a",
+          "i built",
+          "android"
+        ]
+      }
+    },
+    {
+      "id": "8355bc6c931bb664ef7f",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/somebodymakethis",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Both",
+      "title": "[r/somebodymakethis] What kind of app would you actually pay for?",
+      "summary": "Subreddit r/somebodymakethis (1 pts, 0 bình luận). Tín hiệu khớp: willing to pay, one-time payment. Nội dung: Hey everyone!\n\nI'm curious about something. What's an app you wish existed, or an app that would genuinely make your life easier, that you'd actually be willing to pay for?\n\nI'm interested in all kinds of payment models:\n\n* A one-time payment (pay once, own it forever).\n* A monthly or yearly subscription.\n* Pay-per-use or paying for a specific service.\n\nIt doesn't have to be some crazy revolutionary idea. Even something simple that solves an annoying everyday problem.\n\nI'd love to hear your ideas, and more importantly, what would make you consider it worth paying for.\n\nThanks!",
+      "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1yfzldr/what_kind_of_app_would_you_actually_pay_for/",
+      "engagement_score": 92.4,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "somebodymakethis",
+        "upvotes": 1,
+        "comments": 0,
+        "matched_signals": [
+          "willing to pay",
+          "one-time payment"
+        ]
+      }
+    },
+    {
+      "id": "53fd5db8910bf18a298c",
+      "source_bot": "store_clone_bot",
+      "source_name": "Google Play VN Reviews",
+      "signal_type": "play_review_pain",
+      "market": "VN",
+      "platform_hint": "Android",
+      "title": "[Play VN 4.75★ | 5.000.000+] Quản lý Ngân sách Chi tiêu — quản lý chi tiêu cá nhân offline",
+      "summary": "Ngách tìm kiếm (VN): 'quản lý chi tiêu cá nhân offline'. App: Quản lý Ngân sách Chi tiêu (com.blodhgard.easybudget) — Rating: 4.75★, Lượt tải: 5.000.000+. Từ khóa khách chửi nhiều nhất: thiếu, quảng cáo, ad, sign in. Trích review 1-2★ mới nhất: [1★] Thiếu tính năng thêm nợ cho khoản nợ hiện có, quá tệ | [1★] Mới tạo 3 cái, thêm mục thứ 4 là bắt nạp nâng cấp, chưa trải nghiệm đc gì, làm mất hứng | [1★] Tôi bỏ 14.000 won để mua bản cao cấp nhưng lại không thể xuất được file báo cáo thu chi ra bản in. Sau khi đăng nhập lại thì mọi dữ liệu đã biến mất dù tài khoản dùng gói pre | [1★] 👎👎👎do có chứa quảng cáo toàn màn hình nên dẹp qua 1 bên, còn giá thì quá cao. | [2★] Tôi trả bản pro 400k từ tháng 9/2024 cho 1 năm. Mà hn tôi xoá dữ liệu để bắt đầu 1 năm mới thì bị mất tk luôn. Fai đăng ký lại sao add? Tôi chỉ xoá dữ liệu tại sao lại xoá tk của tôi? Giờ fai mua lại sao? | [2★] i lost 50 vnd to improve to PRO with purpose to get Sign in and sign out to protect my information when some borrow my iphone and they can check. but after improve i still can not see the sign in and sign out request. re",
+      "url": "https://play.google.com/store/apps/details?id=com.blodhgard.easybudget",
+      "engagement_score": 90.0,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "app_id": "com.blodhgard.easybudget",
+        "niche_query": "quản lý chi tiêu cá nhân offline",
+        "rating": 4.75,
+        "installs": "5.000.000+",
+        "top_pain_terms": [
+          "thiếu",
+          "quảng cáo",
+          "ad",
+          "sign in"
+        ],
+        "sample_reviews": [
+          "[1★] Thiếu tính năng thêm nợ cho khoản nợ hiện có, quá tệ",
+          "[1★] Mới tạo 3 cái, thêm mục thứ 4 là bắt nạp nâng cấp, chưa trải nghiệm đc gì, làm mất hứng",
+          "[1★] Tôi bỏ 14.000 won để mua bản cao cấp nhưng lại không thể xuất được file báo cáo thu chi ra bản in. Sau khi đăng nhập lại thì mọi dữ liệu đã biến mất dù tài khoản dùng gói pre",
+          "[1★] 👎👎👎do có chứa quảng cáo toàn màn hình nên dẹp qua 1 bên, còn giá thì quá cao.",
+          "[2★] Tôi trả bản pro 400k từ tháng 9/2024 cho 1 năm. Mà hn tôi xoá dữ liệu để bắt đầu 1 năm mới thì bị mất tk luôn. Fai đăng ký lại sao add? Tôi chỉ xoá dữ liệu tại sao lại xoá tk của tôi? Giờ fai mua lại sao?",
+          "[2★] i lost 50 vnd to improve to PRO with purpose to get Sign in and sign out to protect my information when some borrow my iphone and they can check. but after improve i still can not see the sign in and sign out request. re"
+        ]
+      }
+    },
+    {
+      "id": "18fa2c79af85ce11d967",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #1] StatsRaven",
+      "summary": "Sản phẩm mới launch trên Product Hunt: StatsRaven. Mô tả: Self-hosted analytics you can talk to Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/statsraven",
+      "engagement_score": 84.5,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 1
+      }
+    },
+    {
+      "id": "8a70122fd494d3236613",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/sideproject",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Both",
+      "title": "[r/sideproject] https//www.SkyeWriter.Tech We just launched!!",
+      "summary": "Subreddit r/sideproject (1 pts, 0 bình luận). Tín hiệu khớp: no subscription. Nội dung: # From manuscript to printed book, in one program.\n\nSkyeWriter is a word processor for writers and self-publishers, on Windows and Linux. It lays out a Word document the way Word does, and makes the print file, the ebook and the accessible PDF from the same manuscript. It runs on your own computer: no account, no subscription, no telemetry.\n\n[https://skyewriter.tech/#savings](https://skyewriter.tech/#savings) See what our Launch pricing saves you!\n\nLaunch price: $49 through New Year’s Day, January 1, 2027. From January 2nd on a license is $99.",
+      "url": "https://www.reddit.com/r/SideProject/comments/1yh9uja/httpswwwskyewritertech_we_just_launched/",
+      "engagement_score": 76.4,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "sideproject",
+        "upvotes": 1,
+        "comments": 0,
+        "matched_signals": [
+          "no subscription"
+        ]
+      }
+    },
+    {
+      "id": "b3e69c48084c40456739",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/somebodymakethis",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Both",
+      "title": "[r/somebodymakethis] morty8170/EmberDeck: A free dashboard for the small screen next to your monitor, by touch or mouse: performance, music, audio, games and shortcuts for Windows, with optional Home Assistant, Discord and AI-agent integrations.",
+      "summary": "Subreddit r/somebodymakethis (2 pts, 1 bình luận). Tín hiệu khớp: open source, i built, widget. Nội dung: **Couldn’t find a second-screen dashboard we liked, so I built my own – looking for testers!**\n\nMy girlfriend and I bought small secondary monitors for our PC setups but couldn’t find software we were really happy with. So I built **EmberDeck** and decided to release it for free on GitHub.\n\nSome of its features:\n\n\t●\tFully customizable dashboards, widgets, themes and templates  \n\t●\tHardware and FPS monitoring  \n\t●\tSpotify, Discord, Claude Code and Codex integration  \n\t●\tSteamGridDB artwork and game library  \n\t●\tHome Assistant integration  \n\t●\tOLED protection  \n\t●\tAutomatic updates via GitHub\n\nIt’s free, open source, supports touchscreens and runs on Windows 10/11. No account or telemetry.\n\nI’m looking for people willing to test it and share honest feedback, bug reports or feature ideas.\n\nWould love to hear what you think!",
+      "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1ygvaiy/morty8170emberdeck_a_free_dashboard_for_the_small/",
+      "engagement_score": 75.6,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "somebodymakethis",
+        "upvotes": 2,
+        "comments": 1,
+        "matched_signals": [
+          "open source",
+          "i built",
+          "widget"
+        ]
+      }
+    },
+    {
+      "id": "05a95c86112ca370da35",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #7] Sphere",
+      "summary": "Sản phẩm mới launch trên Product Hunt: Sphere. Mô tả: Fast calorie tracking, built on USDA data Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/sphere-7",
+      "engagement_score": 75.5,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 7
+      }
+    },
+    {
+      "id": "c36995695770cb8c0d23",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/sideproject",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[r/sideproject] I got tired of re-recording product videos after every release, so I built a Claude plugin that makes them from my running app",
+      "summary": "Subreddit r/sideproject (1 pts, 0 bình luận). Tín hiệu khớp: tired of, built a, i built. Nội dung: I have two small products, and every time we make some changes to the product, I need to re-record the demo videos.\n\nHonestly, I didn't mind the re-recording, but each re-recording always required a full day of work. So I started having Claude Code do it, and spent a few weeks learning what it gets wrong.\n\nFew issues I found\n\n* It always starts with an empty demo account.\n* Captions position is a bit off because during demo the screen keeps moving and captions can't be in the same spot.\n* While recording the mobile version, it was using a mouse arrow.\n\nDemo Studio is what came out of that. It's a plugin for Claude Code and the Claude desktop app.\n\nHow it works:\n\n1. You ask for a video of a feature, in plain words.\n2. It opens your app in a browser on your computer, signed in as a demo user with made-up history.\n3. It checks each scene before using it. The subject has to be on screen, nothing broken, no real customer data.\n4. You approve the plan and the script. Then it adds voice, captions, and your brand, and renders desktop and phone sizes.\n\nAfter the next release, it records only the screens that changed and reuses the rest.\n\nWhere it stands: it has made the videos on my own pro",
+      "url": "https://www.reddit.com/r/SideProject/comments/1yha7k1/i_got_tired_of_rerecording_product_videos_after/",
+      "engagement_score": 74.4,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "sideproject",
+        "upvotes": 1,
+        "comments": 0,
+        "matched_signals": [
+          "tired of",
+          "built a",
+          "i built"
+        ]
+      }
+    },
+    {
+      "id": "1080d0feac52e088c8eb",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/somebodymakethis",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Both",
+      "title": "[r/somebodymakethis] Dating app idea: separate feeds for personality and looks. Would you use it?",
+      "summary": "Subreddit r/somebodymakethis (0 pts, 0 bình luận). Tín hiệu khớp: tired of, app idea. Nội dung: Yeah I know, this is like the 50000th dating app idea. Just curious about your thoughts, and what you think is broken about online dating in general.\n\n\\----\n\nI'm pretty tired of current dating apps. Either it's all about looks, or it's fully anonymous and you finally connect with someone, then their looks turn out to be a dealbreaker.\n\nMy idea is an app with two separate tabs:\n\n1. **Anonymous feed.** People share text, voice or video confessions. There's a weekly topic (eg. \"childhood trauma\"), but you can post about anything. You scroll and like the stories that really move you.\n2. **Swipe tab.** Regular profile pics.\n\nThe two aren't linked. But if you liked enough of someone's anonymous posts and also swiped right on them, and they did the same for you, the app matches you. You still don't know which stories were theirs, you just know you already like how they think.\n\nI know this means fewer matches, but hopefully better ones, where both people are actually curious about each other and the chats are more interesting.\n\nYes, privacy is a concern. Matches would only drop in batches (like 5+ at once) so you can't tell who liked what. And only share what you'd be ok with a future part",
+      "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1yffygw/dating_app_idea_separate_feeds_for_personality/",
+      "engagement_score": 74.0,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "somebodymakethis",
+        "upvotes": 0,
+        "comments": 0,
+        "matched_signals": [
+          "tired of",
+          "app idea"
+        ]
+      }
+    },
+    {
+      "id": "e91139741b0d6d5f8711",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/somebodymakethis",
+      "signal_type": "reddit_pain_request",
+      "market": "US",
+      "platform_hint": "Both",
+      "title": "[r/somebodymakethis] Would you actually use an AI that doesn’t believe you?",
+      "summary": "Subreddit r/somebodymakethis (0 pts, 0 bình luận). Tín hiệu khớp: built a, tracker. Nội dung: I’ve been working on an app called Doubtsy for the past couple of months, and I’m at a point where I’d love to hear what people outside my own circle think.  \nBasically, I got a bit bored of how agreeable most AI chatbots are. No matter what you tell them, they’re almost always supportive.  \nSo I thought, what if an AI actually doubted you?  \nSay you tell it you’re going to wake up at 7 tomorrow or walk 10,000 steps. It can call you out, challenge you and make a bet with you. Your phone then verifies whether you actually did it.  \nIf you prove it wrong, it has to admit defeat. It also remembers your past conversations, broken promises and wins, so you gradually build a sort of rivalry with it.  \nI don’t really want it to be another habit tracker or productivity app. I want it to be something you’d open because it’s fun to interact with, with personal improvement almost being a side effect.  \nI’ve already built a working iOS version, but obviously, as the person building it, I’m a little biased.  \nWould you genuinely find something like this entertaining? Or would you use it for two days and forget about it?  \nWhat would make you want to come back?  \nNot trying to sell anything here",
+      "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1yfd88n/would_you_actually_use_an_ai_that_doesnt_believe/",
+      "engagement_score": 74.0,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "somebodymakethis",
+        "upvotes": 0,
+        "comments": 0,
+        "matched_signals": [
+          "built a",
+          "tracker"
+        ]
+      }
+    },
+    {
+      "id": "e462ff531bc4c2791255",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #8] E-ROE Website Check-up",
+      "summary": "Sản phẩm mới launch trên Product Hunt: E-ROE Website Check-up. Mô tả: Seven HTML checks before you publish a webpage Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/e-roe-website-check-up",
+      "engagement_score": 74.0,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 8
+      }
+    },
+    {
+      "id": "30dfc6ec7387a1b71b0d",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #9] Amnify",
+      "summary": "Sản phẩm mới launch trên Product Hunt: Amnify. Mô tả: AI agents that find security issues and fix them via PRs Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/amnify",
+      "engagement_score": 72.5,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 9
+      }
+    },
+    {
+      "id": "03ca1e1f5b41dbdf7392",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #10] ForeverLink",
+      "summary": "Sản phẩm mới launch trên Product Hunt: ForeverLink. Mô tả: The MCP for your World of Warcraft character Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/foreverlink",
+      "engagement_score": 71.0,
+      "collected_at": "2026-12-10T04:47:03Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 10
+      }
+    },
+    {
       "id": "6028ff3e2b78340ac43b",
       "source_bot": "launch_wrapper_bot",
       "source_name": "GitHub Trending (Android fast-growing)",
@@ -851,7 +1633,7 @@
       "collected_at": "2026-12-10T04:39:51Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 15730,
+        "stars": 15731,
         "language": "Rust",
         "topics": [
           "agent-skills",
@@ -996,7 +1778,7 @@
       "collected_at": "2026-12-10T04:39:51Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 9388,
+        "stars": 9390,
         "language": "Python",
         "topics": [
           "agent-harness",
@@ -1024,7 +1806,7 @@
       "collected_at": "2026-12-10T04:39:51Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 7813,
+        "stars": 7815,
         "language": "Python",
         "topics": [],
         "category": "Offline/Local-first tools"
@@ -1122,7 +1904,7 @@
       "collected_at": "2026-12-10T04:39:51Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 16162,
+        "stars": 16172,
         "language": "Rust",
         "topics": [
           "3d",
@@ -1180,7 +1962,7 @@
       "collected_at": "2026-12-10T04:39:51Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 5136,
+        "stars": 5137,
         "language": "TypeScript",
         "topics": [
           "ai-agent",
@@ -1207,7 +1989,7 @@
       "url": "https://github.com/sidharthrajaram/walle",
       "engagement_score": 98.0,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "stars": 585,
         "language": "Swift",
@@ -1825,7 +2607,7 @@
       "url": "https://www.reddit.com/r/selfhosted/comments/1yh25ly/i_built_phantomless_a_lightweight_singlebinary/",
       "engagement_score": 85.2,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "selfhosted",
         "upvotes": 1,
@@ -1848,7 +2630,7 @@
       "url": "https://github.com/NathanP278/openCalory",
       "engagement_score": 85.2,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "stars": 290,
         "language": "TypeScript",
@@ -1972,6 +2754,23 @@
       "title": "[Product Hunt #3] Switch for Claude",
       "summary": "Sản phẩm mới launch trên Product Hunt: Switch for Claude. Mô tả: Every Claude account open at once, with live usage limits Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
       "url": "https://www.producthunt.com/products/switch-for-claude",
+      "engagement_score": 83.0,
+      "collected_at": "2026-12-10T04:39:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 2
+      }
+    },
+    {
+      "id": "df5722b102f3fbc02212",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #6] FluidCut",
+      "summary": "Sản phẩm mới launch trên Product Hunt: FluidCut. Mô tả: Edit video from inside Claude with plain words Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/fluidcut",
       "engagement_score": 81.5,
       "collected_at": "2026-12-10T04:39:51Z",
       "analyzed": 1,
@@ -1991,7 +2790,7 @@
       "url": "https://github.com/luohui1/CETPath",
       "engagement_score": 80.2,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "stars": 228,
         "language": "TypeScript",
@@ -2115,6 +2914,23 @@
       }
     },
     {
+      "id": "b8930b301597bfcc75cb",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #7] Termi",
+      "summary": "Sản phẩm mới launch trên Product Hunt: Termi. Mô tả: A macOS terminal for coding agents Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "engagement_score": 80.0,
+      "collected_at": "2026-12-10T04:39:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 4
+      }
+    },
+    {
       "id": "20bbfa2a4614b1611d68",
       "source_bot": "launch_wrapper_bot",
       "source_name": "Product Hunt Daily",
@@ -2126,24 +2942,41 @@
       "url": "https://www.producthunt.com/products/canva",
       "engagement_score": 78.5,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "rank": 5
       }
     },
     {
-      "id": "df5722b102f3fbc02212",
+      "id": "3b328b8091f2c46e39b8",
       "source_bot": "launch_wrapper_bot",
       "source_name": "Product Hunt Daily",
       "signal_type": "product_hunt_launch",
       "market": "US",
       "platform_hint": "Android + Web",
-      "title": "[Product Hunt #6] FluidCut",
-      "summary": "Sản phẩm mới launch trên Product Hunt: FluidCut. Mô tả: Edit video from inside Claude with plain words Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
-      "url": "https://www.producthunt.com/products/fluidcut",
+      "title": "[Product Hunt #9] Switch AI",
+      "summary": "Sản phẩm mới launch trên Product Hunt: Switch AI. Mô tả: Your AI agents are now teammates in Slack or Teams Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "engagement_score": 78.5,
+      "collected_at": "2026-12-10T04:39:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 5
+      }
+    },
+    {
+      "id": "218f934b7d9af6ddb8a8",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #10] Blutui",
+      "summary": "Sản phẩm mới launch trên Product Hunt: Blutui. Mô tả: The all-in-one CMS for every site your agency builds Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
+      "url": "https://www.producthunt.com/products/blutui",
       "engagement_score": 77.0,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "rank": 6
       }
@@ -2156,7 +2989,7 @@
       "market": "US",
       "platform_hint": "Android",
       "title": "[Search Demand US] Cụm từ khóa: 'best android app for' (29 gợi ý)",
-      "summary": "Người dùng US đang tìm kiếm thực tế trên Google quanh cụm 'best android app for': best android app for video editing | best android app for photo editing | best android app for drawing with pen | best android app for airpods pro 3 | best android app for playing music files | best android app for counting steps | best android app for reading books | best android app for writing a book | best android app for reading pdf books | best android app for taking notes | best android app for video editing free | best android app for video color grading | best android app for video calls | best android app for video recording | best android app for video download | best android app for video player | best android app for video compression | best android app for video",
+      "summary": "Người dùng US đang tìm kiếm thực tế trên Google quanh cụm 'best android app for': best android app for airpods pro 3 | best android app for drawing with pen | best android app for playing music files | best android app for writing a book | best android app for counting steps | best android app for video editing | best android app for recording live music | best android app for sports scores | best android app for photo editing | best android app for reading pdf books | best android app for video calls | best android app for video editing free | best android app for video color grading | best android app for video recording | best android app for video download | best android app for video player | best android app for video compression | best android app for video",
       "url": "https://www.google.com/search?q=best+android+app+for",
       "engagement_score": 76.0,
       "collected_at": "2026-12-10T04:39:51Z",
@@ -2165,19 +2998,19 @@
         "seed": "best android app for ",
         "lang": "en",
         "suggestions": [
-          "best android app for video editing",
-          "best android app for photo editing",
-          "best android app for drawing with pen",
           "best android app for airpods pro 3",
+          "best android app for drawing with pen",
           "best android app for playing music files",
-          "best android app for counting steps",
-          "best android app for reading books",
           "best android app for writing a book",
+          "best android app for counting steps",
+          "best android app for video editing",
+          "best android app for recording live music",
+          "best android app for sports scores",
+          "best android app for photo editing",
           "best android app for reading pdf books",
-          "best android app for taking notes",
+          "best android app for video calls",
           "best android app for video editing free",
           "best android app for video color grading",
-          "best android app for video calls",
           "best android app for video recording",
           "best android app for video download",
           "best android app for video player",
@@ -2224,7 +3057,7 @@
           "offline video editor app for android free",
           "offline video calling app for android",
           "offline video editing app for android apk",
-          "best offline videoke app for android"
+          "offline video editor app for android"
         ]
       }
     },
@@ -2273,22 +3106,19 @@
         "seed": "android alternative to ",
         "lang": "en",
         "suggestions": [
-          "android alternative to airtag",
+          "android alternative to airtags",
+          "android alternative to facetime",
           "android alternative to procreate",
           "android alternative to ipad mini",
-          "android alternative to facetime",
-          "android alternative to firestick",
-          "android alternative to apple watch",
           "android alternative to google messages",
-          "android alternative to ipad",
+          "android alternative to apple watch",
           "android alternative to apple pay",
           "android alternative to forscore",
+          "android alternative to google maps",
+          "android alternative to find my",
           "android equivalent of files",
           "android alternative file manager",
           "alternative android file transfer mac",
-          "alternative android file transfer",
-          "best alternative to android file transfer for mac",
-          "free alternative to android file transfer",
           "alternative to android",
           "alternative to android studio",
           "free word alternative for android"
@@ -2303,35 +3133,35 @@
       "market": "US",
       "platform_hint": "WebApp",
       "title": "[Search Demand US] Cụm từ khóa: 'free online tool to' (29 gợi ý)",
-      "summary": "Người dùng US đang tìm kiếm thực tế trên Google quanh cụm 'free online tool to': free online tool to combine pdf files | free online tool to remove background from image | free online tool to convert pdf to word | free online tool to edit pdf | free online tool to reduce pdf file size | free online tool to extract audio from video | free online tool to convert jpg to pdf | free online tool to check ai generated content | free online tool to increase image resolution | free online tool to compress pdf | free online tool to enhance video quality | free online tool to merge videos | free online tool to compress video | free online tool to reduce video size | free online tool to cut video | free online tool to edit videos | free online tool to create videos | free online tool to crop video",
+      "summary": "Người dùng US đang tìm kiếm thực tế trên Google quanh cụm 'free online tool to': free online tool to remove background from image | free online tool to combine pdf files | free online tool to reduce pdf file size | free online tool to resize images | free online tool to make passport size photo | free online tool to extract audio from video | free online tool to remove background noise from audio | free online tool to download youtube videos | free online tool to merge videos | free online tool to convert pdf to word | free online tool to enhance video quality | free online tool to compress video | free online tool to reduce video size | free online tool to cut video | free online tool to edit videos | free online tool to trim video | free online tool to create videos | free online tool to reduce video file size",
       "url": "https://www.google.com/search?q=free+online+tool+to",
       "engagement_score": 76.0,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "seed": "free online tool to ",
         "lang": "en",
         "suggestions": [
-          "free online tool to combine pdf files",
           "free online tool to remove background from image",
-          "free online tool to convert pdf to word",
-          "free online tool to edit pdf",
+          "free online tool to combine pdf files",
           "free online tool to reduce pdf file size",
+          "free online tool to resize images",
+          "free online tool to make passport size photo",
           "free online tool to extract audio from video",
-          "free online tool to convert jpg to pdf",
-          "free online tool to check ai generated content",
-          "free online tool to increase image resolution",
-          "free online tool to compress pdf",
-          "free online tool to enhance video quality",
+          "free online tool to remove background noise from audio",
+          "free online tool to download youtube videos",
           "free online tool to merge videos",
+          "free online tool to convert pdf to word",
+          "free online tool to enhance video quality",
           "free online tool to compress video",
           "free online tool to reduce video size",
           "free online tool to cut video",
           "free online tool to edit videos",
+          "free online tool to trim video",
           "free online tool to create videos",
+          "free online tool to reduce video file size",
           "free online tool to crop video",
-          "free online tool to download youtube video",
-          "free online tool to speed up video"
+          "free online tool to merge pdf files"
         ]
       }
     },
@@ -2361,23 +3191,6 @@
       }
     },
     {
-      "id": "b8930b301597bfcc75cb",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #7] Termi",
-      "summary": "Sản phẩm mới launch trên Product Hunt: Termi. Mô tả: A macOS terminal for coding agents Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
-      "url": "https://www.producthunt.com/products/termi-3",
-      "engagement_score": 75.5,
-      "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
-      "metadata": {
-        "rank": 7
-      }
-    },
-    {
       "id": "47463b6a294c7e5ddcff",
       "source_bot": "pain_hunter_bot",
       "source_name": "Reddit r/saas",
@@ -2389,7 +3202,7 @@
       "url": "https://www.reddit.com/r/SaaS/comments/1yh8ckt/vanta_and_drata_were_too_expensive_for_me_so_i/",
       "engagement_score": 74.4,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "saas",
         "upvotes": 1,
@@ -2413,7 +3226,7 @@
       "url": "https://www.producthunt.com/products/mina-meeting-assistant",
       "engagement_score": 74.0,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "rank": 8
       }
@@ -2449,7 +3262,7 @@
       "market": "VN",
       "platform_hint": "Android",
       "title": "[Search Demand VN] Cụm từ khóa: 'app offline miễn phí' (10 gợi ý)",
-      "summary": "Người dùng VN đang tìm kiếm thực tế trên Google quanh cụm 'app offline miễn phí': app nghe nhạc offline miễn phí | app đọc truyện offline miễn phí | app nghe nhạc offline miễn phí cho iphone | app đọc sách offline miễn phí | app xem phim offline miễn phí | app nghe nhạc offline miễn phí download | app đọc truyện tranh offline miễn phí | app đọc truyện chữ offline miễn phí | app học tiếng anh offline miễn phí | app quản lý bán hàng offline miễn phí",
+      "summary": "Người dùng VN đang tìm kiếm thực tế trên Google quanh cụm 'app offline miễn phí': app nghe nhạc offline miễn phí | app đọc truyện offline miễn phí | app nghe nhạc offline miễn phí cho iphone | app đọc sách offline miễn phí | app nghe nhạc offline miễn phí cho android | app tải nhạc offline miễn phí | app xem phim offline miễn phí | app nghe nhạc offline miễn phí download | app nghe nhạc offline miễn phí không quảng cáo | app đọc truyện tranh offline miễn phí",
       "url": "https://www.google.com/search?q=app+offline+mi%E1%BB%85n+ph%C3%AD",
       "engagement_score": 74.0,
       "collected_at": "2026-12-10T04:39:51Z",
@@ -2462,12 +3275,12 @@
           "app đọc truyện offline miễn phí",
           "app nghe nhạc offline miễn phí cho iphone",
           "app đọc sách offline miễn phí",
+          "app nghe nhạc offline miễn phí cho android",
+          "app tải nhạc offline miễn phí",
           "app xem phim offline miễn phí",
           "app nghe nhạc offline miễn phí download",
-          "app đọc truyện tranh offline miễn phí",
-          "app đọc truyện chữ offline miễn phí",
-          "app học tiếng anh offline miễn phí",
-          "app quản lý bán hàng offline miễn phí"
+          "app nghe nhạc offline miễn phí không quảng cáo",
+          "app đọc truyện tranh offline miễn phí"
         ]
       }
     },
@@ -2497,7 +3310,7 @@
           "phần mềm quản lý tiền trên điện thoại",
           "phần mềm quản lý vps trên điện thoại",
           "phần mềm quản lý bán hàng trên điện thoại",
-          "phần mềm quản lý máy tính trên điện thoại"
+          "phần mềm quản lý con cái trên điện thoại"
         ]
       }
     },
@@ -2518,44 +3331,27 @@
         "seed": "app tính ",
         "lang": "vi",
         "suggestions": [
+          "app tính giờ rubik",
+          "app tính calo",
+          "app tính thời gian giải rubik",
+          "app tính giờ giải rubik",
+          "app tính điểm",
+          "app tính calo miễn phí",
           "app tính điểm bida",
-          "app tính calo free",
-          "app tính calo chuẩn",
-          "app tính điểm chơi bài",
-          "app tính điểm gpa đại học",
-          "app tính gpa",
-          "app tính calo bằng hình ảnh",
-          "app tính điểm đại nam",
-          "app tính điểm phenikaa",
-          "app tính điểm pickleball",
+          "app tính bmi",
+          "app tính lương giáo viên",
+          "app tính bảo hiểm xã hội",
+          "app tính tiền điện",
+          "app tính tiền",
+          "app tính tiền miễn phí",
+          "app tính tiền taxi",
+          "app tính tiền bhxh",
+          "app tính tiền đi chơi nhóm",
+          "app tính tiền lương",
+          "app tính tiền nước",
           "app tính tiền đánh bài",
-          "app tính tiền bảo hiểm xã hội",
-          "app tính tiền chi tiêu hàng tháng",
-          "app tính tiền lãi ngân hàng",
-          "app tính tiền đi du lịch",
-          "app tính tiền ghép pet steal an egg",
-          "app tính tiền trọ",
-          "app tính tiền pet trong steal an egg",
-          "app tính tiền lương theo giờ",
-          "app tính tiền điện hàng ngày"
+          "app tính tiền lúa"
         ]
-      }
-    },
-    {
-      "id": "3b328b8091f2c46e39b8",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #9] Switch AI",
-      "summary": "Sản phẩm mới launch trên Product Hunt: Switch AI. Mô tả: Your AI agents are now teammates in Slack or Teams Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
-      "url": "https://www.producthunt.com/products/switch-11",
-      "engagement_score": 72.5,
-      "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
-      "metadata": {
-        "rank": 9
       }
     },
     {
@@ -2570,27 +3366,10 @@
       "url": "https://dev.to/amananandrai/from-a-feed-full-of-fable-52-demos-to-a-20-episode-indian-epic-how-i-built-the-eighteen-days-14mm",
       "engagement_score": 72.0,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "tag": "showdev",
         "reactions": 35
-      }
-    },
-    {
-      "id": "218f934b7d9af6ddb8a8",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #10] Blutui",
-      "summary": "Sản phẩm mới launch trên Product Hunt: Blutui. Mô tả: The all-in-one CMS for every site your agency builds Discussion | Link. Đánh giá khả năng làm bản Android gọn nhẹ / offline hoặc bản Việt hóa.",
-      "url": "https://www.producthunt.com/products/blutui",
-      "engagement_score": 71.0,
-      "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
-      "metadata": {
-        "rank": 10
       }
     },
     {
@@ -2605,7 +3384,7 @@
       "url": "https://www.reddit.com/r/SaaS/comments/1yh63nj/before_i_pay_is_venngage_worth_it_reviews_and/",
       "engagement_score": 70.4,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "saas",
         "upvotes": 3,
@@ -2627,22 +3406,22 @@
       "url": "https://trends.google.com/trending?geo=US",
       "engagement_score": 70.0,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "matched_tech_trends": [
           "gta vi game (1000+)"
         ],
         "top_trends": [
+          "aaron taylor johnson (200+)",
           "robert downey jr (500+)",
           "jeff probst (200+)",
+          "new mexico state basketball (200+)",
           "trezher jennings (200+)",
-          "mason falslev (200+)",
+          "mason falslev (500+)",
           "corey rocchiccioli (2000+)",
-          "doomsday cast (200+)",
           "marathon (200+)",
-          "gta vi game (1000+)",
-          "boston college basketball (500+)",
-          "jeremy fears jr (200+)"
+          "doomsday cast (200+)",
+          "gta vi game (1000+)"
         ]
       }
     },
@@ -2658,13 +3437,13 @@
       "url": "https://trends.google.com/trending?geo=VN",
       "engagement_score": 70.0,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "matched_tech_trends": [
           "hieuthuhai (200+)"
         ],
         "top_trends": [
-          "doomsday (500+)",
+          "đàm vĩnh hưng (500+)",
           "vietjet (500+)",
           "galaxy (100+)",
           "tử vi 12 con giáp (100+)",
@@ -2672,8 +3451,8 @@
           "philippines (100+)",
           "giảng viên (200+)",
           "toki thành thỏ (200+)",
-          "konsa (200+)",
-          "hieuthuhai (200+)"
+          "hieuthuhai (200+)",
+          "konsa (200+)"
         ]
       }
     },
@@ -2689,7 +3468,7 @@
       "url": "https://www.reddit.com/r/SaaS/comments/1yh3v4h/im_tired_of_screenshoting_chats/",
       "engagement_score": 69.2,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "saas",
         "upvotes": 2,
@@ -2712,7 +3491,7 @@
       "url": "https://www.reddit.com/r/microsaas/comments/1yh2zv5/spent_hours_searching_for_a_project_idea_i_built/",
       "engagement_score": 67.2,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "microsaas",
         "upvotes": 1,
@@ -2734,7 +3513,7 @@
       "url": "https://www.reddit.com/r/microsaas/comments/1yh4gev/built_a_micro_saas_for_social_media_marketing/",
       "engagement_score": 66.8,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "microsaas",
         "upvotes": 0,
@@ -2757,7 +3536,7 @@
       "url": "https://www.reddit.com/r/microsaas/comments/1yh1woc/i_screened_558_startups_and_sent_the_wrong_kind/",
       "engagement_score": 66.4,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "microsaas",
         "upvotes": 1,
@@ -2780,7 +3559,7 @@
       "url": "https://www.reddit.com/r/selfhosted/comments/1yh8oib/why_hulyio_open_source_project_management_tool/",
       "engagement_score": 66.4,
       "collected_at": "2026-12-10T04:39:51Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "subreddit": "selfhosted",
         "upvotes": 1,
@@ -2846,6 +3625,16 @@
     }
   ],
   "runs": [
+    {
+      "id": 2,
+      "run_date": "2026-12-10T04:48:26Z",
+      "bots_run": "store,pain,launch,radar",
+      "signals_fetched": 83,
+      "signals_new": 14,
+      "ideas_created": 11,
+      "status": "ok",
+      "notes": ""
+    },
     {
       "id": 1,
       "run_date": "2026-12-10T04:42:19Z",

@@ -1,8 +1,8 @@
-# Báo Cáo Săn Ý Tưởng Vùng Vàng (Đông Khách · Vào Được) — 2026-12-11
+# Báo Cáo Săn Ý Tưởng Vùng Vàng (Đông Khách · Vào Được) — 2026-12-12
 
-- **Thời gian cập nhật (UTC):** `2026-12-11 14:07 UTC`
-- **Tín hiệu quét phiên này:** `70` (mới: `38`)
-- **Tổng ý tưởng:** `38` · **Đạt chuẩn Vùng Vàng (Cầu thật lớn + Vào được):** `35` · **App Trẻ Bùng Nổ (2025–2026):** `13` · **Ưu tiên Android:** `36`
+- **Thời gian cập nhật (UTC):** `2026-12-12 14:03 UTC`
+- **Tín hiệu quét phiên này:** `70` (mới: `33`)
+- **Tổng ý tưởng:** `50` · **Đạt chuẩn Vùng Vàng (Cầu thật lớn + Vào được):** `46` · **App Trẻ Bùng Nổ (2025–2026):** `17` · **Ưu tiên Android:** `47`
 
 ---
 
@@ -10,36 +10,52 @@
 
 | # | Điểm | Xác minh Cầu & Cạnh tranh | Nền tảng | Thị trường | Ý tưởng | Loại cơ hội | Nguồn |
 |---:|---:|---|---|---|---|---|---|
-| 1 | **92** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | Remote Điều Hòa AC Universal - Không Quảng Cáo Bẩn | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.ac.remote.universal.smart.control) |
-| 2 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | WishList Hub - Universal Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (293,266★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
-| 3 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI | Nhu Cầu Lớn Mới | [Google Unmet Demand (VN)](https://www.google.com/search?q=app+t%E1%BA%A1o+%E1%BA%A3nh) |
-| 4 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | GoWish Clone - Digital Wishlist & Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (291,560★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
-| 5 | **91** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | CleanCut - Pure Video to MP3 Audio Extractor | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.inverseai.audio_video_manager) |
-| 6 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android + Web | Global (US) | DataGuard - Privacy Opt-Out & Data Broker Deleter | Bọc Tool Đông User | [GitHub New (CLI/Media/OCR tools (>100★))](https://github.com/gary23w/f-ck_data_brokers) |
-| 7 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android + Web | Global (US) | Simple Invoice & Estimate Maker (Offline PDF) | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.invoicehome.invoicehome) |
-| 8 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Short Video Blocker - Chặn Reels & Shorts Focus | Nhu Cầu Lớn Mới | [Reddit r/androidapps](https://www.reddit.com/r/androidapps/comments/1yi8rn7/tired_of_endless_instagram_reels_and_youtube/) |
-| 9 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | SlimMessenger - Trình Nhắn Tin Facebook Siêu Nhẹ | Đông Khách · Đối Đối Thủ Yếu/Cũ | [Reddit r/androidapps](https://www.reddit.com/r/androidapps/comments/1yi9kwb/facebook_messenger_app_alternative/) |
-| 10 | **90** | Vùng Vàng (iOS đông khách -> Android) | Android App | Global (US) | Lockscreen Water Tracker & Widget | iOS Đông Khách -> Android | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yht8ve/quick_way_to_log_water_from_the_lock_screen/) |
-| 11 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global + VN | EzPassport - Photo Maker & Background Remover | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=np.com.njs.autophotos) |
-| 12 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Panic Hide Pro - Ẩn File, Thư Mục & App Bí Mật | Nhu Cầu Lớn Mới | [Reddit r/tasker](https://www.reddit.com/r/tasker/comments/1yfuq8w/project_share_hide_files_folders_and_apps_panic/) |
-| 13 | **89** | Vùng Vàng (App trẻ bùng nổ) | Android + Web | Global + VN | Auto Shorts Clipper AI (Web & Mobile) | Bọc Tool Đông User | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/iamajmeena/neonclipping) |
-| 14 | **89** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Việt Nam | Ôn Thi GPLX A1 A2 B 600 Câu Chuẩn 2026 | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.vns.onthigiaypheplaixe.gplx.xemay) |
-| 15 | **88** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | WiFi Signal Analyzer & Speed Check | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.wifi.analyzer.connection.monitor.app) |
-| 16 | **88** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global + VN | ProCam - Video Manual Camera | iOS Đông Khách -> Android | [App Store VN Proven (2,979★)](https://apps.apple.com/vn/app/promovie-recorder/id1184204602?uo=2) |
-| 17 | **88** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Việt Nam | Tra Cứu Phạt Nguội & Xe Máy 247 | Nhu Cầu Lớn Mới | [Google Unmet Demand (VN)](https://www.google.com/search?q=app+tra+c%E1%BB%A9u) |
-| 18 | **88** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | Teleprompter Floating Widget for Creators | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.moniqtap.teleprompter.prompter) |
-| 19 | **88** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global + VN | CarDrive Offline Player & Equalizer | Đông Khách · Đối Thủ Yếu/Cũ | [Google Unmet Demand (US)](https://www.google.com/search?q=offline+android+app+for) |
-| 20 | **88** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | Tạo Ảnh Thẻ AI 3x4 4x6 & Visa Chuẩn Quy Định | App Trẻ Bùng Nổ | [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.stedyworks.photo4id) |
-| 21 | **88** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | iOS -> Android Port | Global (US) | ShiftPlanner - Ca Làm & Lịch Nhân Viên | Đông Khách · Đối Đối Thủ Yếu/Cũ | [App Store US Proven (67,334★)](https://apps.apple.com/us/app/hotschedules/id294934058?uo=2) |
-| 22 | **88** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global + VN | Smart Remote Zero - Universal TV & AC Remote | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.duokan.phone.remotecontroller) |
-| 23 | **88** | Vùng Vàng (App trẻ bùng nổ) | Android + Web | Global (US) | PeakCut Mobile - AI Video Clipper for Shorts | Bọc Tool Đông User | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/haziqahmedqasmi/PeakCut) |
-| 24 | **88** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | ReceiptSnap - Quick PDF Invoice & Receipt Maker | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.svgapps.android.receiptmaker) |
+| 1 | **93** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | ShiftMate — Lịch Làm Theo Ca & Tính Lương Theo Giờ | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.lrhsoft.shiftercalendar) |
+| 2 | **92** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | Remote Điều Hòa AC Universal - Không Quảng Cáo Bẩn | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.ac.remote.universal.smart.control) |
+| 3 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Clean Floating Teleprompter for Live | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.livestream.teleprompter.floating.tool) |
+| 4 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | WishList Hub - Universal Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (293,266★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
+| 5 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI | Nhu Cầu Lớn Mới | [Google Unmet Demand (VN)](https://www.google.com/search?q=app+t%E1%BA%A1o+%E1%BA%A3nh) |
+| 6 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | GoWish Clone - Digital Wishlist & Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (291,560★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
+| 7 | **91** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | CleanCut - Pure Video to MP3 Audio Extractor | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.inverseai.audio_video_manager) |
+| 8 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | AI Invoice & Fast Receipt Generator | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.invoice.maker.estimate.billingapp) |
+| 9 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | GoWish List & Universal Registry | Đông Khách · Đối Đối Thủ Yếu/Cũ | [App Store US Proven (293,991★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
+| 10 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | MilesTax — Ghi Lượt Xe & Trừ Thuế Tự Động | Đông Khách · Đối Thu Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.stridehealth.drive) |
+| 11 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android + Web | Global (US) | DataGuard - Privacy Opt-Out & Data Broker Deleter | Bọc Tool Đông User | [GitHub New (CLI/Media/OCR tools (>100★))](https://github.com/gary23w/f-ck_data_brokers) |
+| 12 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android + Web | Global (US) | Simple Invoice & Estimate Maker (Offline PDF) | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.invoicehome.invoicehome) |
+| 13 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Short Video Blocker - Chặn Reels & Shorts Focus | Nhu Cầu Lớn Mới | [Reddit r/androidapps](https://www.reddit.com/r/androidapps/comments/1yi8rn7/tired_of_endless_instagram_reels_and_youtube/) |
+| 14 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | SlimMessenger - Trình Nhắn Tin Facebook Siêu Nhẹ | Đông Khách · Đối Đối Thủ Yếu/Cũ | [Reddit r/androidapps](https://www.reddit.com/r/androidapps/comments/1yi9kwb/facebook_messenger_app_alternative/) |
+| 15 | **90** | Vùng Vàng (iOS đông khách -> Android) | Android App | Global (US) | Lockscreen Water Tracker & Widget | iOS Đông Khách -> Android | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yht8ve/quick_way_to_log_water_from_the_lock_screen/) |
+| 16 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global + VN | EzPassport - Photo Maker & Background Remover | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=np.com.njs.autophotos) |
+| 17 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Panic Hide Pro - Ẩn File, Thư Mục & App Bí Mật | Nhu Cầu Lớn Mới | [Reddit r/tasker](https://www.reddit.com/r/tasker/comments/1yfuq8w/project_share_hide_files_folders_and_apps_panic/) |
+| 18 | **89** | Vùng Vàng (App trẻ bùng nổ) | Android + Web | Global + VN | Auto Shorts Clipper AI (Web & Mobile) | Bọc Tool Đông User | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/iamajmeena/neonclipping) |
+| 19 | **89** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Việt Nam | Ôn Thi GPLX A1 A2 B 600 Câu Chuẩn 2026 | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.vns.onthigiaypheplaixe.gplx.xemay) |
+| 20 | **88** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | NextShift Work Calendar & Wage Tracker | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.shiftworkerslab.nextshift) |
+| 21 | **88** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | WiFi Signal Analyzer & Speed Check | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.wifi.analyzer.connection.monitor.app) |
+| 22 | **88** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global + VN | ProCam - Video Manual Camera | iOS Đông Khách -> Android | [App Store VN Proven (2,979★)](https://apps.apple.com/vn/app/promovie-recorder/id1184204602?uo=2) |
+| 23 | **88** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Việt Nam | Tra Cứu Phạt Nguội & Xe Máy 247 | Nhu Cầu Lớn Mới | [Google Unmet Demand (VN)](https://www.google.com/search?q=app+tra+c%E1%BB%A9u) |
+| 24 | **88** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | Teleprompter Floating Widget for Creators | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.moniqtap.teleprompter.prompter) |
 
 ---
 
 ## Chi Tiết Blueprint Top 15 Ý Tưởng
 
-### 1. Remote Điều Hòa AC Universal - Không Quảng Cáo Bẩn — `92/100`
+### 1. ShiftMate — Lịch Làm Theo Ca & Tính Lương Theo Giờ — `93/100`
+> Lịch xếp ca làm việc offline, tự động tính lương & ca kíp mượt mà không quảng cáo rác
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Đông khách · Đối thủ yếu/cũ)`
+- **Bằng chứng Cầu & Đối thủ Play Store:** Tổng cầu Top 3 (US 'shift work calendar hourly wage'): 17.3M tải thật & có app đông khách bị bỏ hoang >12 tháng: [Work Shift Calendar (13.7M, 4.68★, ra Jun 26, 2015) · Supershift Shift Work Calend (2.2M, 4.82★, ra Oct 7, 2021) · Shift Work Calendar (1.4M, 4.73★, ra Mar 8, 2013)].
+- **Điểm 5 trục (/20):** Pain `18` · Tiền `18` · MVP `19` · Cửa vào `19` · Giải pháp `19`
+- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.lrhsoft.shiftercalendar)
+- **Nỗi đau & Lý do đông người xài:** Top 1 ngách Work Shift Calendar đạt 13.7M lượt tải nhưng đã bỏ hoang hơn 14 tháng (từ 09/2025). Người dùng phàn nàn dữ liệu cá nhân bị chia sẻ cho hàng trăm bên quảng cáo, mất dữ liệu khi đổi máy và bản Pro không có giá trị rõ ràng.
+- **Trích dẫn khách hàng:** "Tại sao app lịch lại bắt chia sẻ dữ liệu cho gần 100 bên thứ ba?"; "Tôi mua bản Pro nhưng không khác gì bản free, quá thất vọng."; "Đổi điện thoại mới là mất sạch lịch làm việc đã ghi từ trước."
+- **Chiến lược Clone & Ăn Thị Phần:** Tạo app Local-first 100% cam kết bảo mật privacy, tự động backup Google Drive cá nhân, giao diện xếp ca theo mẫu 2/2/2, 3/8 nhanh hơn 3 lần so với đối thủ cũ.
+- **Tính năng MVP (7–14 ngày):** Tạo và gán ca làm việc theo màu sắc trong 1 chạm · Tự động tính tổng giờ làm và tiền lương theo giờ (bao gồm tăng ca/cuối tuần) · Backup & Restore tự động qua Google Drive cá nhân · Widget lịch ca làm việc ngay trên màn hình chính
+- **Mô hình kiếm tiền:** AdMob Banner nhẹ nhàng + Gói Pro mua đứt $4.99 unlock không quảng cáo và xuất báo cáo CSV/PDF
+- **Tech Stack:** `Flutter + SQLite + Google Drive API`
+- **Từ khóa ASO / SEO:** `shift work calendar`, `hourly wage tracker`, `work shift planner`, `rotation schedule builder`
+- **Rủi ro & Cách né:** Cần đảm bảo logic tính lương tăng ca (overtime) phù hợp với luật lao động cơ bản tại Mỹ và Châu Âu.
+
+### 2. Remote Điều Hòa AC Universal - Không Quảng Cáo Bẩn — `92/100`
 > Điều khiển điều hòa đa năng mọi hãng qua Hồng Ngoại & WiFi, giao diện sạch 1-chạm không bẫy trừ tiền
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Việt Nam` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -55,7 +71,23 @@
 - **Từ khóa ASO / SEO:** `dieu khien dieu hoa`, `remote dieu hoa hong ngoại`, `dieu khien máy lanh đa nang`, `ac remote control`
 - **Rủi ro & Cách né:** Một số máy Android đời mới loại bỏ cổng hồng ngoại IR -> Né bằng cách bổ sung tính năng điều khiển Smart AC qua WiFi/LAN.
 
-### 2. WishList Hub - Universal Gift Registry — `91/100`
+### 3. Clean Floating Teleprompter for Live — `91/100`
+> Nhắc chữ nổi mượt mà trên mọi app quay video & livestream mà không dính bẫy hút tiền
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `App Trẻ Bùng Nổ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
+- **Bằng chứng Cầu & Đối thủ Play Store:** CẦU LỚN + NGƯỜI MỚI LÊN TOP ĐƯỢC — Tổng Top 3 (US 'floating teleprompter script'): 2.2M tải. App mới 'Floating Teleprompter for Li' (ra Apr 12, 2026) đã đạt 102K tải! Top 3: [Teleprompter: Floating Notes (1.9M, 4.61★, ra Jun 11, 2023) · Teleprompter for Video Scrip (183K, 4.84★, ra Jun 6, 2024) · Floating Teleprompter for Li (102K, 4.71★, ra Apr 12, 2026)].
+- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `19` · Cửa vào `18` · Giải pháp `19`
+- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.livestream.teleprompter.floating.tool)
+- **Nỗi đau & Lý do đông người xài:** Tổng cầu ngách đạt 8.2 triệu lượt tải. App trẻ 8 tháng tuổi cán mốc 102K lượt tải cho thấy nhu cầu làm TikTok/Reels/Livestream cực lớn. Tuy nhiên đối thủ dùng 'dark pattern' bắt nhập thẻ credit dùng thử rồi âm thầm trừ tiền làm creator vô cùng ức chế.
+- **Trích dẫn khách hàng:** "The app doesn't provide any option for cancelling a free trial and then they charge you directly from Google payment wallet"; "Need to subscribe to even try it once, such open use of dark patterns. Hoping users subscribe and forget about it"
+- **Chiến lược Clone & Ăn Thị Phần:** Làm 1 Widget Nhắc chữ nổi (Floating Window overlay) siêu nhẹ, cho phép xài thử full chức năng 100% không cần đăng ký tài khoản/thẻ ngân hàng. Kiếm tiền bằng banner ad nhỏ và cho mua unlock vĩnh viễn với giá hạt dẻ $4.99.
+- **Tính năng MVP (7–14 ngày):** Cửa sổ nổi (Overlay Window) điều chỉnh độ trong suốt, kích thước và vị trí · Tự động cuộn chữ theo tốc độ tùy chỉnh hoặc phím bấm tai nghe Bluetooth · Hỗ trợ vừa đọc kịch bản vừa quay bằng camera ứng dụng khác (TikTok, Shorts, Zoom) · Import kịch bản từ file txt, docx hoặc copy paste nhanh
+- **Mô hình kiếm tiền:** AdMob Banner nhẹ góc dưới + Mua đứt $4.99 để tắt quảng cáo & unlock tính năng cuộn chữ bằng giọng nói
+- **Tech Stack:** `Kotlin Native (Android System Alert Window API) + Room Database`
+- **Từ khóa ASO / SEO:** `floating teleprompter`, `teleprompter for video`, `livestream script reader`, `prompter overlay`
+- **Rủi ro & Cách né:** Cần xin quyền Android Display Over Other Apps (SYSTEM_ALERT_WINDOW) rõ ràng và hướng dẫn người dùng bật cấp quyền trên các dòng máy Xiaomi/Oppo.
+
+### 4. WishList Hub - Universal Gift Registry — `91/100`
 > Tạo & chia sẻ danh sách quà tặng cá nhân hóa mượt mà, không giật lag trên Android
 
 - **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (iOS đông khách -> Android)`
@@ -71,7 +103,7 @@
 - **Từ khóa ASO / SEO:** `digital wishlist`, `gift registry app`, `birthday wish list`, `universal wishlist`
 - **Rủi ro & Cách né:** Cần duy trì script cào metadata từ các trang thương mại điện tử lớn khi họ thay đổi cấu trúc HTML
 
-### 3. App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI — `91/100`
+### 5. App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI — `91/100`
 > Chụp ảnh chân dung bằng điện thoại, tự động tách nền, đổi phông trắng/xanh và mặc vest lịch sự chuẩn 3x4, 4x6.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Nhu Cầu Lớn Mới` | **Thị trường:** `Việt Nam` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -87,7 +119,7 @@
 - **Từ khóa ASO / SEO:** `app tao anh the`, `tao anh the 3x4 4x6`, `anh the ho chieu online`, `ghep ao so mi anh the`
 - **Rủi ro & Cách né:** Mô hình AI tách nền chạy offline trên máy cấu hình yếu có thể bị chậm -> Tối ưu hóa file ONNX nhẹ dưới 10MB.
 
-### 4. GoWish Clone - Digital Wishlist & Gift Registry — `91/100`
+### 6. GoWish Clone - Digital Wishlist & Gift Registry — `91/100`
 > Tạo danh sách quà tặng cá nhân và chia sẻ 1-chạm không bao giờ trùng quà
 
 - **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (iOS đông khách -> Android)`
@@ -103,7 +135,7 @@
 - **Từ khóa ASO / SEO:** `wishlist app`, `gift registry`, `birthday wishlist`, `christmas list maker`
 - **Rủi ro & Cách né:** Cần duy trì parser link mượt cho các website thương mại điện tử lớn khi họ đổi cấu trúc DOM.
 
-### 5. CleanCut - Pure Video to MP3 Audio Extractor — `91/100`
+### 7. CleanCut - Pure Video to MP3 Audio Extractor — `91/100`
 > Tách nhạc MP3 và cắt video siêu tốc, 100% không quảng cáo bẩn hay chatbot giả mạo
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Cầu tốt · Cạnh tranh vừa)`
@@ -119,7 +151,55 @@
 - **Từ khóa ASO / SEO:** `video to mp3 converter`, `audio extractor`, `mp3 cutter`, `extract audio from video`
 - **Rủi ro & Cách né:** Cần tối ưu kích thước file APK khi nhúng thư viện FFmpeg.
 
-### 6. DataGuard - Privacy Opt-Out & Data Broker Deleter — `90/100`
+### 8. AI Invoice & Fast Receipt Generator — `90/100`
+> Tạo hóa đơn PDF chuyên nghiệp & biên lai tức thì không ép đăng ký bẩn
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `App Trẻ Bùng Nổ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Cầu tốt · Cạnh tranh vừa)`
+- **Bằng chứng Cầu & Đối thủ Play Store:** Tổng cầu Top 3 (US 'invoice receipt maker'): 9.0M tải thật, chưa bị độc quyền >25M: [Invoice & Receipt Maker (472K, 4.69★, ra May 19, 2023) · Invoice Simple: Invoice Make (7.7M, 4.86★, ra Feb 1, 2013) · Dext: Receipt Tracker (863K, 4.8★, ra Feb 16, 2012)].
+- **Điểm 5 trục (/20):** Pain `18` · Tiền `19` · MVP `19` · Cửa vào `16` · Giải pháp `18`
+- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.invoice.maker.estimate.billingapp)
+- **Nỗi đau & Lý do đông người xài:** Tổng cầu ngách đạt 9.8 triệu lượt tải. App trẻ mới 5.8 tháng tuổi đã hút 160K lượt tải nhưng bị đánh giá 1★ nặng nề do dùng chiêu trò ép dùng thử tự trừ tiền và cài cắm quá nhiều quảng cáo che mất nút xuất file PDF.
+- **Trích dẫn khách hàng:** "This is not an invoice maker; this is an ad viewer"; "When I accidentally purchased a subscription they didn't refund me, wanted help from developer but got ignored"; "Worst invoice maker we ever used try to join and do payment but only want to show ads"
+- **Chiến lược Clone & Ăn Thị Phần:** Cung cấp trải nghiệm Offline-first tạo hóa đơn cực nhanh trong 30 giây, cho phép xuất 3 hóa đơn/tháng hoàn toàn miễn phí không banner ad. Gói Pro bán mua đứt (Lifetime Pass $9.99) hoặc $2.99/tháng để unlock template đẹp & logo tùy chỉnh.
+- **Tính năng MVP (7–14 ngày):** Điền nhanh thông tin khách hàng, sản phẩm, thuế và chiết khấu · Trích xuất thông tin tự động từ ảnh chụp biên lai/báo giá bằng AI OCR · Xuất file PDF hóa đơn chuẩn US/EU chuyên nghiệp gửi thẳng qua WhatsApp/Email · Lưu danh sách khách hàng và lịch sử thanh toán cục bộ SQLite
+- **Mô hình kiếm tiền:** Freemium: Tặng 3 hóa đơn PDF/tháng (xem 1 reward ad để tạo thêm) + Mua đứt Pro $9.99 hoặc Sub $2.99/tháng
+- **Tech Stack:** `Flutter / React Native + SQLite local DB + PDF rendering library + Google ML Kit OCR`
+- **Từ khóa ASO / SEO:** `invoice maker`, `receipt maker small business`, `pdf billing app`, `estimate generator`
+- **Rủi ro & Cách né:** Phải thiết kế mẫu hóa đơn chuẩn pháp lý cơ bản của Mỹ/Châu Âu (có Tax ID, Itemized breakdown) để tránh bị phàn nàn thiếu trường dữ liệu.
+
+### 9. GoWish List & Universal Registry — `90/100`
+> Tạo danh sách quà tặng ước mơ từ mọi trang web mua sắm và chia sẻ với bạn bè
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
+- **Bằng chứng Cầu & Đối thủ Play Store:** CẦU LỚN + NGƯỜI MỚI LÊN TOP ĐƯỢC — Tổng Top 3 (US 'digital wishlist gift registry'): 6.8M tải. App mới 'Wishlist Maker - Listful' (ra Oct 6, 2025) đã đạt 582K tải! Top 3: [Giftful - Gift List & Wishli (532K, 4.72★, ra Oct 13, 2024) · Wishlist Maker - Listful (582K, 4.69★, ra Oct 6, 2025) · GoWish - Your Digital Wishli (5.7M, 3.25★, ra Mar 30, 2023)].
+- **Điểm 5 trục (/20):** Pain `17` · Tiền `18` · MVP `17` · Cửa vào `19` · Giải pháp `19`
+- **Nguồn gốc:** [App Store US Proven (293,991★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2)
+- **Nỗi đau & Lý do đông người xài:** Nhu cầu lưu danh sách quà tặng (Wishlist/Gift Registry) cực lớn với 293K đánh giá trên iOS (4.78★). Tuy nhiên bản Android của GoWish cực tệ (chỉ 3.25★), liên tục bị giật lag, lỗi không cào được link sản phẩm từ e-commerce.
+- **Trích dẫn khách hàng:** "iOS app has nearly 300k ratings, but the Android port is laggy, full of webview bugs and rated only 3.25★"
+- **Chiến lược Clone & Ăn Thị Phần:** Xây dựng bản Android Native thuần thục, tối ưu tốc độ Scraping link (Amazon, Etsy, Shopee, Target...) khi bấm nút 'Share to Wishlist'. Cho phép người thân tích chọn 'Đã mua quà này' để tránh mua trùng mà không để chủ nhân wishlist biết bí mật.
+- **Tính năng MVP (7–14 ngày):** Nút Share-Extension: Bấm chia sẻ từ trình duyệt web để tự lấy tên, giá, ảnh sản phẩm vào Wishlist · Tạo nhiều wishlist theo chủ đề (Sinh nhật, Giáng sinh, Đám cưới, Baby shower) · Chia sẻ link danh sách cho bạn bè/gia đình không cần họ cài app vẫn xem được trên Web · Tính năng đặt chỗ quà (Reserve gift) ẩn danh để tránh mua trùng
+- **Mô hình kiếm tiền:** Affiliate Link (Amazon/Etsy Affiliate khi người dùng bấm mua quà) + Banner AdMob
+- **Tech Stack:** `Android Native (Kotlin) / Flutter + OpenGraph Web Scraper backend (Node.js/Serverless)`
+- **Từ khóa ASO / SEO:** `digital wishlist`, `gift registry app`, `wish list maker`, `birthday gift list`
+- **Rủi ro & Cách né:** Cần duy trì service cào dữ liệu URL (OpenGraph parser) hoạt động ổn định khi các sàn thương mại điện tử thay đổi giao diện.
+
+### 10. MilesTax — Ghi Lượt Xe & Trừ Thuế Tự Động — `90/100`
+> Tự động đo quãng đường lái xe công việc, tính khoản giảm trừ thuế IRS không lo lỗi đăng nhập
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thu Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Đông khách · Đối thủ yếu/cũ)`
+- **Bằng chứng Cầu & Đối thủ Play Store:** Tổng cầu Top 3 (US 'mileage tracker business expense'): 8.5M tải thật & có app đông khách rating thấp (<4.1★): [Everlance: Mileage Tracker (2.4M, 4.65★, ra Aug 2, 2016) · Stride: Mileage & Tax Tracke (1.4M, 3.04★, ra Mar 25, 2017) · Mileage Tracker & Log - Mile (4.8M, 4.53★, ra Jan 27, 2015)].
+- **Điểm 5 trục (/20):** Pain `19` · Tiền `19` · MVP `16` · Cửa vào `18` · Giải pháp `18`
+- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.stridehealth.drive)
+- **Nỗi đau & Lý do đông người xài:** App đối thủ Stride đạt 1.4M lượt tải nhưng bị đánh giá thảm hại 3.04★ do lỗi bắt đăng nhập liên tục, mất theo dõi GPS giữa chừng và ép người dùng xem quảng cáo dịch vụ tài chính.
+- **Trích dẫn khách hàng:** "App tệ cực kỳ, chỉ chực bán hàng chứ không theo dõi hành trình chuẩn."; "Nhấn nút tạo tài khoản xong báo lỗi login failed liên tục."; "Không tự động đo chuyến đi khi lái xe qua cầu, đứt đoạn giữa đường."
+- **Chiến lược Clone & Ăn Thị Phần:** Tạo app theo dõi quãng đường bằng GPS nền siêu nhẹ (battery-efficient), không bắt tạo tài khoản cloud (cho phép xài ngay offline), xuất báo cáo chuẩn IRS trong 1 click.
+- **Tính năng MVP (7–14 ngày):** Tự động phát hiện chuyển động lái xe và ghi nhận chuyến đi · Phân loại 1 chạm: Chuyến đi Công việc (Business) vs Cá nhân (Personal) · Tự động tính số tiền được trừ thuế theo chuẩn định mức IRS mới nhất · Xuất báo cáo PDF/Excel gửi trực tiếp cho kế toán hoặc nộp thuế
+- **Mô hình kiếm tiền:** Cho dùng thử 30 chuyến/tháng free, đăng ký Subscription $3.99/tháng hoặc $29.99/năm cho tài xế Uber/Lyft/Doordash
+- **Tech Stack:** `Kotlin Native / Android Background Location Services + Room DB`
+- **Từ khóa ASO / SEO:** `mileage tracker`, `business expense tracker`, `irs tax deduction mileage`, `gas log app`
+- **Rủi ro & Cách né:** Thuật toán GPS chạy ẩn cần tối ưu mức tiêu thụ pin tốt trên các dòng Android bóp ứng dụng nền.
+
+### 11. DataGuard - Privacy Opt-Out & Data Broker Deleter — `90/100`
 > Tự động gửi yêu cầu xóa dữ liệu cá nhân khỏi hàng trăm Data Broker chỉ với 1-chạm
 
 - **Nền tảng:** `Android + Web` | **Cơ hội:** `Bọc Tool Đông User` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Đông khách · Đối thủ yếu/cũ)`
@@ -135,7 +215,7 @@
 - **Từ khóa ASO / SEO:** `remove personal data`, `data broker opt out`, `stop spam calls app`, `privacy deletion tool`
 - **Rủi ro & Cách né:** Một số broker yêu cầu xác minh danh tính thủ công qua web form
 
-### 7. Simple Invoice & Estimate Maker (Offline PDF) — `90/100`
+### 12. Simple Invoice & Estimate Maker (Offline PDF) — `90/100`
 > Tạo hóa đơn PDF & báo giá chuyên nghiệp trong 10 giây, lưu máy local, không ép đăng ký gói tháng đắt đỏ.
 
 - **Nền tảng:** `Android + Web` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Cầu tốt · Cạnh tranh vừa)`
@@ -151,7 +231,7 @@
 - **Từ khóa ASO / SEO:** `invoice maker free`, `receipt maker small business`, `pdf invoice generator`, `estimate maker offline`
 - **Rủi ro & Cách né:** Cần đa dạng hóa template PDF đẹp mắt để cạnh tranh thị hiếu thiết kế của người dùng US.
 
-### 8. Short Video Blocker - Chặn Reels & Shorts Focus — `90/100`
+### 13. Short Video Blocker - Chặn Reels & Shorts Focus — `90/100`
 > Tắt tính năng lướt ngắn trên YouTube/Instagram/TikTok mà vẫn nhắn tin và xem video dài bình thường.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Nhu Cầu Lớn Mới` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -167,7 +247,7 @@
 - **Từ khóa ASO / SEO:** `block youtube shorts`, `reels blocker android`, `stop doomscrolling app`, `focus app block shorts`
 - **Rủi ro & Cách né:** Cần giải thích rõ ràng và minh bạch cho người dùng về lý do sử dụng quyền Accessibility Service để không bị Google Play tháo gỡ.
 
-### 9. SlimMessenger - Trình Nhắn Tin Facebook Siêu Nhẹ — `90/100`
+### 14. SlimMessenger - Trình Nhắn Tin Facebook Siêu Nhẹ — `90/100`
 > Thay thế Facebook Messenger nặng nề, không quảng cáo bẩn, tiết kiệm pin & RAM tối đa
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -183,7 +263,7 @@
 - **Từ khóa ASO / SEO:** `messenger lite`, `facebook messenger alternative`, `slim messenger`, `fast messenger app`
 - **Rủi ro & Cách né:** Cần duy trì User-Agent và xử lý Cookie session chuẩn để tránh bị Facebook hạn chế đăng nhập WebView.
 
-### 10. Lockscreen Water Tracker & Widget — `90/100`
+### 15. Lockscreen Water Tracker & Widget — `90/100`
 > Ghi chép nước uống 1-chạm ngay trên Màn hình khóa & Notification Bar không cần mở app
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (iOS đông khách -> Android)`
@@ -198,83 +278,3 @@
 - **Tech Stack:** `Kotlin Native, Android Glance Widget API, Health Connect SDK, Room.`
 - **Từ khóa ASO / SEO:** `water tracker widget`, `lockscreen water log`, `quick water reminder`, `nhắc uống nước widget`
 - **Rủi ro & Cách né:** Cần hỗ trợ tương thích tốt các bản Custom ROM Android (MIUI, OneUI) về khả năng hiển thị Lockscreen Widget.
-
-### 11. EzPassport - Photo Maker & Background Remover — `90/100`
-> Tạo ảnh thẻ VISA, Hộ chiếu, CCCD chuẩn kích thước quốc tế trong 5 giây
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global + VN` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** CẦU LỚN + NGƯỜI MỚI LÊN TOP ĐƯỢC — Tổng Top 3 (VN 'passport photo maker visa id'): 10.9M tải. App mới 'Ảnh Thẻ 3x4 4x6: Hộ Chiếu Vi' (ra 15 thg 10, 2025) đã đạt 205K tải! Top 3: [Chụp ảnh hộ chiếu hảo tại nh (10.7M, 3.52★, ra 23 thg 11, 2019) · Ảnh Thẻ 3x4 4x6: Hộ Chiếu Vi (205K, 4.66★, ra 15 thg 10, 2025) · Passport Photo Maker (6K, 0.0★, ra 10 thg 1, 2026)].
-- **Điểm 5 trục (/20):** Pain `18` · Tiền `18` · MVP `16` · Cửa vào `19` · Giải pháp `19`
-- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=np.com.njs.autophotos)
-- **Nỗi đau & Lý do đông người xài:** Nhu cầu tự chụp ảnh thẻ/passport tại nhà rất lớn (>30M lượt tải). App dẫn đầu 'Passport Photo Maker' bị bỏ hoang hơn 20 tháng, chứa đầy quảng cáo rác, đồng thời giấu tính năng xóa phông sau paywall đắt đỏ và hủy đăng ký lifetime của khách hàng cũ.
-- **Trích dẫn khách hàng:** "Worst app, after all you done they said buy our premium to remove background!"; "I have already purchased this twice. Each time you update, I am asked to purchase again!"
-- **Chiến lược Clone & Ăn Thị Phần:** Ứng dụng AI xóa nền chạy 100% Local (On-device AI) giúp bảo mật riêng tư tuyệt đối, có sẵn khung chuẩn kích thước Passport 100+ quốc gia và layout in khổ 4x6 / A4.
-- **Tính năng MVP (7–14 ngày):** Tự động xóa phông ảnh thẻ bằng On-device AI (MediaPipe/BiRefNet local) · Chọn kích thước chuẩn Passport/VISA các nước (US 2x2 inch, VN 4x6, EU, JP) · Thay trang phục (Suit/Sơ mi) đơn giản bằng template · Ghép nhiều ảnh vào khổ giấy in chuẩn (4x6, A4) để mang ra tiệm in rẻ tiền
-- **Mô hình kiếm tiền:** Free 2 lần xuất ảnh/ngày (xem quảng cáo thưởng để lấy thêm) + Mua gói Unlock Lifetime $4.99
-- **Tech Stack:** `Flutter / Kotlin, Google MediaPipe Selfie Segmentation (On-device AI)`
-- **Từ khóa ASO / SEO:** `passport photo maker`, `visa photo print`, `id photo creator`, `chụp ảnh thẻ passport`
-- **Rủi ro & Cách né:** Xử lý tách tóc chuẩn xác trên thiết bị Android cấu hình yếu.
-
-### 12. Panic Hide Pro - Ẩn File, Thư Mục & App Bí Mật — `90/100`
-> Ứng dụng bảo mật 1 chạm ẩn file, ứng dụng nhạy cảm với mã PIN hoặc vân tay khẩn cấp
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Nhu Cầu Lớn Mới` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** CẦU LỚN + NGƯỜI MỚI LÊN TOP ĐƯỢC — Tổng Top 3 (US 'hide files apps panic'): 72.1M tải. App mới 'Calculator: App Hider & Lock' (ra Jul 18, 2025) đã đạt 17.4M tải! Top 3: [Clock Vault-Hide Photos,Vide (52.2M, 4.59★, ra Jan 10, 2018) · My Folder : Safe Secure Hidd (2.5M, 3.83★, ra Apr 13, 2022) · Calculator: App Hider & Lock (17.4M, 4.61★, ra Jul 18, 2025)].
-- **Điểm 5 trục (/20):** Pain `19` · Tiền `17` · MVP `17` · Cửa vào `18` · Giải pháp `19`
-- **Nguồn gốc:** [Reddit r/tasker](https://www.reddit.com/r/tasker/comments/1yfuq8w/project_share_hide_files_folders_and_apps_panic/)
-- **Nỗi đau & Lý do đông người xài:** Cộng đồng Android (như r/tasker) phải tự viết các đoạn script phức tạp để ẩn tệp tin và ứng dụng trong trường hợp khẩn cấp vì các app hiện tại quá cồng kềnh hoặc để lại dấu vết lộ liễu trên thư mục gốc.
-- **Trích dẫn khách hàng:** "A UI allowing you to set files folders and or apps to hide immediately, when you want with an optional biometric security gate toggle."; "leaving no visible log or config files on /sdcard/"
-- **Chiến lược Clone & Ăn Thị Phần:** Đóng gói logic mã hóa/đổi tên file ngầm (ẩn danh hóa) thành một app Android độc lập, giao diện gọn gàng, kích hoạt chế độ ẩn bằng một cử chỉ hoặc widget bảo mật vân tay.
-- **Tính năng MVP (7–14 ngày):** Ẩn/hiện danh sách ứng dụng và thư mục nhạy cảm ngay lập tức · Bảo mật sinh học (Vân tay/Khuôn mặt) trước khi mở khóa · Không để lại log file hoặc dấu vết trên bộ nhớ /sdcard/ · Chế độ hoảng loạn (Panic Mode) kích hoạt ẩn toàn bộ bằng cách lật úp điện thoại
-- **Mô hình kiếm tiền:** Freemium: Miễn phí ẩn 3 app đầu, nâng cấp Pro mở khóa không giới hạn và tính năng Panic Mode
-- **Tech Stack:** `Kotlin, Android Storage Access Framework, Biometric Prompt API`
-- **Từ khóa ASO / SEO:** `hide apps`, `hide files`, `privacy locker`, `secure folder app`
-- **Rủi ro & Cách né:** Google Play chính sách quét quyền truy cập file (All Files Access); cần xin phép đúng chuẩn scoped storage hoặc định hướng phiên bản sideload.
-
-### 13. Auto Shorts Clipper AI (Web & Mobile) — `89/100`
-> Tự động cắt video dài/YouTube thành video ngắn 9:16 có phụ đề tự động cho TikTok/Reels trong 2 phút
-
-- **Nền tảng:** `Android + Web` | **Cơ hội:** `Bọc Tool Đông User` | **Thị trường:** `Global + VN` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** CẦU LỚN + NGƯỜI MỚI LÊN TOP ĐƯỢC — Tổng Top 3 (VN 'ai video shorts clipper'): 779K tải. App mới 'OpusClip - AI Video Clipping' (ra 30 thg 7, 2026) đã đạt 530K tải! Top 3: [Clip.video: Shorts & chỉnh s (4K, 0.0★, ra 26 thg 10, 2026) · OpusClip - AI Video Clipping (530K, 0.0★, ra 30 thg 7, 2026) · Shorts AI - Video Creator Ap (244K, 0.0★, ra 5 thg 12, 2024)].
-- **Điểm 5 trục (/20):** Pain `19` · Tiền `19` · MVP `15` · Cửa vào `18` · Giải pháp `18`
-- **Nguồn gốc:** [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/iamajmeena/neonclipping)
-- **Nỗi đau & Lý do đông người xài:** Sáng tạo nội dung ngắn (TikTok, Reels, Shorts) đang là xu hướng bùng nổ nhưng việc xem lại Podcast/Video dài để cắt điểm nhấn rất tốn thời gian. Repo Open-source `neonclipping` đang đạt 3,470★ chứng minh nhu cầu cắt clip tự động cực hot nhưng chưa có app di động đơn giản.
-- **Trích dẫn khách hàng:** "I need a free or cheap tool to paste a podcast link and get 5 viral shorts automatically"; "OpusClip is too expensive, I want a simple mobile app to crop 9:16 videos with captions"
-- **Chiến lược Clone & Ăn Thị Phần:** Bọc core engine `neonclipping` (Whisper + FFMPEG + LLM Highlight Finder) thành WebApp và App Android dễ dùng: Dán link YouTube -> Tự chọn đoạn hay -> Tự thêm phụ đề hoạt họa động -> Tải về ngay.
-- **Tính năng MVP (7–14 ngày):** Dán link YouTube / Upload video gốc từ điện thoại · AI tự nhận diện các đoạn highlight hấp dẫn dựa vào âm thanh & câu thoại · Tự động crop khung hình 9:16 tập trung vào khuôn mặt người nói · Tự sinh phụ đề hiển thị kiểu Karaoke (Word-by-word animated captions)
-- **Mô hình kiếm tiền:** Freemium (2 video miễn phí/tuần) + Gói Pro $9.99/tháng để xuất video 4K không watermark
-- **Tech Stack:** `Next.js + Python FastAPI (FFmpeg + Faster-Whisper + OpenAI API), React Native Mobile`
-- **Từ khóa ASO / SEO:** `ai video clipper`, `youtube to shorts converter`, `auto caption video maker`, `viral clip generator`
-- **Rủi ro & Cách né:** Chi phí Server xử lý video tốn kém -> Né bằng cách giới hạn thời lượng video gốc đầu vào và chạy queue xử lý đám mây giá rẻ (RunPod/Modal).
-
-### 14. Ôn Thi GPLX A1 A2 B 600 Câu Chuẩn 2026 — `89/100`
-> App ôn thi bằng lái xe máy ô tô chuẩn xác 100%, không lỗi đáp án, giải thích chi tiết
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Việt Nam` | **Xác minh Vùng Vàng:** `Vùng Vàng (Cầu tốt · Cạnh tranh vừa)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** Tổng cầu Top 3 (VN 'ôn thi gplx 600 câu'): 6.7M tải thật, chưa bị độc quyền >25M: [Ôn thi GPLX 600 Câu 2026 (5.4M, 4.86★, ra 25 thg 8, 2014) · Ôn thi lý thuyết GPLX 2026 (1.2M, 4.88★, ra 9 thg 1, 2025) · Ôn thi GPLX - 600 câu hỏi (2K, 0.0★, ra 16 thg 1, 2026)].
-- **Điểm 5 trục (/20):** Pain `18` · Tiền `18` · MVP `19` · Cửa vào `16` · Giải pháp `18`
-- **Nguồn gốc:** [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.vns.onthigiaypheplaixe.gplx.xemay)
-- **Nỗi đau & Lý do đông người xài:** Thị trường ôn thi bằng lái tại VN rất khổng lồ (8.5M+ lượt tải). Tuy nhiên, các app hiện tại hay bị lỗi logic nộp bài, đáp án bị sai lệch hoặc nhảy câu bất thường khiến học viên trượt oan.
-- **Trích dẫn khách hàng:** "làm đề thử đánh câu 1 A xong bấm nộp bài cái ra 1 B app lỏ"; "áp có câu sai, vả lại câu sai tôi làm đùng lại nó vẫn cho tôi là sai"
-- **Chiến lược Clone & Ăn Thị Phần:** Cam kết dữ liệu chuẩn cục đường bộ 100%, logic chấm điểm tuyệt đối chính xác, giao diện làm bài thi thử giống hệt phòng thi thật.
-- **Tính năng MVP (7–14 ngày):** Đầy đủ bộ đề thi sát hạch mới nhất theo Tổng cục Đường bộ · Mẹo ghi nhớ nhanh các câu điểm liệt · Chế độ thi thử với đồng hồ đếm ngược và tự động chấm điểm · Lưu lại các câu trả lời sai để luyện tập lại
-- **Mô hình kiếm tiền:** AdMob Banner + Mở khóa trọn đời các mẹo độc quyền qua IAP giá rẻ (20k - 50k VNĐ)
-- **Tech Stack:** `Flutter hoặc Kotlin, SQLite lưu trữ câu hỏi offline`
-- **Từ khóa ASO / SEO:** `ôn thi gplx`, `600 câu lý thuyết lái xe`, `thi bằng lái xe a1`, `ôn thi bằng lái xe`
-- **Rủi ro & Cách né:** Thay đổi luật liên tục từ cơ quan nhà nước; giải pháp thiết kế cấu trúc dữ liệu JSON cập nhật qua remote config.
-
-### 15. WiFi Signal Analyzer & Speed Check — `88/100`
-> Đo sóng WiFi, phát hiện điểm chết tín hiệu và quét thiết bị dùng lén không quảng cáo rác
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `App Trẻ Bùng Nổ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** CẦU LỚN + NGƯỜI MỚI LÊN TOP ĐƯỢC — Tổng Top 3 (US 'wifi analyzer signal strength'): 16.3M tải. App mới 'WiFi Analyzer: Signal Streng' (ra Aug 18, 2026) đã đạt 863K tải! Top 3: [WiFi Analyzer: Signal Streng (863K, 3.85★, ra Aug 18, 2026) · WiFi Analyzer (open-source) (15.5M, 4.06★, ra Mar 11, 2016) · WiFi Analyzer Signal Strengt (103, 0.0★, ra Nov 26, 2026)].
-- **Điểm 5 trục (/20):** Pain `17` · Tiền `17` · MVP `18` · Cửa vào `18` · Giải pháp `18`
-- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.wifi.analyzer.connection.monitor.app)
-- **Nỗi đau & Lý do đông người xài:** App WiFi Analyzer mới ra tháng 8/2026 đã thu về 863K lượt tải chứng tỏ lượng tìm kiếm cực bùng nổ. Tuy nhiên app bị đánh giá 3.85★ vì quảng cáo tràn màn hình không tắt được và lừa đảo hứa hẹn 'bẻ khóa WiFi'.
-- **Trích dẫn khách hàng:** "Quảng cáo xuất hiện liên tục không tắt được, vừa mở app đã dính ad"; "App quảng cáo lấy được mật khẩu WiFi nhưng thực tế không làm được gì"
-- **Chiến lược Clone & Ăn Thị Phần:** Tạo app WiFi Analyzer chân chính, tập trung vào UX sạch sẽ: đo cường độ tín hiệu (dBm), vẽ bản đồ sóng trong nhà, đo tốc độ ping/download và phát hiện thiết bị lạ kết nối WiFi gia đình.
-- **Tính năng MVP (7–14 ngày):** Đồ thị biểu diễn cường độ tín hiệu WiFi theo thời gian thực · Quét danh sách thiết bị đang kết nối cùng mạng WiFi (LAN Scanner) · Kiểm tra tốc độ mạng (SpeedTest) mượt mà · Khuyên vị trí đặt Router tốt nhất
-- **Mô hình kiếm tiền:** AdMob banner nhẹ nhàng + Gói Pro loại bỏ 100% Ads & mở khóa tính năng vẽ bản đồ nhiệt tín hiệu WiFi (WiFi Heatmap)
-- **Tech Stack:** `Kotlin Native, Android WifiManager API, Ping/Nmap Subnet Scanner`
-- **Từ khóa ASO / SEO:** `wifi analyzer`, `wifi signal strength meter`, `who is on my wifi`, `network speed test`
-- **Rủi ro & Cách né:** Chính sách quyền Location permission ngặt nghèo của Google Play đối với app quét WiFi

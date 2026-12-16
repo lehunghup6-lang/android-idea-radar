@@ -12,12 +12,13 @@ from typing import Any
 import requests
 
 from analyst import analyze_signals
-from bots import demand_radar_bot, launch_wrapper_bot, pain_hunter_bot, store_clone_bot
+from bots import demand_radar_bot, launch_wrapper_bot, pain_hunter_bot, store_clone_bot, web_ext_bot
 from dashboard_builder import build_dashboard, build_markdown_report
 from storage import IdeaStore
 
 BOT_REGISTRY = {
     "store": store_clone_bot.run,
+    "webext": web_ext_bot.run,
     "pain": pain_hunter_bot.run,
     "launch": launch_wrapper_bot.run,
     "radar": demand_radar_bot.run,
@@ -73,7 +74,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--bots",
         default="all",
-        help="Comma-separated bots to run: all, or subset of store,pain,launch,radar (default: all)",
+        help="Comma-separated bots to run: all, or subset of store,webext,pain,launch,radar (default: all)",
     )
     parser.add_argument(
         "--full",

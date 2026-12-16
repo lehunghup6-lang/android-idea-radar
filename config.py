@@ -1,4 +1,4 @@
-"""Central configuration for IdeaRadar v3 — Goldilocks ('Vùng Vàng') High-Demand & Winnable Android + WebApp Hunter."""
+"""Central configuration for IdeaRadar v4 — Top-6 Wall-Killer (Android) + Chrome Extension & WebApp SEO Hunter."""
 
 from __future__ import annotations
 
@@ -21,15 +21,13 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 )
 
-# Gemini model cascade (tested Free Tier 200 OK models first)
 GEMINI_MODELS = [
-    "gemini-3.5-flash",
     "gemini-3.1-flash-lite",
+    "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
     "gemini-3-flash-preview",
 ]
 
-# Local non-conflicting Gemini keys (avoids key_11/key_12/key_13 reserved for other projects)
 LOCAL_GEMINI_KEY_IDS = ["key_10", "key_02", "key_09", "key_01"]
 
 
@@ -76,15 +74,22 @@ def get_github_token() -> str | None:
 
 
 # ---------------------------------------------------------------------------
-# Goldilocks ('Vùng Vàng') Thresholds — Rejects BOTH Ghost Towns AND Red Oceans!
+# v4 TOP-6 SCREEN-1 WALL-KILLER THRESHOLDS
 # ---------------------------------------------------------------------------
-MIN_NICHE_TOP3_INSTALLS = 180_000       # Below 180K total across Top 3 = Ghost Town (too few users!)
-MAX_HEALTHY_GIANT_INSTALLS = 25_000_000 # >= 2 healthy giants above 25M with no young breakout = Red Ocean
-YOUNG_APP_MAX_AGE_MONTHS = 20.0         # Released within last ~1.5 years (2025-2026)
-YOUNG_APP_MIN_INSTALLS = 80_000         # Already hit >= 80K installs -> PROVEN Rising Breakout!
-ABANDONED_MONTHS_THRESHOLD = 12.0       # >= 12 months untouched while holding >= 100K installs
-IOS_MIN_PROVEN_RATINGS = 500            # Real iTunes Lookup userRatingCount gate (kills fake 3-rating VN charts!)
-IOS_BREAKOUT_MAX_MONTHS = 6.0           # Unless brand-new (< 6 months old) with >= 100 ratings
+# If >= 3 of Top 6 results on the SHORT HEAD KEYWORD have >=4.5* AND >=50K installs (updated <15m) -> LOCKED WALL!
+WALL_MIN_RATING = 4.5
+WALL_MIN_INSTALLS = 50_000
+WALL_MAX_UPDATED_MONTHS = 15.0
+LOCKED_WALL_COUNT = 3
+
+MIN_TOP6_DEMAND_VN = 180_000
+MIN_TOP6_DEMAND_US = 300_000
+YOUNG_APP_MAX_AGE_MONTHS = 20.0
+YOUNG_APP_MIN_INSTALLS = 80_000
+ABANDONED_MONTHS_THRESHOLD = 12.0
+
+IOS_MIN_PROVEN_RATINGS = 500
+IOS_BREAKOUT_MAX_MONTHS = 6.0
 IOS_BREAKOUT_MIN_RATINGS = 100
 
 APPLE_RSS_FEEDS = [
@@ -116,41 +121,37 @@ USEFUL_IOS_GENRES = {
     "Giáo dục", "Lối sống", "Âm nhạc", "Kinh doanh", "Đồ họa & Thiết kế", "Thể thao",
 }
 
-# HIGH-DEMAND REAL-USAGE NICHES (Hundreds of thousands to millions of REAL active users,
-# where young 2025-2026 apps are breaking out OR incumbents have <4.0* ratings / heavy paywalls!)
-PLAY_STORE_GOLDILOCKS_NICHES = [
-    # US / Global High-Volume Utility & Prosumer Niches (10x-15x higher AdMob eCPM & IAP)
-    ("US", "en", "us", "screen translator comic game overlay"),
-    ("US", "en", "us", "universal tv remote cast screen"),
-    ("US", "en", "us", "bluetooth device finder lost earbuds"),
-    ("US", "en", "us", "car obd2 scanner diagnostics code"),
-    ("US", "en", "us", "gps speedometer hud offline"),
-    ("US", "en", "us", "decibel sound meter noise detector"),
-    ("US", "en", "us", "watermark object remover photo eraser"),
-    ("US", "en", "us", "passport id photo maker print"),
-    ("US", "en", "us", "video to mp3 audio extractor compressor"),
-    ("US", "en", "us", "invoice receipt maker small business"),
-    ("US", "en", "us", "pill reminder medication tracker"),
-    ("US", "en", "us", "teleprompter floating video script"),
-    ("US", "en", "us", "wifi analyzer signal strength scanner"),
-    ("US", "en", "us", "shift work calendar hourly wage"),
-    ("US", "en", "us", "mileage tracker business expense"),
-    ("US", "en", "us", "pdf sign fill form compress offline"),
-    ("US", "en", "us", "duplicate photo contact cleaner"),
-    ("US", "en", "us", "receipt scanner expense tracker"),
-    # Vietnam High-Volume Daily/Shop/Driver/Utility Niches (Proven 200K - 5M real user demand!)
-    ("VN", "vi", "vn", "đọc thông báo chuyển khoản ngân hàng giọng nói"),
-    ("VN", "vi", "vn", "tra cứu phạt nguội biển số xe ô tô xe máy"),
-    ("VN", "vi", "vn", "quản lý phòng trọ nhà trọ tính điện nước"),
-    ("VN", "vi", "vn", "tạo hóa đơn in bill bluetooth bán hàng"),
-    ("VN", "vi", "vn", "dịch màn hình chơi game đọc truyện"),
-    ("VN", "vi", "vn", "tạo ảnh thẻ 3x4 4x6 nền xanh tại nhà"),
-    ("VN", "vi", "vn", "điều khiển tivi điều hòa hồng ngoại"),
-    ("VN", "vi", "vn", "ôn thi bằng lái xe máy ô tô 600 câu"),
-    ("VN", "vi", "vn", "chấm công tính lương tăng ca công nhân"),
-    ("VN", "vi", "vn", "tính vật liệu xây dựng gạch sắt thép bê tông"),
-    ("VN", "vi", "vn", "xóa vật thể tách nền ảnh miễn phí"),
-    ("VN", "vi", "vn", "quản lý thu chi bán hàng tạp hóa"),
+# Format: (market, lang, country, SHORT_HEAD_KEYWORD_FOR_WALL_CHECK)
+# Bot 1 tests Top 6 of SHORT_HEAD_KEYWORD directly — any keyword with >=3/6 apps >=4.5* is AUTO-KILLED!
+PLAY_STORE_HEAD_KEYWORDS = [
+    # Vietnam Head Keywords (real 2-3 word queries users actually type on CH Play!)
+    ("VN", "vi", "vn", "dịch màn hình"),
+    ("VN", "vi", "vn", "tra cứu phạt nguội"),
+    ("VN", "vi", "vn", "tính lương tăng ca"),
+    ("VN", "vi", "vn", "in bill bluetooth"),
+    ("VN", "vi", "vn", "đọc chuyển khoản"),
+    ("VN", "vi", "vn", "quản lý phòng trọ"),
+    ("VN", "vi", "vn", "điều khiển điều hòa"),
+    ("VN", "vi", "vn", "tính vật liệu xây dựng"),
+    ("VN", "vi", "vn", "quản lý bán hàng"),
+    ("VN", "vi", "vn", "xem camera ip"),
+    ("VN", "vi", "vn", "chấm công"),
+    ("VN", "vi", "vn", "lịch cắt điện"),
+    # US / Global Head Keywords (short 2-3 word real queries!)
+    ("US", "en", "us", "screen translator"),
+    ("US", "en", "us", "obd2 scanner"),
+    ("US", "en", "us", "bluetooth finder"),
+    ("US", "en", "us", "wifi analyzer"),
+    ("US", "en", "us", "decibel meter"),
+    ("US", "en", "us", "tv remote"),
+    ("US", "en", "us", "shift schedule"),
+    ("US", "en", "us", "mileage tracker"),
+    ("US", "en", "us", "teleprompter"),
+    ("US", "en", "us", "receipt maker"),
+    ("US", "en", "us", "pill reminder"),
+    ("US", "en", "us", "speedometer hud"),
+    ("US", "en", "us", "audio extractor"),
+    ("US", "en", "us", "wishlist app"),
 ]
 
 PAIN_REVIEW_TERMS = [
@@ -164,7 +165,7 @@ PAIN_REVIEW_TERMS = [
 ]
 
 # ---------------------------------------------------------------------------
-# Bot 2: PainHunterBot — High-Traction App Requests & Automation Workarounds
+# Bot 2: PainHunterBot — Missing-App Requests & Automation Hacks
 # ---------------------------------------------------------------------------
 REDDIT_SUBREDDITS = [
     ("androidapps", "Android", True),
@@ -173,8 +174,8 @@ REDDIT_SUBREDDITS = [
     ("tasker", "Android", False),
     ("automateuser", "Android", False),
     ("shortcuts", "iOS->Android Port", False),
-    ("selfhosted", "Web", False),
-    ("microsaas", "Web", False),
+    ("chrome_extensions", "Chrome Extension", False),
+    ("selfhosted", "WebApp / PWA", False),
 ]
 
 STRICT_REQUEST_PHRASES = [
@@ -190,50 +191,73 @@ SELF_PROMO_PHRASES = [
 ]
 
 PAIN_INTENT_PATTERNS = [
-    "looking for", "is there an app", "any app that", "recommend an app",
-    "alternative to", "wish there was", "someone make", "somebody make",
+    "looking for", "is there an app", "is there an extension", "any app that",
+    "recommend", "alternative to", "wish there was", "someone make", "somebody make",
     "why is there no", "why doesn't", "willing to pay", "would pay for",
     "without subscription", "no subscription", "one-time", "offline",
     "automate", "automatically", "trigger", "notification", "widget",
     "shortcut", "tasker", "workaround", "can't find", "cannot find",
-    "missing", "companion app", "mobile client", "android",
+    "missing", "companion app", "mobile client", "extension", "android",
 ]
 
 HN_SEARCH_QUERIES = [
     ("Ask HN missing tool", "tags=ask_hn&query=wish+OR+missing+OR+tool+OR+boring+OR+automate"),
     ("Show HN offline/local-first", "tags=show_hn&query=local-first+OR+offline+OR+android+OR+self-hosted"),
-    ("Show HN niche web utility", "tags=show_hn&query=calculator+OR+converter+OR+tracker+OR+extension+OR+workflow"),
+    ("Show HN browser/web utility", "tags=show_hn&query=extension+OR+calculator+OR+converter+OR+tracker+OR+workflow"),
 ]
 
 # ---------------------------------------------------------------------------
-# Bot 3: LaunchWrapperBot — High-Star Unwrapped GitHub Tools (>100*) & PH Launches
+# Bot 3: LaunchWrapperBot — Unwrapped GitHub Tools (>100*) & PH Launches
 # ---------------------------------------------------------------------------
 GITHUB_SEARCH_QUERIES = [
     ("CLI/Media/OCR tools (>100★)", "cli+OR+tool+OR+converter+OR+downloader+OR+ocr+OR+transcription+stars:>100"),
     ("Self-hosted missing Mobile App (>100★)", "self-hosted+OR+local-first+OR+homelab+stars:>100"),
     ("On-device AI / Audio / Video (>100★)", "whisper+OR+ollama+OR+llama+OR+ffmpeg+OR+pdf+tool+stars:>100"),
-    ("Fast-growing Android Utility (>40★)", "android+OR+kotlin+OR+flutter+utility+OR+offline+stars:>40"),
+    ("Browser Extension / Web Utility (>40★)", "chrome-extension+OR+browser-extension+OR+web-tool+stars:>40"),
 ]
 
 # ---------------------------------------------------------------------------
-# Bot 4: DemandRadarBot — High-Volume Daily Utility Search Demand (US + VN)
+# Bot 4: DemandRadarBot — High-Volume Search Demand (US + VN)
 # ---------------------------------------------------------------------------
 AUTOCOMPLETE_SEEDS = [
-    ("US", "en", "best free android app for "),
-    ("US", "en", "app to automatically "),
-    ("US", "en", "android alternative to "),
-    ("US", "en", "offline android app for "),
+    ("US", "en", "chrome extension to "),
     ("US", "en", "free online tool to "),
+    ("US", "en", "free online calculator for "),
     ("US", "en", "is there an app that "),
+    ("US", "en", "android alternative to "),
+    ("VN", "vi", "web tính "),
+    ("VN", "vi", "công cụ online "),
+    ("VN", "vi", "tra cứu "),
     ("VN", "vi", "app đọc thông báo "),
-    ("VN", "vi", "app tra cứu "),
-    ("VN", "vi", "ứng dụng quản lý "),
     ("VN", "vi", "app dịch màn hình "),
-    ("VN", "vi", "app tạo ảnh "),
-    ("VN", "vi", "web công cụ miễn phí "),
+    ("VN", "vi", "phần mềm quản lý "),
 ]
 
 TRENDS_FEEDS = [
     ("US", "https://trends.google.com/trending/rss?geo=US"),
     ("VN", "https://trends.google.com/trending/rss?geo=VN"),
+]
+
+# ---------------------------------------------------------------------------
+# Bot 5: WebExtBot — Chrome Web Store Broken-Wall Niches (No Play Store 4.8* Walls!)
+# ---------------------------------------------------------------------------
+CHROME_STORE_NICHES = [
+    # Vietnam E-commerce / Social / Daily Workflow Extensions
+    ("VN", "shopee"),
+    ("VN", "tiktok shop"),
+    ("VN", "lazada"),
+    ("VN", "zalo"),
+    ("VN", "facebook video downloader"),
+    ("VN", "facebook export"),
+    # Global High-Demand SaaS/Productivity/Creator Extensions
+    ("US", "youtube transcript"),
+    ("US", "google sheets export"),
+    ("US", "table to csv excel"),
+    ("US", "chatgpt export pdf"),
+    ("US", "linkedin scraper export"),
+    ("US", "amazon price tracker"),
+    ("US", "bulk image downloader"),
+    ("US", "video speed controller"),
+    ("US", "subtitle translator"),
+    ("US", "screenshot full page"),
 ]

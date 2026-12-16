@@ -1,36 +1,29 @@
-# IdeaRadar v3 — Săn Kèo Vùng Vàng (Đông Khách Thật · Vào Được)
+# IdeaRadar v4 — Soi Tường Top 6 CH Play + Chrome Extension & WebApp SEO
 
-Hệ thống **5 con Bot tự động (Goldilocks "Vùng Vàng" Edition)** săn ý tưởng **App Android (ưu tiên)** & **WebApp / PWA** cho cả thị trường **Quốc tế (US/Global)** lẫn **Việt Nam (VN)** — loại bỏ **cả 2 thái cực**:
-- ❌ **Sa mạc ít người xài (Ghost Town):** Tổng lượt tải Top 3 Google Play `< 180K` hoặc app iOS chỉ có vài chục đánh giá ảo.
-- ❌ **Đại dương đỏ bão hòa (Red Ocean):** Ngách bị ≥ 2 ông lớn `≥ 25M` tải (`≥ 4.4★`) khóa chặt mà không có app trẻ nào bứt phá.
+Hệ thống **6 con Bot tự động (Wall-Killer Edition)** chuyên săn ý tưởng **Android Tường Yếu**, **Chrome Extension** và **WebApp công cụ SEO / Micro-SaaS** cho cả thị trường **Quốc tế (US/Global)** lẫn **Việt Nam (VN)**.
 
 ---
 
-## 3 Mỏ Vàng Vùng Vàng (Cầu Đã Lớn, Cung Đang Hở)
+## Cơ chế chống "Ảo tưởng cạnh tranh" của v4
 
-1. **App Trẻ Bùng Nổ (`Rising Young App` — Chuẩn AppMagic/SensorTower):**
-   - Đọc trực tiếp ngày phát hành (`released`) + lượt tải thật (`realInstalls`) trên Google Play (cả US & VN).
-   - Săn các app **mới ra mắt 2025–2026** nhưng đã cán mốc **`80K – 15M` lượt tải thật** → Chứng minh cùng lúc: **cực đông người xài** VÀ **người mới vẫn lên Top dễ dàng**.
-2. **iOS Đông Khách Thật → Android (`iOS Proven Demand`):**
-   - Dùng **Apple iTunes Lookup API** kiểm tra **`userRatingCount` thật** (loại bỏ hoàn toàn các app top Paid ảo chỉ có 3–30 đánh giá).
-   - Chỉ giữ app có **`≥ 500` đánh giá thật** (hoặc app mới `< 6` tháng tăng tốc `≥ 100` ratings) mà Google Play chưa có hoặc bản Android `< 3.95★`.
-3. **Đông Khách Nhưng Đối Thủ Yếu / Bỏ Hoang (`200K – 20M` tải):**
-   - Tổng cầu Top 3 `≥ 180K` lượt tải thật, nhưng đối thủ đang bị `< 4.1★` (quảng cáo bẩn, paywall cắt cổ, lag) hoặc bỏ cập nhật `> 12` tháng.
-   - Kèm **Bot 2 (`Reddit [Request]/Tasker/HN`)**, **Bot 3 (`GitHub >100★/Product Hunt`)**, **Bot 4 (`Google Search/Trends`)** và **Bot 5 (`Gemini AI + Dual Live Play Store Verifier`)**.
+1. **Soi thẳng Tường Top 6 của từ khóa gốc ngắn (2–3 từ):**
+   - Không còn tự lừa mình bằng từ khóa dài 5 từ — bot gõ thẳng từ khóa ngắn người dùng hay tìm trên CH Play (vd: `dịch màn hình`, `phạt nguội`, `tính lương`, `screen translator`, `obd2 scanner`) rồi chấm **6 kết quả đầu tiên trên màn hình**.
+   - Hễ có **`≥ 3/6` app đạt `≥ 4.5★` và `≥ 50K` tải** (như `ảnh thẻ` `4/6`, `ôn thi gplx` `4/6`) → **GẠCH THẲNG (`Tường đặc`)**!
+   - Chỉ giữ lại các ngách **tổng cầu Top 6 lớn (`≥ 180K` VN / `≥ 300K` US)** NHƯNG **Tường Top 6 yếu (`0/6`, `1/6`, tối đa `2/6` app `≥ 4.5★`)**.
+2. **Mở rộng sang 2 kênh không bị 6 studio 4.8★ dựng tường:**
+   - **Bot 5 (`bots/web_ext_bot.py`) — Chrome Web Store Miner:** Cào trực tiếp kết quả tìm kiếm Chrome Web Store (Shopee, TikTok Shop, Facebook, YouTube, Sheets, ChatGPT, LinkedIn...) để săn ngách có lượng đánh giá thật nhưng Top 6 chỉ có 0–2 extension mạnh (làm 3–7 ngày, cực dễ lên Top).
+   - **WebApp SEO / Tool Online:** Săn cụm tìm kiếm `web tính ...`, `công cụ online ...`, `tra cứu ...`, `free online calculator/tool` nơi người dùng **không muốn cài app**.
 
 ---
 
 ## Chạy Cục Bộ & Tự Động Hằng Ngày
 
 ```powershell
-# Chạy toàn bộ 5 bot + kiểm chứng Play Store + dựng Dashboard
+# Chạy toàn bộ 5 bot thu thập + Gemini AI + Wall-Killer Top 6
 python run_all.py
 
 # Quét sâu mở rộng
 python run_all.py --full
-
-# Chạy kèm gửi Top ý tưởng qua Telegram
-python run_all.py --telegram
 ```
 
 - **Web Dashboard online (tự cập nhật 07:00 sáng hằng ngày):** https://lehunghup6-lang.github.io/android-idea-radar/

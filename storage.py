@@ -170,11 +170,11 @@ class IdeaStore:
             WHERE analyzed = 0
             ORDER BY
                 CASE signal_type
-                    WHEN 'rising_young_app' THEN 1
-                    WHEN 'ios_proven_demand_gap' THEN 2
-                    WHEN 'ios_proven_weak_android' THEN 3
-                    WHEN 'high_demand_abandoned' THEN 4
-                    WHEN 'high_demand_weak_leader' THEN 5
+                    WHEN 'broken_wall_goldmine' THEN 1
+                    WHEN 'chrome_extension_gap' THEN 2
+                    WHEN 'ios_proven_demand_gap' THEN 3
+                    WHEN 'ios_proven_weak_android' THEN 4
+                    WHEN 'open_wall_opportunity' THEN 5
                     WHEN 'github_wrapper_candidate' THEN 6
                     WHEN 'reddit_missing_app_request' THEN 7
                     ELSE 8

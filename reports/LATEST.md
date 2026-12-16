@@ -1,8 +1,8 @@
-# Báo Cáo Săn Ý Tưởng Vùng Vàng (Đông Khách · Vào Được) — 2026-12-15
+# Báo Cáo Săn Ý Tưởng Vùng Vàng (Đông Khách · Vào Được) — 2026-12-16
 
-- **Thời gian cập nhật (UTC):** `2026-12-15 18:53 UTC`
-- **Tín hiệu quét phiên này:** `64` (mới: `28`)
-- **Tổng ý tưởng:** `84` · **Đạt chuẩn Vùng Vàng (Cầu thật lớn + Vào được):** `78` · **App Trẻ Bùng Nổ (2025–2026):** `24` · **Ưu tiên Android:** `77`
+- **Thời gian cập nhật (UTC):** `2026-12-16 11:20 UTC`
+- **Tín hiệu quét phiên này:** `74` (mới: `23`)
+- **Tổng ý tưởng:** `94` · **Đạt chuẩn Vùng Vàng (Cầu thật lớn + Vào được):** `88` · **App Trẻ Bùng Nổ (2025–2026):** `25` · **Ưu tiên Android:** `87`
 
 ---
 
@@ -13,27 +13,27 @@
 | 1 | **93** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | ShiftMate — Lịch Làm Theo Ca & Tính Lương Theo Giờ | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.lrhsoft.shiftercalendar) |
 | 2 | **92** | WebApp / Tool Đông User | WebApp / PWA | Global (US) | Speech Therapy SOAP Note & Data Tracker | Nhu Cầu Lớn Mới | [Reddit r/appideas](https://www.reddit.com/r/AppIdeas/comments/1yimp14/speech_path_looking_for_data_collection/) |
 | 3 | **92** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | Remote Điều Hòa AC Universal - Không Quảng Cáo Bẩn | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (VN)](https://play.google.com/store/apps/details?id=com.ac.remote.universal.smart.control) |
-| 4 | **91** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | Earbuds & AirPod Finder - RSSI Radar | Đông Khách · Đối Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.hf.findlostdevice) |
-| 5 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | StreamLite: IPTV M3U & Xtream Player | Đông Khách · Đối Thủ Yếu/Cũ | [Reddit r/microsaas](https://www.reddit.com/r/microsaas/comments/1ykdl7c/solobuilt_two_free_media_player_apps_for_apple/) |
-| 6 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global + VN | CamPrompter - Floating Video Teleprompter | App Trẻ Bùng Nổ | [Product Hunt Daily](https://www.producthunt.com/products/yprompt) |
-| 7 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Smart Duplicate Photo & Contact Cleaner | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.gonext.duplicatephotofinder) |
-| 8 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Clean Floating Teleprompter for Live | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.livestream.teleprompter.floating.tool) |
-| 9 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | WishList Hub - Universal Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (293,266★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
-| 10 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI | Nhu Cầu Lớn Mới | [Google Unmet Demand (VN)](https://www.google.com/search?q=app+t%E1%BA%A1o+%E1%BA%A3nh) |
-| 11 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | GoWish Clone - Digital Wishlist & Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (291,560★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
-| 12 | **91** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | CleanCut - Pure Video to MP3 Audio Extractor | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.inverseai.audio_video_manager) |
-| 13 | **90** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | WishList Hub - Digital Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (297,148★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
-| 14 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | PDF Sign & Fill Offline - Trình chỉnh sửa & ký PDF không paywall | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.pdffiller) |
-| 15 | **90** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | Universal Gift & Wishlist Tracker | iOS Đông Khách -> Android | [App Store US Proven (296,179★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
-| 16 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | Fast AI Receipt Scanner & Expense | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=org.me.mobiexpensifyg) |
-| 17 | **90** | Vùng Vàng (iOS đông khách -> Android) | Android App | Global (US) | WhatsAuto: Schedule & Direct Message | iOS Đông Khách -> Android | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yiyybd/ios_shortcuts_whatsapp_integration_bug_missing/) |
-| 18 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | CleanSign - PDF Fill & E-Sign Editor | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=amplify.fill) |
-| 19 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | AI Invoice & Fast Receipt Generator | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.invoice.maker.estimate.billingapp) |
-| 20 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | GoWish List & Universal Registry | Đông Khách · Đối Đối Thủ Yếu/Cũ | [App Store US Proven (293,991★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
-| 21 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | MilesTax — Ghi Lượt Xe & Trừ Thuế Tự Động | Đông Khách · Đối Thu Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.stridehealth.drive) |
-| 22 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android + Web | Global (US) | DataGuard - Privacy Opt-Out & Data Broker Deleter | Bọc Tool Đông User | [GitHub New (CLI/Media/OCR tools (>100★))](https://github.com/gary23w/f-ck_data_brokers) |
-| 23 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android + Web | Global (US) | Simple Invoice & Estimate Maker (Offline PDF) | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.invoicehome.invoicehome) |
-| 24 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Short Video Blocker - Chặn Reels & Shorts Focus | Nhu Cầu Lớn Mới | [Reddit r/androidapps](https://www.reddit.com/r/androidapps/comments/1yi8rn7/tired_of_endless_instagram_reels_and_youtube/) |
+| 4 | **91** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | OBD2 Smart Car Scanner & Diagnostics (ELM327) | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=org.prowl.torque) |
+| 5 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android + Web | Global + VN | QuickQuote - 60s Invoice & Quote Maker for Trades | Nhu Cầu Lớn Mới | [Reddit r/microsaas](https://www.reddit.com/r/microsaas/comments/1ym0ftd/i_shipped_a_60second_quote_maker_for_korean/) |
+| 6 | **91** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | Earbuds & AirPod Finder - RSSI Radar | Đông Khách · Đối Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.hf.findlostdevice) |
+| 7 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | StreamLite: IPTV M3U & Xtream Player | Đông Khách · Đối Thủ Yếu/Cũ | [Reddit r/microsaas](https://www.reddit.com/r/microsaas/comments/1ykdl7c/solobuilt_two_free_media_player_apps_for_apple/) |
+| 8 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global + VN | CamPrompter - Floating Video Teleprompter | App Trẻ Bùng Nổ | [Product Hunt Daily](https://www.producthunt.com/products/yprompt) |
+| 9 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Smart Duplicate Photo & Contact Cleaner | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.gonext.duplicatephotofinder) |
+| 10 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | Clean Floating Teleprompter for Live | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.livestream.teleprompter.floating.tool) |
+| 11 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | WishList Hub - Universal Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (293,266★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
+| 12 | **91** | Vùng Vàng (App trẻ bùng nổ) | Android App | Việt Nam | App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI | Nhu Cầu Lớn Mới | [Google Unmet Demand (VN)](https://www.google.com/search?q=app+t%E1%BA%A1o+%E1%BA%A3nh) |
+| 13 | **91** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | GoWish Clone - Digital Wishlist & Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (291,560★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
+| 14 | **91** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | CleanCut - Pure Video to MP3 Audio Extractor | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.inverseai.audio_video_manager) |
+| 15 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | PureClean - Fast Duplicate Photo & Video Cleaner | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.remo.remoduplicatephotosremover) |
+| 16 | **90** | Vùng Vàng (iOS đông khách -> Android) | Android App | Global + VN | AlarmBatcher: Heavy Sleeper Smart Alarm Switcher | iOS Đông Khách -> Android | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1ylpa4l/thoughts_on_best_way_to_automate_toggling_alarms/) |
+| 17 | **90** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | WishList Hub - Digital Gift Registry | iOS Đông Khách -> Android | [App Store US Proven (297,148★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
+| 18 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | PDF Sign & Fill Offline - Trình chỉnh sửa & ký PDF không paywall | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.pdffiller) |
+| 19 | **90** | Vùng Vàng (iOS đông khách -> Android) | iOS -> Android Port | Global (US) | Universal Gift & Wishlist Tracker | iOS Đông Khách -> Android | [App Store US Proven (296,179★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
+| 20 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | Fast AI Receipt Scanner & Expense | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=org.me.mobiexpensifyg) |
+| 21 | **90** | Vùng Vàng (iOS đông khách -> Android) | Android App | Global (US) | WhatsAuto: Schedule & Direct Message | iOS Đông Khách -> Android | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yiyybd/ios_shortcuts_whatsapp_integration_bug_missing/) |
+| 22 | **90** | Vùng Vàng (Đông khách · Đối thủ yếu/cũ) | Android App | Global (US) | CleanSign - PDF Fill & E-Sign Editor | Đông Khách · Đối Thủ Yếu/Cũ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=amplify.fill) |
+| 23 | **90** | Vùng Vàng (Cầu tốt · Cạnh tranh vừa) | Android App | Global (US) | AI Invoice & Fast Receipt Generator | App Trẻ Bùng Nổ | [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.invoice.maker.estimate.billingapp) |
+| 24 | **90** | Vùng Vàng (App trẻ bùng nổ) | Android App | Global (US) | GoWish List & Universal Registry | Đông Khách · Đối Đối Thủ Yếu/Cũ | [App Store US Proven (293,991★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2) |
 
 ---
 
@@ -87,7 +87,39 @@
 - **Từ khóa ASO / SEO:** `dieu khien dieu hoa`, `remote dieu hoa hong ngoại`, `dieu khien máy lanh đa nang`, `ac remote control`
 - **Rủi ro & Cách né:** Một số máy Android đời mới loại bỏ cổng hồng ngoại IR -> Né bằng cách bổ sung tính năng điều khiển Smart AC qua WiFi/LAN.
 
-### 4. Earbuds & AirPod Finder - RSSI Radar — `91/100`
+### 4. OBD2 Smart Car Scanner & Diagnostics (ELM327) — `91/100`
+> Đọc xóa lỗi động cơ xe hơi tốc độ cao, hỗ trợ Android 15 & kết nối Bluetooth/Wi-Fi mượt mà
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Đông khách · Đối thủ yếu/cũ)`
+- **Bằng chứng Cầu & Đối thủ Play Store:** Tổng cầu Top 3 (US 'obd2 car scanner elm327'): 42.0M tải thật & có app đông khách rating thấp (<4.1★): [Car Scanner ELM OBD2 (29.4M, 4.72★, ra Jan 23, 2018) · OBD2 Car Scanner - EOBD Faci (10.7M, 4.59★, ra May 8, 2012) · OBD Scanner ELM327: GaragePr (1.9M, 2.71★, ra Jul 22, 2016)].
+- **Điểm 5 trục (/20):** Pain `19` · Tiền `19` · MVP `16` · Cửa vào `18` · Giải pháp `19`
+- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=org.prowl.torque)
+- **Nỗi đau & Lý do đông người xài:** Thị trường chẩn đoán xe hơi cực lớn (Top 3 đạt hơn 45 triệu lượt tải), tuy nhiên app huyền thoại Torque Pro đã bỏ hoang gần 2 năm không cập nhật. Người dùng đổi sang điện thoại Android 14/15 (Samsung S24/S25/S26) liên tục gặp lỗi không tương thích plugin, mất kết nối Bluetooth và không thể xoá mã lỗi.
+- **Trích dẫn khách hàng:** "Torque plug-ins won't install on galaxy S26 ultra wanted the Nissan plug-ins but says incompatible with my device."; "Blutooth not responding and no more useful than the free version."; "Worst app ever used and eaten my money too."
+- **Chiến lược Clone & Ăn Thị Phần:** Tối ưu giao diện UI/UX chuẩn Material 3 hiện đại, tự động nhận diện thiết bị OBD2 ELM327 Bluetooth/Wi-Fi trong 3 giây. Cho phép quét và đọc giải thích mã lỗi bằng ngôn ngữ tự nhiên (AI tóm tắt nguyên nhân & cách khắc phục).
+- **Tính năng MVP (7–14 ngày):** Quét và xoá mã lỗi Check Engine (DTC) tức thì qua chip ELM327 · Đồng hồ hiển thị thông số động cơ thời gian thực (RPM, tốc độ, nhiệt độ nước làm mát) · Tra cứu nguyên nhân mã lỗi bọc AI đơn giản thay vì mã số thô khô khốc · Hỗ trợ widget hiển thị trên Android Auto
+- **Mô hình kiếm tiền:** Miễn phí đọc lỗi cơ bản (hiển thị AdMob). Gói Pro $9.99/năm hoặc $19.99 mua đứt để xóa lỗi nâng cao và mở khóa bảng điều khiển chuyên sâu.
+- **Tech Stack:** `Flutter + Native Android Bluetooth Low Energy (BLE) / Serial Port API`
+- **Từ khóa ASO / SEO:** `obd2 scanner`, `elm327 bluetooth`, `car diagnostics`, `clear engine light`
+- **Rủi ro & Cách né:** Cần tương thích tốt với nhiều dòng chip ELM327 giá rẻ trên thị trường. Né bằng cách tích hợp thư viện parser OBD2 open-source đã kiểm thử kĩ.
+
+### 5. QuickQuote - 60s Invoice & Quote Maker for Trades — `91/100`
+> Tạo báo giá & hóa đơn trong 60 giây gửi thẳng qua WhatsApp/Zalo, không bắt đăng ký tài khoản
+
+- **Nền tảng:** `Android + Web` | **Cơ hội:** `Nhu Cầu Lớn Mới` | **Thị trường:** `Global + VN` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
+- **Bằng chứng Cầu & Đối thủ Play Store:** CẦU LỚN + NGƯỜI MỚI LÊN TOP ĐƯỢC — Tổng Top 3 (VN 'quick quote invoice maker'): 5.8M tải. App mới 'Quick Invoice Maker' (ra 3 thg 9, 2025) đã đạt 98K tải! Top 3: [Easy Invoice & Quotation Mak (207K, 0.0★, ra 16 thg 6, 2017) · Invoice Maker: Quick & Easy (519K, 0.0★, ra 2 thg 7, 2024) · Invoice Maker - InvoiceBase (5.0M, 5.0★, ra 29 thg 1, 2021)].
+- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `20` · Cửa vào `18` · Giải pháp `18`
+- **Nguồn gốc:** [Reddit r/microsaas](https://www.reddit.com/r/microsaas/comments/1ym0ftd/i_shipped_a_60second_quote_maker_for_korean/)
+- **Nỗi đau & Lý do đông người xài:** Thợ điện, thợ nước, thợ sửa chữa nhỏ hoặc cửa hàng dịch vụ rất ngại xài các app kế toán phức tạp bắt đăng ký/trả phí tháng. Họ thường làm báo giá bằng Excel rồi chụp màn hình gửi khách qua WhatsApp/Zalo/SMS, tốn 5-10 phút ngay trước mặt khách.
+- **Trích dẫn khách hàng:** "Invoicing apps force a signup and a subscription... tradespeople write the quote in Excel, screenshot it, and send the picture."; "I need a 60-second quote maker with preset chips for line items, tap to add, and instant PNG export."
+- **Chiến lược Clone & Ăn Thị Phần:** Tạo app Local-First / PWA cực nhẹ. Chuẩn bị sẵn 8-10 nút bấm công việc phổ biến (phí dịch vụ, vật tư, công thợ, dọn dẹp). Thợ chỉ cần chạm chọn -> tự tính thuế/tổng tiền -> xuất file ảnh PNG chuyên nghiệp hoặc tin nhắn văn bản chỉ trong 30 giây.
+- **Tính năng MVP (7–14 ngày):** Preset danh mục dịch vụ chọn nhanh (Tap-to-add line items) · Tự động tính tổng tiền, giảm giá và bật/tắt thuế VAT · Xuất báo giá dạng file ảnh PNG đẹp mắt có logo/thông tin liên hệ · Gửi 1-chạm qua WhatsApp, Zalo, Messenger, SMS
+- **Mô hình kiếm tiền:** Miễn phí tạo 10 báo giá/tháng (có chèn watermark nhỏ). Gói Pro $2.99/tháng hoặc $29 mua đứt để tùy chỉnh logo cá nhân và tạo báo giá không giới hạn.
+- **Tech Stack:** `React / Next.js PWA + Capacitor (bọc thành APK Android) + HTML Canvas to PNG Engine`
+- **Từ khóa ASO / SEO:** `quick quote maker`, `invoice generator free`, `tao bao gia nhanh`, `whatsapp invoice`
+- **Rủi ro & Cách né:** Cần thiết kế UI siêu đơn giản chữ to để thợ lao động phổ thông dùng dễ dàng mà không cần đọc hướng dẫn.
+
+### 6. Earbuds & AirPod Finder - RSSI Radar — `91/100`
 > Định vị tai nghe Bluetooth thất lạc bằng sóng RSSI chính xác theo thời gian thực
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Đông khách · Đối thủ yếu/cũ)`
@@ -103,7 +135,7 @@
 - **Từ khóa ASO / SEO:** `find my earbuds`, `bluetooth device finder`, `airpod finder android`, `lost headset tracker`
 - **Rủi ro & Cách né:** Nếu tai nghe cạn sạch pin hoàn toàn sẽ không thể phát sóng BLE → Hiển thị vị trí ngắt kết nối cuối cùng để giảm bực bội cho khách.
 
-### 5. StreamLite: IPTV M3U & Xtream Player — `91/100`
+### 7. StreamLite: IPTV M3U & Xtream Player — `91/100`
 > Trình phát IPTV siêu nhẹ, đồng bộ Playlist & tiến trình xem qua Cloud không quảng cáo đè
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -119,7 +151,7 @@
 - **Từ khóa ASO / SEO:** `iptv player`, `m3u player`, `xtream codes player`, `iptv android tv`
 - **Rủi ro & Cách né:** Vi phạm chính sách Google Play nếu chứa kênh IPTV -> Phải ghi rõ app chỉ là 'Player Utility' và hoàn toàn không cung cấp bất kỳ nội dung/playlist nào.
 
-### 6. CamPrompter - Floating Video Teleprompter — `91/100`
+### 8. CamPrompter - Floating Video Teleprompter — `91/100`
 > App nhắc kịch bản nổi sát ống kính camera giúp quay TikTok/Reels tự nhiên không lệch mắt
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `App Trẻ Bùng Nổ` | **Thị trường:** `Global + VN` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -135,7 +167,7 @@
 - **Từ khóa ASO / SEO:** `floating teleprompter`, `video script prompter`, `camera teleprompter app`, `tiktok script reader`
 - **Rủi ro & Cách né:** Quyền Display over other apps bị một số ROM giới hạn; Né bằng cách tạo màn hình Onboarding hướng dẫn cấp quyền rõ ràng.
 
-### 7. Smart Duplicate Photo & Contact Cleaner — `91/100`
+### 9. Smart Duplicate Photo & Contact Cleaner — `91/100`
 > Dọn dẹp ảnh trùng lặp và danh bạ rác siêu tốc, không bẫy quảng cáo
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -151,7 +183,7 @@
 - **Từ khóa ASO / SEO:** `duplicate photo cleaner`, `clean duplicate photos`, `photo cleaner free`, `storage cleaner android`
 - **Rủi ro & Cách né:** Rủi ro xóa nhầm dữ liệu người dùng -> Né bằng cách đưa ảnh vào Thùng rác (Trash folder) 7 ngày trước khi xóa vĩnh viễn.
 
-### 8. Clean Floating Teleprompter for Live — `91/100`
+### 10. Clean Floating Teleprompter for Live — `91/100`
 > Nhắc chữ nổi mượt mà trên mọi app quay video & livestream mà không dính bẫy hút tiền
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `App Trẻ Bùng Nổ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -167,7 +199,7 @@
 - **Từ khóa ASO / SEO:** `floating teleprompter`, `teleprompter for video`, `livestream script reader`, `prompter overlay`
 - **Rủi ro & Cách né:** Cần xin quyền Android Display Over Other Apps (SYSTEM_ALERT_WINDOW) rõ ràng và hướng dẫn người dùng bật cấp quyền trên các dòng máy Xiaomi/Oppo.
 
-### 9. WishList Hub - Universal Gift Registry — `91/100`
+### 11. WishList Hub - Universal Gift Registry — `91/100`
 > Tạo & chia sẻ danh sách quà tặng cá nhân hóa mượt mà, không giật lag trên Android
 
 - **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (iOS đông khách -> Android)`
@@ -183,7 +215,7 @@
 - **Từ khóa ASO / SEO:** `digital wishlist`, `gift registry app`, `birthday wish list`, `universal wishlist`
 - **Rủi ro & Cách né:** Cần duy trì script cào metadata từ các trang thương mại điện tử lớn khi họ thay đổi cấu trúc HTML
 
-### 10. App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI — `91/100`
+### 12. App Tạo Ảnh Thẻ & Chuẩn Hóa Hồ Sơ AI — `91/100`
 > Chụp ảnh chân dung bằng điện thoại, tự động tách nền, đổi phông trắng/xanh và mặc vest lịch sự chuẩn 3x4, 4x6.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Nhu Cầu Lớn Mới` | **Thị trường:** `Việt Nam` | **Xác minh Vùng Vàng:** `Vùng Vàng (App trẻ bùng nổ)`
@@ -199,7 +231,7 @@
 - **Từ khóa ASO / SEO:** `app tao anh the`, `tao anh the 3x4 4x6`, `anh the ho chieu online`, `ghep ao so mi anh the`
 - **Rủi ro & Cách né:** Mô hình AI tách nền chạy offline trên máy cấu hình yếu có thể bị chậm -> Tối ưu hóa file ONNX nhẹ dưới 10MB.
 
-### 11. GoWish Clone - Digital Wishlist & Gift Registry — `91/100`
+### 13. GoWish Clone - Digital Wishlist & Gift Registry — `91/100`
 > Tạo danh sách quà tặng cá nhân và chia sẻ 1-chạm không bao giờ trùng quà
 
 - **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (iOS đông khách -> Android)`
@@ -215,7 +247,7 @@
 - **Từ khóa ASO / SEO:** `wishlist app`, `gift registry`, `birthday wishlist`, `christmas list maker`
 - **Rủi ro & Cách né:** Cần duy trì parser link mượt cho các website thương mại điện tử lớn khi họ đổi cấu trúc DOM.
 
-### 12. CleanCut - Pure Video to MP3 Audio Extractor — `91/100`
+### 14. CleanCut - Pure Video to MP3 Audio Extractor — `91/100`
 > Tách nhạc MP3 và cắt video siêu tốc, 100% không quảng cáo bẩn hay chatbot giả mạo
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Cầu tốt · Cạnh tranh vừa)`
@@ -231,50 +263,18 @@
 - **Từ khóa ASO / SEO:** `video to mp3 converter`, `audio extractor`, `mp3 cutter`, `extract audio from video`
 - **Rủi ro & Cách né:** Cần tối ưu kích thước file APK khi nhúng thư viện FFmpeg.
 
-### 13. WishList Hub - Digital Gift Registry — `90/100`
-> Tạo danh sách ước nguyện & chia sẻ link nhận quà sinh nhật/giáng sinh dễ dàng
-
-- **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (iOS đông khách -> Android)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** Cầu iOS đã kiểm chứng bằng lượng đánh giá thật. Play (US) 'digital wishlist gift registry' (tổng Top 3: 1.6M): [Giftful - Gift List & Wishli (544K, 4.72★, ra Oct 13, 2024) · Wishlist Maker - Listful (584K, 4.7★, ra Oct 6, 2025) · Giftster: The Family Wish Li (489K, 4.68★, ra Jun 12, 2013)].
-- **Điểm 5 trục (/20):** Pain `18` · Tiền `18` · MVP `17` · Cửa vào `19` · Giải pháp `18`
-- **Nguồn gốc:** [App Store US Proven (297,148★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2)
-- **Nỗi đau & Lý do đông người xài:** Ứng dụng GoWish đạt tới 297K đánh giá 4.78★ trên iOS nhưng bản Android lại chạy rất tệ (3.26★) với nhiều lỗi giật lag. Khách hàng Android rất cần 1 app chia sẻ danh sách quà tặng mượt mà, cho phép bạn bè vào đánh dấu món đã mua để tránh mua trùng.
-- **Trích dẫn khách hàng:** "Wish GoWish on Android worked as smoothly as the iOS app"; "I want to save items from any web store instantly."
-- **Chiến lược Clone & Ăn Thị Phần:** Tích hợp tính năng Share Sheet Android: Đang lướt bất kỳ web mua sắm nào (Amazon, Walmart, Shopee), chỉ cần chọn 'Share to WishList' là tự bóc tách tiêu đề, giá và hình ảnh sản phẩm.
-- **Tính năng MVP (7–14 ngày):** Tạo danh sách ước nguyện theo chủ đề (Sinh nhật, Giáng sinh, Đám cưới) · Tự bóc tách Metadata (Ảnh, Giá, Tên) từ liên kết sản phẩm dán vào · Chia sẻ link web danh sách cho người thân/bạn bè không cần cài app · Tính năng ẩn danh 'Đã đặt mua món này' dành cho người tặng quà
-- **Mô hình kiếm tiền:** Affiliate Link (Amazon/AliExpress) khi người tặng bấm vào link mua + AdMob Ads + Mua đứt Pro $2.99
-- **Tech Stack:** `Flutter + Firebase / Supabase + HTML OpenGraph Scraper API`
-- **Từ khóa ASO / SEO:** `digital wishlist`, `gift registry app`, `birthday wishlist share`, `christmas gift list`
-- **Rủi ro & Cách né:** Một số trang web chặn bot cào metadata → Sử dụng parser fallback ngay trên trình duyệt điện thoại của user.
-
-### 14. PDF Sign & Fill Offline - Trình chỉnh sửa & ký PDF không paywall — `90/100`
-> Mở PDF ký tên, điền form offline 100% cực nhanh, không bẫy thu phí ẩn
+### 15. PureClean - Fast Duplicate Photo & Video Cleaner — `90/100`
+> Dọn dẹp ảnh trùng lặp & video rác 100% offline, bảo mật tuyệt đối, không quảng cáo bẫy
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Đông Khách · Đối Thủ Yếu/Cũ` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (Đông khách · Đối thủ yếu/cũ)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** Tổng cầu Top 3 (US 'pdf sign fill editor'): 11.7M tải thật & có app đông khách rating thấp (<4.1★): [Fill and Sign Easy PDF Edito (1.2M, 4.43★, ra Aug 20, 2019) · PDF Sign & Editor - Fill for (4.2M, 4.78★, ra Feb 5, 2021) · pdfFiller Edit, fill, sign P (6.2M, 3.83★, ra Aug 21, 2015)].
-- **Điểm 5 trục (/20):** Pain `19` · Tiền `18` · MVP `18` · Cửa vào `17` · Giải pháp `18`
-- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.pdffiller)
-- **Nỗi đau & Lý do đông người xài:** Nhu cầu ký và điền form PDF cực kỳ khổng lồ (34.3M lượt tải ngách), nhưng các app top đầu như pdfFiller (6.2M tải, 3.83★) liên tục bị người dùng phàn nàn vì bẫy đăng ký gói năm đắt đỏ, không cho lưu/xuất file nếu không trả tiền và hay bị lỗi sập app khi mất mạng.
-- **Trích dẫn khách hàng:** "Didn't tell earlier that it is paid to download pdf and it revealed that after putting my efforts."; "Don't bother, you can't save, export, print, or share any documents unless you sign up for a free trial."
-- **Chiến lược Clone & Ăn Thị Phần:** Làm app nhẹ, xử lý hoàn toàn offline. Cho phép ký tên và xuất file PDF miễn phí 100% (gắn AdMob nhẹ nhàng). Mở gói mua đứt $4.99 (Lifetime) để tắt quảng cáo và lưu chữ ký mẫu không giới hạn.
-- **Tính năng MVP (7–14 ngày):** Ký tên vẽ tay hoặc tạo mẫu chữ ký điện tử · Điền văn bản & tick chọn trực tiếp vào form PDF · Xuất file PDF nét cao không dán watermark · Hoạt động 100% offline không cần tạo tài khoản
-- **Mô hình kiếm tiền:** AdMob Banner/Interstitial + IAP Mua đứt trọn đời $4.99 bỏ quảng cáo
-- **Tech Stack:** `Flutter + PDFium / Android PdfDocument API`
-- **Từ khóa ASO / SEO:** `pdf sign fill`, `pdf editor offline`, `fill out pdf forms`, `sign documents pdf`
-- **Rủi ro & Cách né:** Từ khóa cạnh tranh ASO cao; né bằng cách đánh tập trung cụm từ khóa 'offline free pdf fill editor'.
-
-### 15. Universal Gift & Wishlist Tracker — `90/100`
-> Tạo danh sách quà tặng & wishlist cá nhân mượt mà, chia sẻ 1 link không lỗi app
-
-- **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh Vùng Vàng:** `Vùng Vàng (iOS đông khách -> Android)`
-- **Bằng chứng Cầu & Đối thủ Play Store:** Cầu iOS đã kiểm chứng bằng lượng đánh giá thật. Play (US) 'digital wishlist gift registry' (tổng Top 3: 6.8M): [Giftful - Gift List & Wishli (538K, 4.73★, ra Oct 13, 2024) · Wishlist Maker - Listful (584K, 4.7★, ra Oct 6, 2025) · GoWish - Your Digital Wishli (5.7M, 3.25★, ra Mar 30, 2023)].
-- **Điểm 5 trục (/20):** Pain `17` · Tiền `18` · MVP `18` · Cửa vào `19` · Giải pháp `18`
-- **Nguồn gốc:** [App Store US Proven (296,179★)](https://apps.apple.com/us/app/gowish-your-digital-wishlist/id1605170923?uo=2)
-- **Nỗi đau & Lý do đông người xài:** GoWish trên iOS cực bùng nổ với gần 300K đánh giá (4.78★), nhưng bản Android chính chủ bị bỏ rơi chê nặng chỉ 3.25★ với nhiều lỗi sync, lag và giao diện cũ kỹ.
-- **Trích dẫn khách hàng:** "GoWish is your digital wishlist, where you can create and save all your wishes in one place... easily share with all your friends."
-- **Chiến lược Clone & Ăn Thị Phần:** Tự động trích xuất thông tin sản phẩm (ảnh, giá, tiêu đề) từ mọi URL thương mại điện tử (Amazon, Walmart, Etsy) chỉ bằng 1 nút Share trên Android, đồng bộ thời gian thực mượt hơn bản gốc.
-- **Tính năng MVP (7–14 ngày):** Nút 'Share to Wishlist' tích hợp trực tiếp menu Android Share · Tự động cào thông tin sản phẩm từ link (Web Scraping / OpenGraph) · Tạo và quản lý danh sách quà cưới/sinh nhật · Chia sẻ link danh sách cho bạn bè đặt mua trước (tránh trùng quà)
-- **Mô hình kiếm tiền:** Affiliate Link Commissions (tự động gắn tag Amazon/Retailer Affiliate) + AdMob Native Ads
-- **Tech Stack:** `Flutter / React Native, Supabase (Database & Auth), OpenGraph Scraper Backend`
-- **Từ khóa ASO / SEO:** `digital wishlist`, `gift list maker`, `registry app`, `birthday wishlist`
-- **Rủi ro & Cách né:** Một số trang web chặn web scraping làm ảnh hưởng đến việc cào thông tin tự động; khắc phục bằng cách cho phép chỉnh sửa thủ công nhanh.
+- **Bằng chứng Cầu & Đối thủ Play Store:** Tổng cầu Top 3 (US 'duplicate photo cleaner remover'): 3.4M tải thật & có app đông khách rating thấp (<4.1★): [Duplicates Cleaner (2.6M, 4.68★, ra Jan 14, 2018) · Duplicate Photo Finder Remov (447K, 4.34★, ra Mar 20, 2024) · Duplicate File Remover (447K, 4.24★, ra Sep 18, 2024)].
+- **Điểm 5 trục (/20):** Pain `17` · Tiền `18` · MVP `19` · Cửa vào `18` · Giải pháp `18`
+- **Nguồn gốc:** [Play Vùng Vàng (US)](https://play.google.com/store/apps/details?id=com.remo.remoduplicatephotosremover)
+- **Nỗi đau & Lý do đông người xài:** Ngách ứng dụng dọn dẹp dung lượng có nhu cầu cực kỳ ổn định (Top 3 đạt 9.5M lượt tải). Các app hiện tại như Remo Duplicate bị đánh giá 4.03★ do thuật toán quét kém (không tìm thấy ảnh trùng hoặc xóa nhầm), nút xóa bị lỗi và nhồi nhét quá nhiều quảng cáo gài bẫy mua hàng.
+- **Trích dẫn khách hàng:** "Installed, scan performed, it found 1 Gig worth of duplicates, but the delete button does not work."; "The moment I told it to scan, it instantly said I have no duplicates. Not even similar images!!"; "I have over 10k in photos, this only found 3?"
+- **Chiến lược Clone & Ăn Thị Phần:** Tập trung 100% vào thuật toán Perceptual Hashing (pHash) quét ảnh tương tự cực nhạy và chính xác. Giao diện trực quan cho phép xem trước so sánh 2 ảnh side-by-side trước khi bấm xóa.
+- **Tính năng MVP (7–14 ngày):** Quét ảnh giống hệt (Exact duplicates) và ảnh tương tự (Similar shots/bursts) · Tìm và dọn video dung lượng lớn / video trùng lặp · Xem trước & so sánh ảnh chụp trước khi quyết định xóa · Chạy offline 100% không tải dữ liệu lên cloud, đảm bảo quyền riêng tư
+- **Mô hình kiếm tiền:** Cho phép quét và xóa 100 ảnh miễn phí. Mua bản Pro trọn đời $4.99 để giải phóng bộ nhớ không giới hạn.
+- **Tech Stack:** `Flutter / React Native + OpenCV/pHash Library + Local Storage Access Framework`
+- **Từ khóa ASO / SEO:** `duplicate photo remover`, `clean storage`, `similar photo cleaner`, `free up space`
+- **Rủi ro & Cách né:** Cần xin quyền Access All Files / Photos đúng policy Google Play để tránh bị từ chối duyệt app.

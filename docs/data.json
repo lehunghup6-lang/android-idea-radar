@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-17 05:03 UTC",
+  "generated_at": "2026-12-18 04:26 UTC",
   "version": "v4-wall-killer",
   "stats": {
-    "total_ideas": 35,
-    "passed_ideas": 32,
-    "blocked_walls": 3,
-    "android_open": 19,
-    "chrome_ext": 9,
+    "total_ideas": 47,
+    "passed_ideas": 43,
+    "blocked_walls": 4,
+    "android_open": 25,
+    "chrome_ext": 14,
     "web_ideas": 5,
     "top_score": 93,
-    "total_signals": 112
+    "total_signals": 150
   },
   "ideas": [
     {
@@ -237,6 +237,50 @@
       ]
     },
     {
+      "id": "25f07d8db598df1af3",
+      "title": "Smart Location Reminder",
+      "tagline": "Nhắc việc thông minh dựa trên địa điểm và lịch trình cụ thể, thay thế các shortcut phức tạp.",
+      "platform": "Android App",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Global (US)",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/shortcuts",
+      "source_url": "https://www.reddit.com/r/shortcuts/comments/1yn2bi0/how_to_get_a_notification_reminder_only_on/",
+      "pain_summary": "Người dùng Android hiện tại phải dùng các app quản lý tác vụ cồng kềnh hoặc tự viết script Tasker phức tạp chỉ để nhắc việc khi đến nơi vào những ngày cụ thể trong tuần. Các app hiện có thường quá nặng hoặc không hỗ trợ điều kiện thời gian (Thứ 4, Thứ 5) kết hợp địa điểm.",
+      "clone_strategy": "Tập trung vào UI tối giản (Minimalist). Chỉ 3 bước: Chọn địa điểm -> Chọn ngày trong tuần -> Nhập nội dung nhắc. Đánh bại các app Tasker bằng sự đơn giản hóa (One-tap setup).",
+      "monetization_model": "Freemium (Giới hạn 3 địa điểm miễn phí, trả phí để không giới hạn)",
+      "tech_stack": "Kotlin, Google Maps SDK, WorkManager",
+      "risks": "Tiêu tốn pin nếu không tối ưu GPS. Giải pháp: Sử dụng Google Play Services Fused Location Provider.",
+      "competition_level": "Khe hở thật (Tường 0/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'location reminder' (US) chỉ có 0/6 app đạt ≥4.5★ (TB 3.83★), tổng cầu Top 6 đạt 201K tải: [GPS Alarm - Location Reminder (34K, 4.07★) · Naplarm - Location / GPS Alarm (164K, 4.12★) · GeoMinders: Location Reminder (2K, 3.29★) · RemindMe: Location Reminders (30, 0.0★) · PlaceMemo - Location Reminders (230, 0.0★)].",
+      "score_total": 90,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 19,
+      "score_competition": 18,
+      "score_clone": 18,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "1e3e7d2cff926476dc38"
+      ],
+      "customer_quotes": [
+        "I’m trying to set up a simple automation... but only on Wednesdays and Thursdays. What’s the easiest way to set this up?"
+      ],
+      "mvp_features": [
+        "Geofencing trigger",
+        "Lịch trình theo ngày trong tuần",
+        "Thông báo tùy chỉnh",
+        "Chế độ tiết kiệm pin"
+      ],
+      "aso_seo_keywords": [
+        "location reminder",
+        "geofence alert",
+        "task scheduler",
+        "smart notification"
+      ]
+    },
+    {
       "id": "b1b6010bc56010d979",
       "title": "Bluetooth Finder Pro",
       "tagline": "Công cụ tìm thiết bị Bluetooth bị mất với giao diện sạch, không quảng cáo bẩn & không lừa đảo subscription.",
@@ -325,6 +369,95 @@
         "smart alarm",
         "batch alarm",
         "nfc alarm"
+      ]
+    },
+    {
+      "id": "4df2d84f042b5d8e2d",
+      "title": "Facebook Posts Scraper",
+      "tagline": "Xuất dữ liệu bài viết Facebook sang Excel/CSV chỉ với 1 cú click.",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "VN",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (VN)",
+      "source_url": "https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf",
+      "pain_summary": "Người làm marketing/nghiên cứu thị trường cần lấy dữ liệu bài viết từ Group/Page Facebook nhưng công cụ hiện tại quá cũ, lỗi thời hoặc không hỗ trợ xuất file chuẩn.",
+      "clone_strategy": "Xây dựng extension nhẹ, hỗ trợ xuất file Excel/CSV/JSON sạch, có tính năng lọc bài viết theo thời gian/tương tác.",
+      "monetization_model": "Freemium (Giới hạn số lượng bài viết miễn phí)",
+      "tech_stack": "JavaScript, DOM scraping, SheetJS",
+      "risks": "Facebook thay đổi giao diện thường xuyên, cần cập nhật liên tục.",
+      "competition_level": "Chrome Ext (Tường 1/6)",
+      "competition_proof": "Chrome Web Store 'facebook export': 725 đánh giá, chỉ 1/6 extension mạnh ≥4.6★ → Dễ lên Top hơn CH Play rất nhiều.",
+      "score_total": 89,
+      "score_pain": 17,
+      "score_money": 18,
+      "score_mvp": 17,
+      "score_competition": 19,
+      "score_clone": 18,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "cfca1555f31024af43d5"
+      ],
+      "customer_quotes": [
+        "Extract and export posts from Facebook pages, groups, and accounts to CSV, JSON, and Excel."
+      ],
+      "mvp_features": [
+        "Scrape bài viết từ Page/Group",
+        "Xuất file Excel/CSV",
+        "Lọc bài viết",
+        "Hỗ trợ comment/like count"
+      ],
+      "aso_seo_keywords": [
+        "facebook export",
+        "facebook scraper",
+        "data extraction",
+        "marketing tool"
+      ]
+    },
+    {
+      "id": "72201d55b2c472910e",
+      "title": "Tra Cứu Phạt Nguội",
+      "tagline": "Tra cứu phạt nguội nhanh, chính xác, thông báo ngay khi có vi phạm mới.",
+      "platform": "Android App",
+      "opportunity_type": "Tường Play Yếu",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (VN)",
+      "source_url": "https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic",
+      "pain_summary": "App hiện tại của nhà nước hoặc các bên thứ 3 thường xuyên lỗi đăng nhập, không tra cứu được hoặc UX quá phức tạp. Nhu cầu tra cứu nhanh là cực lớn.",
+      "clone_strategy": "Tập trung vào UX đơn giản: chỉ cần nhập biển số, không cần đăng nhập rườm rà, thông báo đẩy khi có phạt nguội mới.",
+      "monetization_model": "AdMob (quảng cáo không gây khó chịu) / Affiliate dịch vụ bảo hiểm",
+      "tech_stack": "Flutter, API tích hợp từ cổng thông tin CSGT",
+      "risks": "Phụ thuộc vào dữ liệu từ cổng thông tin CSGT, cần cập nhật API thường xuyên.",
+      "competition_level": "Khe hở thật (Tường 1/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'tra cứu phạt nguội' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 4.54★), tổng cầu Top 6 đạt 7.9M tải: [Kiểm Tra Phạt Nguội 2026 (33K, 4.79★) · VNeTraffic (7.2M, 4.07★) · Tra Cứu Phạt Nguội 2026 (572K, 4.65★) · Tra Cứu Phạt Nguội GT 2027 (7K, 4.44★) · Tra Cứu Phạt Nguội Ô Tô 2026 (10K, 4.92★)].",
+      "score_total": 89,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 18,
+      "score_competition": 19,
+      "score_clone": 17,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "6e79bfc63d0fbbb33d56"
+      ],
+      "customer_quotes": [
+        "quên mk nhập mã otp r đổi mật khẩu không đc",
+        "app vô dụng, không dùng được, tra cứu phạt nguội nhưng không chọn được loại phương tiện"
+      ],
+      "mvp_features": [
+        "Tra cứu theo biển số",
+        "Lưu biển số xe",
+        "Thông báo tự động",
+        "Hướng dẫn nộp phạt"
+      ],
+      "aso_seo_keywords": [
+        "tra cứu phạt nguội",
+        "phạt nguội",
+        "kiểm tra phạt nguội",
+        "phạt nguội ô tô"
       ]
     },
     {
@@ -595,6 +728,140 @@
       ]
     },
     {
+      "id": "385c1f6dd111408de6",
+      "title": "Dịch Màn Hình Pro",
+      "tagline": "Dịch mọi văn bản trên màn hình tức thì, không quảng cáo rác, không văng app.",
+      "platform": "Android App",
+      "opportunity_type": "Tường Play Yếu",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (VN)",
+      "source_url": "https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen",
+      "pain_summary": "Người dùng cực kỳ ức chế vì các app hiện tại quảng cáo quá dày đặc, gây văng ứng dụng khi đang dịch. Nhu cầu dịch game/truyện rất cao nhưng trải nghiệm hiện tại quá tệ.",
+      "clone_strategy": "Tập trung vào UX sạch, không quảng cáo xen ngang (dùng mô hình Freemium: dịch cơ bản miễn phí, dịch cao cấp/không giới hạn trả phí), tối ưu tốc độ xử lý OCR.",
+      "monetization_model": "Freemium (Subscription/IAP)",
+      "tech_stack": "Kotlin, ML Kit (Google), CameraX",
+      "risks": "Cạnh tranh từ các ông lớn như Google Translate, cần tập trung vào tính năng chuyên biệt cho game/truyện.",
+      "competition_level": "Khe hở thật (Tường 1/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'dịch màn hình' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 4.36★), tổng cầu Top 6 đạt 48.9M tải: [Dịch Màn Hình (12.8M, 4.21★) · Trình dịch màn hình (9.5M, 4.38★) · Bubble: Dịch Màn Hình, Game (8.2M, 4.24★) · Instant Translate On Screen (6.8M, 4.48★) · Dịch màn hình - Dịch hình ảnh (10.7M, 4.09★)].",
+      "score_total": 88,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 18,
+      "score_competition": 18,
+      "score_clone": 17,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "ded11e6a2e2d56899a1f"
+      ],
+      "customer_quotes": [
+        "đang dùng ứng dụng mỗi lần quảng cáo xuất hiện là nó thoát khỏi ứng dụng luôn",
+        "ko dịch được, trả tiền rồi mà ko vào trang dịch truyện thái được"
+      ],
+      "mvp_features": [
+        "Dịch overlay thời gian thực",
+        "Hỗ trợ dịch offline",
+        "Chế độ dịch truyện/game chuyên biệt",
+        "Tùy chỉnh vùng dịch trên màn hình"
+      ],
+      "aso_seo_keywords": [
+        "dịch màn hình",
+        "dịch game",
+        "dịch truyện",
+        "dịch nhanh"
+      ]
+    },
+    {
+      "id": "899e39b576930324bc",
+      "title": "Lịch Cắt Điện Pro",
+      "tagline": "App theo dõi lịch cắt điện thông minh, thông báo đẩy chính xác, không lỗi vặt.",
+      "platform": "Android App",
+      "opportunity_type": "Tường Play Yếu",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 2/6 (VN)",
+      "source_url": "https://play.google.com/store/apps/details?id=com.evn.cskh.vn",
+      "pain_summary": "Người dùng cực kỳ ức chế vì các app hiện tại (như EVN CSKH) thường xuyên lỗi dữ liệu, không thông báo hoặc thông báo chậm. Nhu cầu tra cứu lịch cắt điện là nhu cầu thiết yếu hàng ngày của hàng triệu hộ gia đình.",
+      "clone_strategy": "Tập trung vào độ ổn định của API/Web scraping, giao diện tối giản, gửi thông báo đẩy (Push Notification) ngay khi có lịch cắt tại khu vực người dùng đã lưu.",
+      "monetization_model": "AdMob (Banner/Native) + Premium (tắt quảng cáo, thông báo sớm)",
+      "tech_stack": "Flutter, Firebase, Node.js (scraper)",
+      "risks": "Nguồn dữ liệu từ EVN có thể thay đổi cấu trúc web; giải pháp là xây dựng hệ thống crawler linh hoạt.",
+      "competition_level": "Cửa mở vừa (Tường 2/6 ≥4.5★)",
+      "competition_proof": "Gõ 'lịch cắt điện' (VN): 2/6 app ≥4.5★ (TB 4.33★), tổng cầu Top 6 đạt 10.7M tải: [Lịch Cắt Điện Cả Nước (16K, 4.62★) · EVN CSKH (3.1M, 4.07★) · Lịch Vũ Trụ (11K, 4.8★) · Âm lịch Việt Nam (2.1M, 4.51★) · CalendarDC: Lịch Việt 2027 (72K, 3.32★)].",
+      "score_total": 88,
+      "score_pain": 19,
+      "score_money": 16,
+      "score_mvp": 19,
+      "score_competition": 16,
+      "score_clone": 18,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "e6a9e55c490f860b2f12"
+      ],
+      "customer_quotes": [
+        "Cài app để theo dõi mà không hiển thị, bên điện lực cũng không khắc phục.",
+        "Cứ gián đoạn truyền dữ liệu, app quá tệ, đừng tải làm gì cho nặng máy."
+      ],
+      "mvp_features": [
+        "Tra cứu lịch cắt điện theo tỉnh/huyện/phường",
+        "Lưu khu vực cá nhân để nhận thông báo tự động",
+        "Giao diện tối giản, không quảng cáo bẩn",
+        "Chế độ ngoại tuyến (lưu cache lịch đã tải)"
+      ],
+      "aso_seo_keywords": [
+        "lịch cắt điện",
+        "cắt điện",
+        "tra cứu điện",
+        "lịch cúp điện"
+      ]
+    },
+    {
+      "id": "f79768a129ae361394",
+      "title": "Linguist TTS Fix",
+      "tagline": "Tiện ích chuyển đổi văn bản thành giọng nói (TTS) ổn định cho người học ngoại ngữ.",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "Global + VN",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/chrome_extensions",
+      "source_url": "https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/",
+      "pain_summary": "Các extension TTS hiện tại thường xuyên lỗi hoặc bị nhà phát triển bỏ rơi. Người dùng cần một công cụ TTS ổn định, hỗ trợ đa ngôn ngữ để luyện nghe ngay trên trình duyệt.",
+      "clone_strategy": "Xây dựng extension TTS tập trung vào sự ổn định, sử dụng Web Speech API của trình duyệt kết hợp với các dịch vụ AI chất lượng cao (ElevenLabs/Google TTS) cho người dùng trả phí.",
+      "monetization_model": "Freemium (TTS cơ bản miễn phí, giọng AI cao cấp thu phí theo lượt)",
+      "tech_stack": "JavaScript, Web Speech API, Chrome Extension API",
+      "risks": "Phụ thuộc vào chính sách của các nhà cung cấp API giọng nói; giải pháp là hỗ trợ đa nguồn API.",
+      "competition_level": "Chrome Extension (Cửa rộng)",
+      "competition_proof": "Tiện ích trình duyệt nhắm từ khóa 'text to speech' — tránh hoàn toàn bức tường studio trên Google Play.",
+      "score_total": 88,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 19,
+      "score_competition": 18,
+      "score_clone": 16,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "96074e277fcf9f545a21"
+      ],
+      "customer_quotes": [
+        "Did the linguist extension text to speech function stop working for anyone else too?"
+      ],
+      "mvp_features": [
+        "Bôi đen văn bản và nghe đọc",
+        "Hỗ trợ đa ngôn ngữ",
+        "Điều chỉnh tốc độ đọc",
+        "Lưu lịch sử các đoạn văn đã đọc"
+      ],
+      "aso_seo_keywords": [
+        "text to speech",
+        "tts extension",
+        "read aloud",
+        "voice reader"
+      ]
+    },
+    {
       "id": "756c0a6f53b7d00a47",
       "title": "Jump Desktop Android",
       "tagline": "Giải pháp điều khiển máy tính từ xa (RDP/VNC) mượt mà, ổn định cho Android.",
@@ -771,6 +1038,51 @@
         "app folder",
         "auto sort apps",
         "launcher tool"
+      ]
+    },
+    {
+      "id": "0677556a3cc808e6bf",
+      "title": "Receipt Maker Pro",
+      "tagline": "Tạo hóa đơn chuyên nghiệp trong 30 giây, gửi qua email/Zalo ngay lập tức.",
+      "platform": "Android App",
+      "opportunity_type": "Tường Play Yếu",
+      "market": "Global (US)",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (US)",
+      "source_url": "https://play.google.com/store/apps/details?id=com.svgapps.android.receiptmaker",
+      "pain_summary": "Người dùng cần tạo hóa đơn nhanh cho công việc freelance hoặc kinh doanh nhỏ nhưng các app hiện tại bị chửi vì ép đăng ký gói thuê bao quá đắt và lỗi lưu dữ liệu.",
+      "clone_strategy": "Cung cấp mô hình trả phí một lần (one-time purchase) hoặc dùng miễn phí có watermark, tập trung vào tính năng xuất PDF nhanh.",
+      "monetization_model": "One-time purchase / In-app purchase",
+      "tech_stack": "Flutter, PDF generation library",
+      "risks": "Cần đảm bảo tính pháp lý của hóa đơn tại từng quốc gia.",
+      "competition_level": "Khe hở thật (Tường 1/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'receipt maker' (US) chỉ có 1/6 app đạt ≥4.5★ (TB 4.18★), tổng cầu Top 6 đạt 1.7M tải: [Receipt Maker - Sign & Send (906K, 3.85★) · Receipt Maker (232K, 4.07★) · Receipt Maker - Generate Bills (37K, 4.65★) · Invoice & Receipt Maker (473K, 4.69★) · Receipt Maker - Invoice & Bill (2K, 0.0★)].",
+      "score_total": 87,
+      "score_pain": 16,
+      "score_money": 18,
+      "score_mvp": 18,
+      "score_competition": 18,
+      "score_clone": 17,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "317d80b45cebcd79932a"
+      ],
+      "customer_quotes": [
+        "It's good for making receipt. The problem is subscription.",
+        "They didn't use to charge but now they do."
+      ],
+      "mvp_features": [
+        "Tạo template hóa đơn",
+        "Xuất PDF/Ảnh",
+        "Lưu lịch sử hóa đơn",
+        "Chữ ký điện tử"
+      ],
+      "aso_seo_keywords": [
+        "receipt maker",
+        "invoice generator",
+        "bill maker",
+        "receipt template"
       ]
     },
     {
@@ -952,6 +1264,50 @@
       ]
     },
     {
+      "id": "45855e1e84b0c9595f",
+      "title": "Video Speed Controller",
+      "tagline": "Điều khiển tốc độ video mọi nền tảng với phím tắt cực nhanh.",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "Global (US)",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (US)",
+      "source_url": "https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk",
+      "pain_summary": "Người dùng cần xem video nhanh hơn/chậm hơn trên mọi trang web nhưng các extension hiện tại có điểm đánh giá thấp do lỗi hoặc thiếu tính năng tùy biến phím tắt.",
+      "clone_strategy": "Tối ưu hóa UI/UX, cho phép tùy chỉnh phím tắt linh hoạt, hỗ trợ tất cả các trình phát video HTML5, không thu thập dữ liệu người dùng.",
+      "monetization_model": "Donation / Freemium (tính năng nâng cao)",
+      "tech_stack": "JavaScript, Chrome Extension API",
+      "risks": "Cạnh tranh từ các extension cũ, cần làm nhẹ và nhanh hơn.",
+      "competition_level": "Chrome Ext (Tường 0/6)",
+      "competition_proof": "Chrome Web Store 'video speed controller': 11,502 đánh giá, chỉ 0/6 extension mạnh ≥4.6★ → Dễ lên Top hơn CH Play rất nhiều.",
+      "score_total": 86,
+      "score_pain": 17,
+      "score_money": 15,
+      "score_mvp": 19,
+      "score_competition": 18,
+      "score_clone": 17,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "2d5ac372de0f8e3f842a"
+      ],
+      "customer_quotes": [
+        "Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts"
+      ],
+      "mvp_features": [
+        "Tăng/giảm tốc độ bằng phím tắt",
+        "Tùy chỉnh phím tắt",
+        "Lưu tốc độ mặc định cho từng trang",
+        "Giao diện overlay tối giản"
+      ],
+      "aso_seo_keywords": [
+        "video speed",
+        "speed controller",
+        "html5 video",
+        "playback speed"
+      ]
+    },
+    {
       "id": "0a983ede691b1a8687",
       "title": "Web Tính GPA",
       "tagline": "Công cụ web tính điểm GPA hệ 4 và hệ 10 nhanh chóng, hỗ trợ mọi trường đại học.",
@@ -1085,6 +1441,50 @@
       ]
     },
     {
+      "id": "203fc043f1f0200d7d",
+      "title": "Bulk Image Downloader",
+      "tagline": "Tải hàng loạt ảnh trên trang web chỉ với một cú click chuột.",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "Global (US)",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (US)",
+      "source_url": "https://chromewebstore.google.com/detail/facoldpeadablbngjnohbmgaehknhcaj",
+      "pain_summary": "Người dùng cần tải ảnh từ các trang web (Pinterest, Instagram, v.v.) nhưng các extension hiện tại yêu cầu cài thêm phần mềm trên máy tính hoặc bị lỗi.",
+      "clone_strategy": "Làm extension thuần trình duyệt, không cần cài app phụ, hỗ trợ lọc ảnh theo kích thước/định dạng.",
+      "monetization_model": "Freemium / Donation",
+      "tech_stack": "JavaScript, Chrome API",
+      "risks": "Vi phạm bản quyền nếu người dùng tải ảnh có bản quyền.",
+      "competition_level": "Chrome Ext (Tường 2/6)",
+      "competition_proof": "Chrome Web Store 'bulk image downloader': 2,372 đánh giá, chỉ 2/6 extension mạnh ≥4.6★ → Dễ lên Top hơn CH Play rất nhiều.",
+      "score_total": 85,
+      "score_pain": 16,
+      "score_money": 15,
+      "score_mvp": 19,
+      "score_competition": 18,
+      "score_clone": 17,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "8fb07e0a4a804f74256d"
+      ],
+      "customer_quotes": [
+        "Integrates Bulk Image Downloader (a Windows only app that must be installed separately) with Chrome"
+      ],
+      "mvp_features": [
+        "Tải hàng loạt ảnh",
+        "Lọc ảnh theo kích thước",
+        "Chọn ảnh trước khi tải",
+        "Hỗ trợ nhiều định dạng"
+      ],
+      "aso_seo_keywords": [
+        "bulk image downloader",
+        "image downloader",
+        "save images",
+        "batch image download"
+      ]
+    },
+    {
       "id": "e6b59e1b5449565cde",
       "title": "Local AI Companion",
       "tagline": "Chạy AI uncensored ngay trên điện thoại, offline và riêng tư tuyệt đối.",
@@ -1173,6 +1573,51 @@
       ]
     },
     {
+      "id": "1aedd392b47f2b78ad",
+      "title": "Storage Monitor Pro",
+      "tagline": "Theo dõi dung lượng lưu trữ theo thời gian thực, tìm ra thủ phạm chiếm bộ nhớ.",
+      "platform": "Android App",
+      "opportunity_type": "Bọc Tool / Nhu Cầu Mới",
+      "market": "Global (US)",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/androidapps",
+      "source_url": "https://www.reddit.com/r/androidapps/comments/1yms6vt/is_there_an_android_app_that_monitors_storage/",
+      "pain_summary": "Người dùng Android thường xuyên bị đầy bộ nhớ mà không biết app nào đang ngốn dung lượng theo thời gian. Các app quản lý file hiện tại chỉ xem được hiện trạng, không có tính năng log/theo dõi thay đổi.",
+      "clone_strategy": "Tạo một dashboard trực quan hiển thị biểu đồ tăng trưởng dung lượng của từng app/thư mục theo ngày/tuần.",
+      "monetization_model": "One-time purchase / Pro version",
+      "tech_stack": "Android Storage Access Framework, SQLite, MPAndroidChart",
+      "risks": "Quyền truy cập file trên Android 13+ khá khắt khe, cần tuân thủ chính sách Google.",
+      "competition_level": "Cửa mở vừa (Tường 2/6 ≥4.5★)",
+      "competition_proof": "Gõ 'storage monitor' (US): 2/6 app ≥4.5★ (TB 4.36★), tổng cầu Top 6 đạt 7586.0M tải: [RAM & Storage Monitor (11K, 4.0★) · Microsoft OneDrive (6217.8M, 4.62★) · Clean Up Phone Storage: CleanX (8.3M, 4.36★) · Dropbox: Secure Cloud Storage (1241.4M, 4.35★) · Storage Analyzer: Disk Cleaner (15.2M, 4.27★)].",
+      "score_total": 84,
+      "score_pain": 17,
+      "score_money": 16,
+      "score_mvp": 17,
+      "score_competition": 16,
+      "score_clone": 18,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "8c201ef82a227e4bf4c6"
+      ],
+      "customer_quotes": [
+        "I'm looking for an app that can automatically monitor and log things like available internal storage",
+        "Which files and directories are being created or growing over time"
+      ],
+      "mvp_features": [
+        "Logging dung lượng theo thời gian",
+        "Cảnh báo khi app tăng dung lượng đột biến",
+        "Phân tích file cache/data",
+        "Dashboard biểu đồ trực quan"
+      ],
+      "aso_seo_keywords": [
+        "storage monitor",
+        "storage analyzer",
+        "cleaner",
+        "disk usage"
+      ]
+    },
+    {
       "id": "55315ab347a58458c8",
       "title": "PDF Tool Kit",
       "tagline": "Bộ công cụ xử lý PDF trực tuyến miễn phí, nhanh chóng, không cần cài đặt.",
@@ -1258,6 +1703,51 @@
         "work hours calculator",
         "tính giờ làm",
         "overtime calculator"
+      ]
+    },
+    {
+      "id": "e9979bc3424b7f3b54",
+      "title": "TabCanvas Browser",
+      "tagline": "Trình quản lý tab trình duyệt dạng canvas không gian, thay thế thanh tab truyền thống.",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "Global (US)",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/appideas",
+      "source_url": "https://www.reddit.com/r/AppIdeas/comments/1ylhzbp/some_idea_for_you_i_think/",
+      "pain_summary": "Người dùng làm việc với hàng chục tab bị quá tải bởi thanh tab truyền thống. Nhu cầu về một không gian làm việc trực quan, có thể zoom và sắp xếp tab theo không gian là rất lớn.",
+      "clone_strategy": "Tạo extension Chrome cho phép kéo thả tab vào một canvas vô hạn, hỗ trợ phím tắt điều hướng nhanh, tối ưu hóa render để không gây lag trình duyệt.",
+      "monetization_model": "Freemium (bản miễn phí giới hạn số tab, bản Pro cho không gian không giới hạn)",
+      "tech_stack": "React, Chrome Extension API, Konva.js",
+      "risks": "Hiệu năng khi mở quá nhiều tab; giải pháp là sử dụng kỹ thuật lazy loading cho các tab không hoạt động.",
+      "competition_level": "Chrome Extension (Cửa rộng)",
+      "competition_proof": "Tiện ích trình duyệt nhắm từ khóa 'tab manager' — tránh hoàn toàn bức tường studio trên Google Play.",
+      "score_total": 83,
+      "score_pain": 16,
+      "score_money": 17,
+      "score_mvp": 15,
+      "score_competition": 18,
+      "score_clone": 17,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "805e9ce84b25e09a5b91"
+      ],
+      "customer_quotes": [
+        "I’m tired of having tons of tabs arranged in a traditional tab bar.",
+        "It would be really nice to have an infinite canvas where tabs are spatially arranged."
+      ],
+      "mvp_features": [
+        "Canvas quản lý tab trực quan",
+        "Hỗ trợ kéo thả tab vào canvas",
+        "Phím tắt điều hướng (Pan/Zoom)",
+        "Tự động nhóm tab theo ngữ cảnh"
+      ],
+      "aso_seo_keywords": [
+        "tab manager",
+        "browser productivity",
+        "workspace manager",
+        "tab organizer"
       ]
     },
     {
@@ -1571,9 +2061,936 @@
         "chỉnh tay camera",
         "quay video 4k"
       ]
+    },
+    {
+      "id": "bd972720e52e6faa46",
+      "title": "Gentle Alarm Clock",
+      "tagline": "Đánh thức nhẹ nhàng với chuỗi âm thanh và thông tin cá nhân hóa, không lo timeout như Shortcuts.",
+      "platform": "Android App",
+      "opportunity_type": "Bọc Tool / Nhu Cầu Mới",
+      "market": "Global (US)",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/shortcuts",
+      "source_url": "https://www.reddit.com/r/shortcuts/comments/1yn3oxm/help_me_design_a_convoluted_alarm_clock/",
+      "pain_summary": "Người dùng muốn một trải nghiệm thức dậy 'từ từ' (âm thanh nhỏ dần, thông tin thời tiết, lịch) nhưng các app báo thức hiện tại quá ồn ào hoặc không hỗ trợ chuỗi hành động (workflow) tùy chỉnh mà không bị lỗi timeout.",
+      "clone_strategy": "Tạo app 'Alarm Workflow'. Cho phép người dùng xếp chồng các block: Âm thanh -> Thời tiết -> Lịch -> Playlist. Giao diện dạng kéo thả (Drag & Drop).",
+      "monetization_model": "IAP (Mua gói âm thanh cao cấp hoặc giọng đọc AI)",
+      "tech_stack": "Flutter, AlarmManager, Text-to-Speech API",
+      "risks": "Android kill app chạy ngầm. Giải pháp: Sử dụng Foreground Service với thông báo ưu tiên cao.",
+      "competition_level": "Tường đặc (3/6 app ≥4.5★)",
+      "competition_proof": "LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'gentle alarm' (US) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.42★ (Tổng cầu 3712.5M): [Gentle Wakeup: Sun Alarm Clock (1.0M, 4.69★) · Alarmy - Alarm Clock & Sleep (53.4M, 4.67★) · Sleep as Android: Smart alarm (24.3M, 4.56★) · Gradual Alarm - Wakening (34K, 4.22★) · Alarm Clock Xtreme & Timer (84.3M, 4.49★)].",
+      "score_total": 66,
+      "score_pain": 17,
+      "score_money": 16,
+      "score_mvp": 17,
+      "score_competition": 5,
+      "score_clone": 11,
+      "created_at": "2026-12-18T04:26:30Z",
+      "updated_at": "2026-12-18T04:26:30Z",
+      "source_signal_ids": [
+        "41cea00888063f7b8519"
+      ],
+      "customer_quotes": [
+        "I like being slowly eased into my mornings... when trying to set a long alarm up in Shortcuts, I find myself running into Shortcut timeouts."
+      ],
+      "mvp_features": [
+        "Alarm workflow builder",
+        "Tích hợp thời tiết/lịch",
+        "Âm thanh tăng dần (Fade-in)",
+        "Chế độ báo thức thông minh"
+      ],
+      "aso_seo_keywords": [
+        "gentle alarm",
+        "smart alarm clock",
+        "morning routine",
+        "alarm workflow"
+      ]
     }
   ],
   "signals": [
+    {
+      "id": "8c201ef82a227e4bf4c6",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/androidapps",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "Android",
+      "title": "[r/androidapps] Is there an Android app that monitors storage usage over time?",
+      "summary": "Người dùng trên r/androidapps đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (5 pts, 8 bình luận). Tín hiệu: looking for, automatically, android. Nội dung gốc: &#x200B;\n\nI've been having an issue with my Samsung Galaxy A35 5G where my available storage space keeps decreasing and I can't figure out what's consuming it.\n\nI'll delete files or clear application data to free up space, but over time that space gets consumed again. The files I deleted aren't coming back, and I haven't been able to identify any particular app or directory that's noticeably growing.\n\nI'm looking for an app that can automatically monitor and log things like:\n\nAvailable internal storage\n\nIndividual app sizes, including data and cache\n\nFile and directory sizes\n\nSystem and miscellaneous storage usage\n\nWhich files and directories are being created or growing over time\n\nIdeally, I'd like something that periodically records this information and provides some sort of history or graphs so I can identify where the storage is going.\n\nI'm not looking for a storage cleaner or something that just tells me what's currently taking up space. I need something that monitors changes over time so I can figure out what's actually happening.\n\nI'd prefer something that doesn't require rooting my phone, but I'm open to using ADB, Shizuku, or other tools if necessary.\n\nDoes anyone know of ",
+      "url": "https://www.reddit.com/r/androidapps/comments/1yms6vt/is_there_an_android_app_that_monitors_storage/",
+      "engagement_score": 100.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "androidapps",
+        "upvotes": 5,
+        "comments": 8,
+        "matched_signals": [
+          "looking for",
+          "automatically",
+          "android"
+        ]
+      }
+    },
+    {
+      "id": "22733492514b807ab171",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/tasker",
+      "signal_type": "reddit_automation_hack",
+      "market": "US",
+      "platform_hint": "Android",
+      "title": "[r/tasker] UPDATE ON DEVELOPER!",
+      "summary": "Người dùng trên r/tasker đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (60 pts, 9 bình luận). Tín hiệu: notification, tasker. Nội dung gốc: i contacted the developer, joão, regarding a bug that was happening with autonotifications caching issue where it was using the same uri every time for all images, icons, etc. i didn't have problems with the icons but i personally ran into the caching issue with the uri's. i emailed him and made a post and he emailed me back with the updated autonotifications app with the uri fix. i downloaded it and sure enough, it's fixed and working! i am so happy about this as i worked on what i was trying to do for a little over a week. i had never used tasker or autowear or autonotification before so i spent many many hours per day working on it. i just wanted to give a shout out to the developer, joão, for how quickly he successfully resolved the bug and i can honestly say he is a great developer and from what i heard, he manages all these apps and backlogs by himself so his dedication is admirable! \n\n**SO A HUGE HUGE THANK U FOR ALL UR HARD WORK AND I AM SO HAPPY I WAS ABLE TO GET WHAT I WANTED WORKING! U HAVE NO IDEA HOW MUCH OF A DIFFERENCE IT MADE FOR ME! I ACTUALLY NEVER PURCHASE APPS BUT THESE APPS ARE WELL WORTH THE PURCHASE! THANKS AGAIN!**",
+      "url": "https://www.reddit.com/r/tasker/comments/1ymprkp/update_on_developer/",
+      "engagement_score": 100.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "tasker",
+        "upvotes": 60,
+        "comments": 9,
+        "matched_signals": [
+          "notification",
+          "tasker"
+        ]
+      }
+    },
+    {
+      "id": "1e3e7d2cff926476dc38",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/shortcuts",
+      "signal_type": "reddit_automation_hack",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[r/shortcuts] How to get a notification reminder only on Wednesdays and Thursdays when arriving at work?",
+      "summary": "Người dùng trên r/shortcuts đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (0 pts, 5 bình luận). Tín hiệu: notification, shortcut. Nội dung gốc: Hi everyone,\n\nI’m trying to set up a simple automation or shortcut on my iPhone that sends me a custom notification reminder **when I arrive at work**, but only on Wednesdays and Thursdays.\n\nClaude told me I couldn't select \"Wednesday and Thursday\" directly, so I wanted to double-check with the Shortcuts geeks here on Reddit.\n\nWhat’s the easiest way to set this up?\n\nThanks in advance for your help!",
+      "url": "https://www.reddit.com/r/shortcuts/comments/1yn2bi0/how_to_get_a_notification_reminder_only_on/",
+      "engagement_score": 100.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "shortcuts",
+        "upvotes": 0,
+        "comments": 5,
+        "matched_signals": [
+          "notification",
+          "shortcut"
+        ]
+      }
+    },
+    {
+      "id": "415a50063d28ed84f706",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/chrome_extensions",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[r/chrome_extensions] QR Code Generator for Chrome 2.0: one-click toolbar QR codes, custom styles, HD PNG/SVG export & searchable history",
+      "summary": "Người dùng trên r/chrome_extensions đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (0 pts, 1 bình luận). Tín hiệu: no subscription, one-time, extension. Nội dung gốc: Hey r/chrome_extensions 👋\n\nI maintain **Add QR Code Generator Icon Back To Address Bar**, a small extension that brings the Chromium-style QR button back to the toolbar. Version 2.0 just shipped, so I wanted to share what's new and get your feedback.\n\n**Why not Chrome's built-in \"Create QR code\"?**\nIt works, but it's buried: ⋮ → Tools and actions → More tools → Customize Chrome → Toolbar → Tools and actions → Create QR code. That's six steps every time. With the extension it's one click on the toolbar, right-click on the page or selected text, `Alt+Shift+Q`, or `qr` in the address bar. It generates the Chromium-style QR code with the iconic Chrome dinosaur.\n\n**What's free**\n- One-click QR for the current page; type any URL or text and it updates live\n- Style customization: module shape, locator style, colors, and your own center logo\n- Decode a QR from an image or the current page, and turn it straight back into your own QR\n- Local generation: QR codes are created on your device; no account, no tracking\n\n**New in 2.0 / Pro ($9.99 one-time, no subscription)**\n- Native high-resolution PNG export at 2× and 4× (1× PNG is free), plus clean SVG vector export\n- Batch generation: one item ",
+      "url": "https://www.reddit.com/r/chrome_extensions/comments/1yn466y/qr_code_generator_for_chrome_20_oneclick_toolbar/",
+      "engagement_score": 100.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "chrome_extensions",
+        "upvotes": 0,
+        "comments": 1,
+        "matched_signals": [
+          "no subscription",
+          "one-time",
+          "extension"
+        ]
+      }
+    },
+    {
+      "id": "7eb8478540e159344be7",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/selfhosted",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "WebApp",
+      "title": "[r/selfhosted] Building an all-in-one home server ecosystem – suggestions for content acquisition and future improvements?",
+      "summary": "Người dùng trên r/selfhosted đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (3 pts, 14 bình luận). Tín hiệu: recommend, automate, missing. Nội dung gốc: I’ve recently started building a self-hosted home ecosystem for entertainment, productivity, automation and personal AI.  \n**Hardware:**\n\n* Intel Core i5-14400\n* 32GB DDR4 RAM\n* 1TB NVMe SSD + 4TB HDD\n* Intel integrated graphics (dedicated GPU planned later)\n* Ubuntu Desktop with Docker, running 24/7\n\n**What I’ve built so far:**\n\n* **Movies & TV:** Jellyfin, Seerr, Radarr, Sonarr, Prowlarr and Bazarr\n* **Downloads:** qBittorrent with VPN, TorBox and RDTClient\n* **Gaming:** RomM, ES-DE, RetroArch, Sunshine and Moonlight, with many games across 43 platforms and multiplayer streaming to TV\n* **Books:** Calibre-Web Automated and Kavita, with a gutenberg and some more ebook library being consolidated\n* **Audiobooks:** Audiobookshelf\n* **Music:** Navidrome, Lidarr and Beets\n* **Productivity:** Vikunja\n* **Monitoring:** Homepage, Beszel, Uptime Kuma and Telegram alerts\n* **Remote access:** Tailscale\n* **Local AI:** will install Ollama with Qwen models later\n\n**Future plans:**\n\n* Home Assistant with local AI and voice control\n* Personal cloud, photos and device backups\n* Automated storage management and disaster recovery\n* Dedicated GPU for advanced gaming and AI\n* Better integration and s",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1yn226k/building_an_allinone_home_server_ecosystem/",
+      "engagement_score": 100.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "selfhosted",
+        "upvotes": 3,
+        "comments": 14,
+        "matched_signals": [
+          "recommend",
+          "automate",
+          "missing"
+        ]
+      }
+    },
+    {
+      "id": "4d65dcd0b82a386f9f48",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub New (On-device AI / Audio / Video (>100★))",
+      "signal_type": "github_wrapper_candidate",
+      "market": "US",
+      "platform_hint": "WebApp / PWA",
+      "title": "[GitHub 951★ | TypeScript] andrewngcanton-gif/MCP-SuperAssistant-G",
+      "summary": "Repo mới tạo trong 30 ngày đạt 951★ (TypeScript). Topics: ai-agent, aistudio, argon, assistant, carbon, chrome-extension. Mô tả: Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.. Cơ hội Blue Ocean: Công cụ mới nổi trên GitHub → Biến thành WebApp ăn SEO hoặc PWA cài trên điện thoại.",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "engagement_score": 98.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "stars": 951,
+        "language": "TypeScript",
+        "topics": [
+          "ai-agent",
+          "aistudio",
+          "argon",
+          "assistant",
+          "carbon",
+          "chrome-extension",
+          "coding-agent",
+          "gemini"
+        ],
+        "category": "On-device AI / Audio / Video (>100★)"
+      }
+    },
+    {
+      "id": "41cea00888063f7b8519",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/shortcuts",
+      "signal_type": "reddit_automation_hack",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[r/shortcuts] Help me design a convoluted alarm clock",
+      "summary": "Người dùng trên r/shortcuts đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (1 pts, 2 bình luận). Tín hiệu: trigger, shortcut, workaround. Nội dung gốc: I like being slowly eased into my mornings. It leaves me with a better mood and a nicer approach for the day. However, when trying to set a long alarm up in Shortcuts, I find myself running into Shortcut timeouts. Are there any clever workarounds?\n\nWhat I have now is: \n\n* An alarm Focus (that I can set like any alarm clock)\n* It triggers a Shortcut that plays birdsong/acoustic guitar for 5-10 minutes\n* A second Focus set for 5-10 minutes later \n* A second Shortcut (triggered by Focus 2) that includes a short personal message, the weather, and my calendar\n* It ends with a morning playlist, the whole thing taking about 30 minutes. \n\nIt works okay, but I have two main issues:\n\n1. Having to set two alarms (Focuses) every time is both cumbersome and prone to error (especially late at night). Can a Shortcut trigger a Focus? Is there any other workaround that will allow me to only set one alarm (Focus) time?\n2.  Along with the messages, I used to have \\~5 minutes of morning news (using Alexa’s Routines, which I’m trying to move away from). I couldn’t figure out a way to include this aspect without adding a Wait, which is unreliable. Is there any way I can add this back in? Even \\~5 minute",
+      "url": "https://www.reddit.com/r/shortcuts/comments/1yn3oxm/help_me_design_a_convoluted_alarm_clock/",
+      "engagement_score": 97.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "shortcuts",
+        "upvotes": 1,
+        "comments": 2,
+        "matched_signals": [
+          "trigger",
+          "shortcut",
+          "workaround"
+        ]
+      }
+    },
+    {
+      "id": "88207510830051cc6297",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (13,015★)",
+      "signal_type": "ios_proven_demand_gap",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 13,015 ratings | $5.99] Procreate Pocket — Graphics & Design",
+      "summary": "App iOS ĐÔNG KHÁCH #10 (US top-paid): Procreate Pocket | $5.99 — 13,015 ratings (3.81★), phát hành 2014-12-17. Thể loại: Graphics & Design. CẦU THẬT (13,015 đánh giá iOS, 3.81★) NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Play US! Mô tả: App of the Year winner Procreate Pocket is the most feature-packed and versatile art app ever designed for iPhone.\n\nProcreate Pocket has everything you need to create expressive sketches, gorgeous illustrations, design concepts, enhanced photos, and beautiful animations. Offering hundreds of handmade brushes, a suite of intuitive artistic tools, and an advanced layer system. Work on the couch, on the train, at the beach, or while waiting in line for coffee.\nIt’s a creative co",
+      "url": "https://apps.apple.com/us/app/procreate-pocket/id916366645?uo=2",
+      "engagement_score": 97.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 13015,
+        "ios_score": 3.81,
+        "release_date": "2014-12-17",
+        "play_check": {
+          "status": "missing_on_android",
+          "closest_android": "Sketchbook"
+        }
+      }
+    },
+    {
+      "id": "320179d30f2259e47f38",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (2,534★)",
+      "signal_type": "ios_proven_demand_gap",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 2,534 ratings | $24.99] AnkiMobile Flashcards — Education",
+      "summary": "App iOS ĐÔNG KHÁCH #13 (US top-paid): AnkiMobile Flashcards | $24.99 — 2,534 ratings (3.92★), phát hành 2010-05-27. Thể loại: Education. CẦU THẬT (2,534 đánh giá iOS, 3.92★) NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Play US! Mô tả: Your decks, wherever you go! AnkiMobile is the official Anki app for iPhone and iPad, the flashcard app that more than 15 million learners worldwide have loved and trusted for over 20 years, made by the team behind Anki and AnkiWeb. Your purchase directly supports the open-source project that keeps Anki desktop free for everyone. Sync is included at no extra cost: no subscription, no sync fees. \n\nWhat you get:\n - Free sync with AnkiWeb. Keep your decks and study progress in s",
+      "url": "https://apps.apple.com/us/app/ankimobile-flashcards/id373493387?uo=2",
+      "engagement_score": 97.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 2534,
+        "ios_score": 3.92,
+        "release_date": "2010-05-27",
+        "play_check": {
+          "status": "missing_on_android",
+          "closest_android": "AnkiDroid Flashcards"
+        }
+      }
+    },
+    {
+      "id": "ded11e6a2e2d56899a1f",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (VN)",
+      "signal_type": "broken_wall_goldmine",
+      "market": "VN",
+      "platform_hint": "Android",
+      "title": "[TƯỜNG 1/6 | Cầu 48.9M | VN] 'dịch màn hình' — Dịch Màn Hình",
+      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'dịch màn hình': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.36★, NHƯNG TỔNG CẦU RẤT LỚN: 48.9M lượt tải! Top 5 thực tế màn hình đầu: [Dịch Màn Hình (12.8M, 4.21★) · Trình dịch màn hình (9.5M, 4.38★) · Bubble: Dịch Màn Hình, Game (8.2M, 4.24★) · Instant Translate On Screen (6.8M, 4.48★) · Dịch màn hình - Dịch hình ảnh (10.7M, 4.09★)]. App yếu mẫu: Dịch Màn Hình (12.8M, 4.21★, ra 29 thg 3, 2019). Lỗi bị chửi nhiều nhất: quảng cáo, ad, văng, lỗi. Review 1-2★: [1★] đang dùng ứng dụng mỗi lần quảng cáo xuất hiện là nó thóa khỏi ưng dụng luôn vào lạo quá tốn thời gian quảng cáo không biết ý tứ gì hết😡😡😡🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬😈 | [1★] ko dịch được, trả tiền rồi mà ko vào trang dịch truyện thái được | [1★] cái app đ gì đang dùng mà cứ quảng cáo??? | [1★] Trẻ con vô tình mua phải ứng dụng và tôi đã yêu cầu hoàn tiền trong vòng 48h nhưng nhà phát triển không hỗ trợ hoàn trả và chuyển trách nhiệm ngược lại về phía Google Play. Các chuyên gia hỗ trợ Google Play khu | [1★] giọng đọc văn bản dở tệ Mặc dù đã chỉnh Vietnamese không khác gì giọng tiếng Anh cả 👎 | [1★] QC=bot ( QC ngay lúc đang chơi=văng game thế thôi)",
+      "url": "https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "head_keyword": "dịch màn hình",
+        "wall_count": 1,
+        "top6_demand": 48859856,
+        "avg_top6_score": 4.36,
+        "app_id": "com.recognize_text.translate.screen",
+        "top_pain_terms": [
+          "quảng cáo",
+          "ad",
+          "văng",
+          "lỗi"
+        ]
+      }
+    },
+    {
+      "id": "6e79bfc63d0fbbb33d56",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (VN)",
+      "signal_type": "broken_wall_goldmine",
+      "market": "VN",
+      "platform_hint": "Android",
+      "title": "[TƯỜNG 1/6 | Cầu 7.9M | VN] 'tra cứu phạt nguội' — VNeTraffic",
+      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'tra cứu phạt nguội': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.54★, NHƯNG TỔNG CẦU RẤT LỚN: 7.9M lượt tải! Top 5 thực tế màn hình đầu: [Kiểm Tra Phạt Nguội 2026 (33K, 4.79★) · VNeTraffic (7.2M, 4.07★) · Tra Cứu Phạt Nguội 2026 (572K, 4.65★) · Tra Cứu Phạt Nguội GT 2027 (7K, 4.44★) · Tra Cứu Phạt Nguội Ô Tô 2026 (10K, 4.92★)]. App yếu mẫu: VNeTraffic (7.2M, 4.07★, ra 27 thg 12, 2023). Lỗi bị chửi nhiều nhất: lỗi, login. Review 1-2★: [1★] quên mk nhập mã otp r đổi mật khẩu không đc,app báo lỗi hệ thống,số hỗ trợ thì ko gọi được tách 2 app làm j ko biết để 1 app Vneid đã phiền rồi này tạo thêm 1 app r ko bảo trì ko sửa lỗi ko hỗ trợ, chịu. | [1★] Quên mật khẩu vào lấy lại mà làm lại 2 lần đều không thể xác nhận mật khẩu mới. | [1★] app vô dụng, không dùng được, tra cứu phạt nguội nhưng không chọn được loại phương tiện | [1★] App rác rưởi. Quên passcode, bắt nhập lại mật khẩu, quên mật khẩu, tạo lại mật khẩu mới hoài không được. rồi làm sao sử dụng. | [1★] aap kiểu gì. mk ko vào được | [1★] không đăng nhập được ?",
+      "url": "https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "head_keyword": "tra cứu phạt nguội",
+        "wall_count": 1,
+        "top6_demand": 7866133,
+        "avg_top6_score": 4.54,
+        "app_id": "com.ots.c08.vnetraffic",
+        "top_pain_terms": [
+          "lỗi",
+          "login"
+        ]
+      }
+    },
+    {
+      "id": "317d80b45cebcd79932a",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (US)",
+      "signal_type": "broken_wall_goldmine",
+      "market": "US",
+      "platform_hint": "Android",
+      "title": "[TƯỜNG 1/6 | Cầu 1.7M | US] 'receipt maker' — Receipt Maker - Sign & Send",
+      "summary": "XÁC MINH KHE HỞ THẬT (US) cho từ khóa gốc 'receipt maker': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.18★, NHƯNG TỔNG CẦU RẤT LỚN: 1.7M lượt tải! Top 5 thực tế màn hình đầu: [Receipt Maker - Sign & Send (906K, 3.85★) · Receipt Maker (232K, 4.07★) · Receipt Maker - Generate Bills (37K, 4.65★) · Invoice & Receipt Maker (473K, 4.69★) · Receipt Maker - Invoice & Bill (2K, 0.0★)]. App yếu mẫu: Receipt Maker - Sign & Send (906K, 3.85★, ra Apr 8, 2022). Lỗi bị chửi nhiều nhất: ad, subscription, need, charge. Review 1-2★: [1★] I am paying subscription for this app and now I can't raise a receipt; it keeps asking for \"Member receiving\" the funds and when I insert my name it's doesn't allow me to save the receipt. I going to cancel my  | [1★] They didn't use to charge but now they do. Uninstalling! | [1★] It's good for making receipt.The problem is subscription.It should be free | [1★] who can i transfer all data to other devices, its very complicated have you any solution | [1★] oh my god, how narrow minded are the developers that they have support for only one currency? | [1★] Unable to use the signature. I need a guide to that pls",
+      "url": "https://play.google.com/store/apps/details?id=com.svgapps.android.receiptmaker",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "head_keyword": "receipt maker",
+        "wall_count": 1,
+        "top6_demand": 1665206,
+        "avg_top6_score": 4.18,
+        "app_id": "com.svgapps.android.receiptmaker",
+        "top_pain_terms": [
+          "ad",
+          "subscription",
+          "need",
+          "charge"
+        ]
+      }
+    },
+    {
+      "id": "c8100b1c5aa3eb5dc2a6",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (67,445★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 67,445 ratings | $2.99] HotSchedules — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #4 (US top-paid): HotSchedules | $2.99 — 67,445 ratings (4.59★), phát hành 2008-10-31. Thể loại: Business. CẦU LỚN (67,445 đánh giá iOS) NHƯNG bản Android (HotSchedules) cực tệ: 3.56★, update cuối Dec 9, 2026. Mô tả: HotSchedules is the industry's leading employee scheduling app because it’s the fastest and easiest way to manage your schedule and communicate with your team.  \n\nTeam members love it because they can swap, pick-up or release shifts with one click. Work-life balance is easily managed with automatic shift pick ups when you want more hours, and time off requests for when you don’t.  Calendar sync and notifications keep your Schedules and the roster automatically updated to your",
+      "url": "https://apps.apple.com/us/app/hotschedules/id294934058?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 67445,
+        "ios_score": 4.59,
+        "release_date": "2008-10-31",
+        "play_check": {
+          "status": "exists",
+          "android_title": "HotSchedules",
+          "android_id": "com.tdr3.hs.android",
+          "android_score": 3.56,
+          "real_installs": 1505532,
+          "months_since_update": 0.3,
+          "last_updated": "Dec 9, 2026"
+        }
+      }
+    },
+    {
+      "id": "e1c606a7419f9835e9c2",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (7,885,949★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 7,885,949 ratings] McDonald's — Food & Drink",
+      "summary": "App iOS ĐÔNG KHÁCH #64 (US top-free): McDonald's — 7,885,949 ratings (4.84★), phát hành 2014-10-25. Thể loại: Food & Drink. CẦU LỚN (7,885,949 đánh giá iOS) NHƯNG bản Android (McDonald's) cực tệ: 3.92★, update cuối Nov 20, 2026. Mô tả: Download the app now to get go-tos with McDelivery or for pickup with Mobile Order & Pay. Plus, enjoy the latest from McDonald's like first looks at limited time menu items, redeemable food and partner rewards, app exclusive deals, bonus offers and other features to make the most of your visit to the Golden Arches.*\n\nMobile Order & Pay\nNow use your Arch Card Balance to conveniently pay for your favorites in the app before ordering ahead with Mobile Order & Pay for pickup or o",
+      "url": "https://apps.apple.com/us/app/mcdonalds/id922103212?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 7885949,
+        "ios_score": 4.84,
+        "release_date": "2014-10-25",
+        "play_check": {
+          "status": "exists",
+          "android_title": "McDonald's",
+          "android_id": "com.mcdonalds.app",
+          "android_score": 3.92,
+          "real_installs": 86306876,
+          "months_since_update": 0.9,
+          "last_updated": "Nov 20, 2026"
+        }
+      }
+    },
+    {
+      "id": "a0304a4d353eaffd9875",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (685★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 685 ratings | 199.000đ] FL Studio Mobile — Music",
+      "summary": "App iOS ĐÔNG KHÁCH #34 (VN top-paid): FL Studio Mobile | 199.000đ — 685 ratings (3.0★), phát hành 2011-06-21. Thể loại: Music. CẦU LỚN (685 đánh giá iOS) NHƯNG bản Android (FL Studio Mobile) cực tệ: 3.87★, update cuối 14 thg 12, 2026. Mô tả: Create and save complete multi-track music projects on your iPad, iPhone or Mac. Record, sequence, edit, mix and render complete songs.\n\n\nFEATURE HIGHLIGHTS\n\n* Audio recording, track-length stem/wav import\n* Browse sample and presets with preview\n* Effects modules (see Included Content)\n* Full-screen MacBook and iMac Trackpad and Mouse support.\n* High quality synthesizers, sampler, drum kits & sliced-loop beats\n* Instrument modules (see Included Content)\n* Load projects in th",
+      "url": "https://apps.apple.com/vn/app/fl-studio-mobile/id432850619?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 685,
+        "ios_score": 3.0,
+        "release_date": "2011-06-21",
+        "play_check": {
+          "status": "exists",
+          "android_title": "FL Studio Mobile",
+          "android_id": "com.imageline.FLM",
+          "android_score": 3.87,
+          "real_installs": 1404145,
+          "months_since_update": 0.1,
+          "last_updated": "14 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "a6ed665a1a837444c1cc",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (22,735★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 22,735 ratings] Viettel Tammi — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #1 (VN top-free): Viettel Tammi — 22,735 ratings (2.97★), phát hành 2026-04-15. Thể loại: Business. CẦU LỚN (22,735 đánh giá iOS) NHƯNG bản Android (Viettel Tammi) cực tệ: 3.14★, update cuối 12 thg 12, 2026. Mô tả: Chào mừng bạn đến với Tammi – người bạn đồng hành số giúp cuộc sống của bạn và gia đình trở nên nhẹ nhàng, hài hòa hơn. Chỉ với một ứng dụng, bạn có thể trải nghiệm đầy đủ những nhu cầu, tiện ích dịch vụ thiết yếu của đời sống. Chúng tôi tin rằng công nghệ chỉ thực sự có ý nghĩa khi giúp bạn tiết kiệm thời gian cho những việc quan trọng nhất. \nTammi được thiết kế với giao diện tinh giản, dễ sử dụng cho mọi thành viên trong nhà: \n• Viễn thông thông minh: Quản lý, chia sẻ gói c",
+      "url": "https://apps.apple.com/vn/app/viettel-tammi/id6749427319?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 22735,
+        "ios_score": 2.97,
+        "release_date": "2026-04-15",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Viettel Tammi",
+          "android_id": "com.viettel.appviettel",
+          "android_score": 3.14,
+          "real_installs": 13680454,
+          "months_since_update": 0.2,
+          "last_updated": "12 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "f2b8e56c5f7d2a9df1ee",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,168★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 23,168 ratings] Long Châu - Chuyên gia thuốc — Medical",
+      "summary": "App iOS ĐÔNG KHÁCH #28 (VN top-free): Long Châu - Chuyên gia thuốc — 23,168 ratings (4.5★), phát hành 2021-09-16. Thể loại: Medical. CẦU LỚN (23,168 đánh giá iOS) NHƯNG bản Android (Long Châu - Chuyên gia thuốc) cực tệ: 3.79★, update cuối 16 thg 12, 2026. Mô tả: FPT Long Châu - Thuốc & Sức khỏe \r\nChào mừng bạn đến với FPT Long Châu – Ứng dụng chăm sóc sức khỏe toàn diện cho cả gia đình.\r\nTải App ngay để an tâm sống khỏe với các tiện ích vượt trội:\r\n1.  TÌM SẢN PHẨM & TƯ VẤN DỄ DÀNG\r\n  • Chat với Dược sĩ: Chụp hình đơn hàng hoặc sản phẩm gửi ngay cho Dược sĩ để được tư vấn chính xác và tìm đúng sản phẩm bạn cần.\r\n  • Mua sắm đa dạng: Hàng ngàn sản phẩm Thực phẩm chức năng, Dược mỹ phẩm & Thiết bị y tế chính hãng.\r\n2. TIÊM CHỦNG LONG C",
+      "url": "https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 23168,
+        "ios_score": 4.5,
+        "release_date": "2021-09-16",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Long Châu - Chuyên gia thuốc",
+          "android_id": "vn.frt.longchau.app",
+          "android_score": 3.79,
+          "real_installs": 6148204,
+          "months_since_update": 0.0,
+          "last_updated": "16 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "5ab3e607a49592236406",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (22,461★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 22,461 ratings] My VNPT — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #55 (VN top-free): My VNPT — 22,461 ratings (2.95★), phát hành 2015-07-31. Thể loại: Business. CẦU LỚN (22,461 đánh giá iOS) NHƯNG bản Android (My VNPT) cực tệ: 2.95★, update cuối 16 thg 12, 2026. Mô tả: My VNPT - THUẬN TIỆN, MINH BẠCH, NHIỀU ƯU ĐÃI\r\nMy VNPT là ứng dụng di động giúp người sử dụng và quản lý các sản phẩm, dịch vụ của VNPT nhanh chóng và thuận tiện. Quý khách sẽ được cập nhật liên tục về các sản phẩm dịch vụ mới phù hợp nhu cầu cá nhân và các chương trình khuyến mại thiết thực, trong đó có nhiều khuyến mại dành riêng cho khách hàng sử dụng My VNPT.\r\nVới My VNPT, khách hàng có thể quản lý dịch vụ, tra cứu thông tin và kiểm soát chi tiêu hiệu quả:\r\n-\tQuản lý Onli",
+      "url": "https://apps.apple.com/vn/app/my-vnpt/id1017188399?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 22461,
+        "ios_score": 2.95,
+        "release_date": "2015-07-31",
+        "play_check": {
+          "status": "exists",
+          "android_title": "My VNPT",
+          "android_id": "com.vnp.myvinaphone",
+          "android_score": 2.95,
+          "real_installs": 11951820,
+          "months_since_update": 0.1,
+          "last_updated": "16 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "bcec2a216e1ee1abd789",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (1,846★)",
+      "signal_type": "ios_proven_demand_gap",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 1,846 ratings | 499.000đ] Jump Desktop (RDP, VNC, Fluid) — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #20 (VN top-paid): Jump Desktop (RDP, VNC, Fluid) | 499.000đ — 1,846 ratings (4.19★), phát hành 2010-04-01. Thể loại: Business. CẦU THẬT (1,846 đánh giá iOS, 4.19★) NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Play VN! Mô tả: Leave your laptop behind. Enjoy the freedom to work from anywhere.   \n\nJump Desktop is a remote desktop application that lets you securely connect to any computer in the world. Compatible with both RDP and VNC, Jump Desktop is secure, reliable and very easy to set up. Jump Desktop also supports our own, high performance, next generation remote desktop protocol called Fluid Remote Desktop. \n\nEasy setup and reliable:\nJump Desktop is very easy to setup; anyone can do it! Just vi",
+      "url": "https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2",
+      "engagement_score": 92.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 1846,
+        "ios_score": 4.19,
+        "release_date": "2010-04-01",
+        "play_check": {
+          "status": "missing_on_android",
+          "closest_android": "Jump Desktop"
+        }
+      }
+    },
+    {
+      "id": "cfca1555f31024af43d5",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (VN)",
+      "signal_type": "chrome_extension_gap",
+      "market": "VN",
+      "platform_hint": "Chrome Extension",
+      "title": "[Chrome Ext | Tường 1/6 | 725 ratings] 'facebook export' — Posts Scraper - Export posts from Facebook Pages, Groups and More",
+      "summary": "Chrome Web Store (VN) từ khóa 'facebook export': Tổng 725 đánh giá trong Top 6, NHƯNG CHỈ CÓ 1/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [Comment Exporter for Faceboo (4.86★, 35 ratings) · Posts Exporter for Facebook (3.0★, 2 ratings) · Tagged Photo Exporter (4.88★, 674 ratings) · Posts Scraper - Export posts (3.6★, 5 ratings)]. Extension mẫu để làm sạch & ngon hơn: Posts Scraper - Export posts from Facebook Pages, Groups and More (3.6★, 5 ratings) — Extract and export posts from Facebook pages, groups, and accounts to CSV, JSON, and Excel.",
+      "url": "https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf",
+      "engagement_score": 92.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "query": "facebook export",
+        "total_ratings": 725,
+        "strong_ext_count": 1,
+        "target_ext": {
+          "id": "pcgmeaboohehcdfhgpjccdjmoephandf",
+          "name": "Posts Scraper - Export posts from Facebook Pages, Groups and More",
+          "score": 3.6,
+          "ratings": 5,
+          "desc": "Extract and export posts from Facebook pages, groups, and accounts to CSV, JSON, and Excel.",
+          "url": "https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf"
+        }
+      }
+    },
+    {
+      "id": "8fb07e0a4a804f74256d",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (US)",
+      "signal_type": "chrome_extension_gap",
+      "market": "US",
+      "platform_hint": "Chrome Extension",
+      "title": "[Chrome Ext | Tường 2/6 | 2,372 ratings] 'bulk image downloader' — Bulk Image Downloader",
+      "summary": "Chrome Web Store (US) từ khóa 'bulk image downloader': Tổng 2,372 đánh giá trong Top 6, NHƯNG CHỈ CÓ 2/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [Bulk Image Downloader (4.92★, 640 ratings) · Bulk Image Downloader - ImgH (4.68★, 19 ratings) · Bulk Image Downloader (3.48★, 465 ratings) · Bulk Image Downloader (4.0★, 28 ratings)]. Extension mẫu để làm sạch & ngon hơn: Bulk Image Downloader (3.48★, 465 ratings) — Integrates Bulk Image Downloader (a Windows only app that must be installed separately) with Chrome",
+      "url": "https://chromewebstore.google.com/detail/facoldpeadablbngjnohbmgaehknhcaj",
+      "engagement_score": 92.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "query": "bulk image downloader",
+        "total_ratings": 2372,
+        "strong_ext_count": 2,
+        "target_ext": {
+          "id": "facoldpeadablbngjnohbmgaehknhcaj",
+          "name": "Bulk Image Downloader",
+          "score": 3.48,
+          "ratings": 465,
+          "desc": "Integrates Bulk Image Downloader (a Windows only app that must be installed separately) with Chrome",
+          "url": "https://chromewebstore.google.com/detail/facoldpeadablbngjnohbmgaehknhcaj"
+        }
+      }
+    },
+    {
+      "id": "2d5ac372de0f8e3f842a",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (US)",
+      "signal_type": "chrome_extension_gap",
+      "market": "US",
+      "platform_hint": "Chrome Extension",
+      "title": "[Chrome Ext | Tường 0/6 | 11,502 ratings] 'video speed controller' — Video Speed Controller",
+      "summary": "Chrome Web Store (US) từ khóa 'video speed controller': Tổng 11,502 đánh giá trong Top 6, NHƯNG CHỈ CÓ 0/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [Video Speed Controller (4.11★, 4547 ratings) · Super Video Speed Controller (4.31★, 237 ratings) · HTML5 Video Speed Control (4.4★, 1305 ratings) · Global Speed - Video Speed C (4.48★, 876 ratings)]. Extension mẫu để làm sạch & ngon hơn: Video Speed Controller (4.11★, 4547 ratings) — Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts",
+      "url": "https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk",
+      "engagement_score": 92.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "query": "video speed controller",
+        "total_ratings": 11502,
+        "strong_ext_count": 0,
+        "target_ext": {
+          "id": "nffaoalbilbmmfgbnbgppjihopabppdk",
+          "name": "Video Speed Controller",
+          "score": 4.11,
+          "ratings": 4547,
+          "desc": "Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts",
+          "url": "https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk"
+        }
+      }
+    },
+    {
+      "id": "3e43b257336b0bf10f00",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/appideas",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "Both",
+      "title": "[r/appideas] What is a small, annoying problem in your daily routine that you wish a simple mobile app could solve?",
+      "summary": "Người dùng trên r/appideas đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (0 pts, 8 bình luận). Tín hiệu: direct request. Nội dung gốc: Hey everyone,\n\nI am a mobile app developer looking to build my next practical app, and I want to make something people actually need instead of guessing.\n\nInstead of a huge, bloated platform, I want to focus on a clean, lightweight app that solves one real annoyance well.\n\n* What is something you currently track in a messy spreadsheet or notes app?\n* What daily task feels way harder than it should be on your phone?\n* Have you ever searched the App Store or Play Store for a specific tool and been disappointed by what was available?\n\nDrop any small frustration or idea below. Happy to share updates if I end up building one of them!",
+      "url": "https://www.reddit.com/r/AppIdeas/comments/1ymvk29/what_is_a_small_annoying_problem_in_your_daily/",
+      "engagement_score": 89.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "appideas",
+        "upvotes": 0,
+        "comments": 8,
+        "matched_signals": []
+      }
+    },
+    {
+      "id": "e6a9e55c490f860b2f12",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 2/6 (VN)",
+      "signal_type": "open_wall_opportunity",
+      "market": "VN",
+      "platform_hint": "Android",
+      "title": "[TƯỜNG 2/6 | Cầu 10.7M | VN] 'lịch cắt điện' — EVN CSKH",
+      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'lịch cắt điện': Tường Top 6 CHỈ CÓ 2/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.33★, NHƯNG TỔNG CẦU RẤT LỚN: 10.7M lượt tải! Top 5 thực tế màn hình đầu: [Lịch Cắt Điện Cả Nước (16K, 4.62★) · EVN CSKH (3.1M, 4.07★) · Lịch Vũ Trụ (11K, 4.8★) · Âm lịch Việt Nam (2.1M, 4.51★) · CalendarDC: Lịch Việt 2027 (72K, 3.32★)]. App yếu mẫu: EVN CSKH (3.1M, 4.07★, ra 19 thg 11, 2025). Lỗi bị chửi nhiều nhất: lỗi. Review 1-2★: [1★] Cài đặt ứng dụng để theo dõi số điện dùng hàng ngày mà rất nhiều ngày không hiển thị. Bên điện lực cũng không khắc phục. Cài app này cũng vô dụng .Quá chán | [1★] Cứ \"gián đoạn truyền dữ liệu\" là sao? Một trong các chức năng của app lỗi mà các nhân viên kĩ thuật cũng không khắc phục. App quá tệ. Mọi người đừng tải về làm gì cho nặng máy thêm. Tôi gỡ đây!!! | [1★] 1 tháng cúp điện 2 lần ngày chủ nhật thì tày rồi | [1★] Tệ, rất tệ. Không xem được tiền điện qua tin nhắn nữa mà phải xem trên app này,phải buộc tải app, đã kích hoạt smart OTP r mà vẫn ko liên kết khách hàng được. Đề nghị nên xem xét lại không phải 1 cá nhân bị giố | [1★] app mới cài vào được 1 ngày giờ vào app không đăng nhập được cứ đứng yên hiện lên không tri cập được máy chủ | [1★] lỗi mạng liên tục app chẳng ra gì",
+      "url": "https://play.google.com/store/apps/details?id=com.evn.cskh.vn",
+      "engagement_score": 88.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "head_keyword": "lịch cắt điện",
+        "wall_count": 2,
+        "top6_demand": 10654574,
+        "avg_top6_score": 4.33,
+        "app_id": "com.evn.cskh.vn",
+        "top_pain_terms": [
+          "lỗi"
+        ]
+      }
+    },
+    {
+      "id": "1eb2e08a100c2a5a9c88",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/androidapps",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "Android",
+      "title": "[r/androidapps] Find an app",
+      "summary": "Người dùng trên r/androidapps đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 0 bình luận). Tín hiệu: looking for, android. Nội dung gốc: Hello, I'm looking for an Android 2.3 launcher app (APK) or an app that's 100% compatible with Android 17 on the Poco X8 Pro and completely free. I would be very grateful.",
+      "url": "https://www.reddit.com/r/androidapps/comments/1ym7r20/find_an_app/",
+      "engagement_score": 87.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "androidapps",
+        "upvotes": 1,
+        "comments": 0,
+        "matched_signals": [
+          "looking for",
+          "android"
+        ]
+      }
+    },
+    {
+      "id": "114bd098e71cf4e2fb8d",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/selfhosted",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "WebApp / PWA",
+      "title": "[r/selfhosted] [ Removed by moderator ]",
+      "summary": "Người dùng trên r/selfhosted đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (6 pts, 4 bình luận). Tín hiệu: automate, automatically, notification. Nội dung gốc: Hi everyone,\n\nWe've just released Portabase 1.38, one of our biggest updates so far, introducing Point-in-Time Recovery (PITR) for PostgreSQL, a complete audit logging system, new data sources, and major security improvements!\n\n**This release is accompanied by Portabase Agent 1.29. Make sure to update both your dashboard and agents to take full advantage of the new features and improvements across the Portabase ecosystem.**\n\nRepository: [https://github.com/Portabase/portabase](https://github.com/Portabase/portabase) (Any star would be amazing ❤️)\n\nAgent repository: [https://github.com/Portabase/agent](https://github.com/Portabase/agent)\n\nWebsite/docs: [https://portabase.io](https://portabase.io/)\n\n**What is Portabase?**\n\nFor those unfamiliar with Portabase, it's an open-source, self-hostable backup and restore platform designed for data retention, disaster recovery, and standardized migrations.\n\nPortabase supports multiple data sources (including PostgreSQL, MySQL, MariaDB, MongoDB, Firebird, Files, Microsoft SQL Server, Redis, and Docker volumes), multiple storage backends (S3, SFTP, WebDAV, SMB, etc.), and a wide range of notification providers (Discord, ntfy, Gotify, Slack, etc.",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1yn2c4t/removed_by_moderator/",
+      "engagement_score": 87.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "selfhosted",
+        "upvotes": 6,
+        "comments": 4,
+        "matched_signals": [
+          "automate",
+          "automatically",
+          "notification"
+        ]
+      }
+    },
+    {
+      "id": "1f163f3d4891060ea789",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #1] Hermes Mobile",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Hermes Mobile. Mô tả: The official Hermes Agent app for iOS and Android Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/hermes-4",
+      "engagement_score": 84.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 1
+      }
+    },
+    {
+      "id": "f510f6ab2c26528ea5a9",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #2] LayerPx",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): LayerPx. Mô tả: From messy ideas to a plan tree for solo or team work Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/layer-4",
+      "engagement_score": 83.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 2
+      }
+    },
+    {
+      "id": "6306495eddf425abf3f6",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #3] Plumbline",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Plumbline. Mô tả: See what an MCP server really does before you connect it Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/plumbline",
+      "engagement_score": 81.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 3
+      }
+    },
+    {
+      "id": "805e9ce84b25e09a5b91",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/appideas",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "WebApp",
+      "title": "[r/appideas] Some idea for you. I think…",
+      "summary": "Người dùng trên r/appideas đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 1 bình luận). Tín hiệu: shortcut. Nội dung gốc: Hey, guys. Here’s an idea for you: something like Niri (a scrollable tiling window manager for Linux, for those who don’t know), but for web browsers (Firefox/Chromium) instead of an operating system.    \nI’m tired of having tons of tabs arranged in a traditional tab bar. I think it would be really nice to have an infinite canvas where tabs are spatially arranged and can be navigated using keyboard shortcuts, both horizontally and vertically.    \nI also think performance optimization would be worth considering, since many tabs would potentially need to be rendered simultaneously when the user zooms out to get a quick overview of the entire canvas.",
+      "url": "https://www.reddit.com/r/AppIdeas/comments/1ylhzbp/some_idea_for_you_i_think/",
+      "engagement_score": 80.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "appideas",
+        "upvotes": 1,
+        "comments": 1,
+        "matched_signals": [
+          "shortcut"
+        ]
+      }
+    },
+    {
+      "id": "8cc050df21adceb7bece",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #4] Keyplar",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Keyplar. Mô tả: License keys, downloads & a customer portal for Stripe Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/keyplar",
+      "engagement_score": 80.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 4
+      }
+    },
+    {
+      "id": "8fc3403d3f4634da50be",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #5] OneStats",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): OneStats. Mô tả: 37 million official statistics on a 3D globe, free API Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/onestats",
+      "engagement_score": 78.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 5
+      }
+    },
+    {
+      "id": "96074e277fcf9f545a21",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/chrome_extensions",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "WebApp",
+      "title": "[r/chrome_extensions] did the linguist extension text to speech function stop working for anyone else too?",
+      "summary": "Người dùng trên r/chrome_extensions đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (2 pts, 3 bình luận). Tín hiệu: extension. Nội dung gốc: did the linguist extension text to speech function stop working for anyone else too?",
+      "url": "https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/",
+      "engagement_score": 78.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "chrome_extensions",
+        "upvotes": 2,
+        "comments": 3,
+        "matched_signals": [
+          "extension"
+        ]
+      }
+    },
+    {
+      "id": "a5ee040ee4f3b5015853",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #6] Gemini Decision 2",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Gemini Decision 2. Mô tả: Faster multimodal decisions, tied #1 on AA Decision Index Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "engagement_score": 77.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 6
+      }
+    },
+    {
+      "id": "3b9d3124ccf7c354ed66",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/selfhosted",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "WebApp / PWA",
+      "title": "[r/selfhosted] Existing app to unify jellyfin, qbit, arr stack, seerr (no ai slop) ?",
+      "summary": "Người dùng trên r/selfhosted đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 1 bình luận). Tín hiệu: recommend. Nội dung gốc: Do you have a solid app to recommend in order to monitor apps related to a multimedia server ?\n\nWe see so many vibecoded apps about it that its complicated to know which is serious and which is slop.",
+      "url": "https://www.reddit.com/r/selfhosted/comments/1yn4441/existing_app_to_unify_jellyfin_qbit_arr_stack/",
+      "engagement_score": 75.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "selfhosted",
+        "upvotes": 1,
+        "comments": 1,
+        "matched_signals": [
+          "recommend"
+        ]
+      }
+    },
+    {
+      "id": "8bd5112dc87a1ac89be7",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #7] SideChime",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): SideChime. Mô tả: Find your next customers in social conversations Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/sidechime",
+      "engagement_score": 75.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 7
+      }
+    },
+    {
+      "id": "87867b011cf6ba847c4c",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/chrome_extensions",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "WebApp",
+      "title": "[r/chrome_extensions] My Chrome extension got most of its installs from Romania, and 87% show an \"Other\" OS. Any idea why?",
+      "summary": "Người dùng trên r/chrome_extensions đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 0 bình luận). Tín hiệu: extension. Nội dung gốc: My Chrome extension got most of its installs from Romania, and 87% show an \"Other\" OS. Any idea why?",
+      "url": "https://www.reddit.com/r/chrome_extensions/comments/1yn8i5k/my_chrome_extension_got_most_of_its_installs_from/",
+      "engagement_score": 74.5,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "chrome_extensions",
+        "upvotes": 1,
+        "comments": 0,
+        "matched_signals": [
+          "extension"
+        ]
+      }
+    },
+    {
+      "id": "d23d2883b173b15d38d1",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #8] Madiroom Studio",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Madiroom Studio. Mô tả: AI multitrack MIDI studio for DAWs, Synth V & Suno Cover Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/madiroom-studio",
+      "engagement_score": 74.0,
+      "collected_at": "2026-12-18T04:25:53Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 8
+      }
+    },
     {
       "id": "5305cb1056690769f32b",
       "source_bot": "pain_hunter_bot",
@@ -1636,7 +3053,7 @@
       "collected_at": "2026-12-17T05:02:01Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 5831,
+        "stars": 5902,
         "language": "TypeScript",
         "topics": [
           "ai-agent",
@@ -1683,12 +3100,12 @@
       "title": "[r/shortcuts] Does anyone have an easy to use shortcut to save videos/ photos from instagram to iphone?",
       "summary": "Người dùng trên r/shortcuts đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (2 pts, 5 bình luận). Tín hiệu: shortcut. Nội dung gốc: I downloaded one but it had so many questions and then after it didn’t work, I used to have one that worked very good but for some reason decided to stop. I would highly appreciate some suggestions",
       "url": "https://www.reddit.com/r/shortcuts/comments/1ym6xeq/does_anyone_have_an_easy_to_use_shortcut_to_save/",
-      "engagement_score": 95.0,
+      "engagement_score": 95.5,
       "collected_at": "2026-12-17T05:02:01Z",
       "analyzed": 1,
       "metadata": {
         "subreddit": "shortcuts",
-        "upvotes": 2,
+        "upvotes": 3,
         "comments": 5,
         "matched_signals": [
           "shortcut"
@@ -1733,8 +3150,8 @@
       "metadata": {
         "head_keyword": "xem camera ip",
         "wall_count": 1,
-        "top6_demand": 74182165,
-        "avg_top6_score": 3.73,
+        "top6_demand": 107400552,
+        "avg_top6_score": 3.79,
         "app_id": "com.kapron.ap.aicamview.tv",
         "top_pain_terms": [
           "ad",
@@ -1998,13 +3415,13 @@
       "analyzed": 1,
       "metadata": {
         "query": "amazon price tracker",
-        "total_ratings": 5443,
+        "total_ratings": 5446,
         "strong_ext_count": 0,
         "target_ext": {
           "id": "neebplgakaahbhdphmkckjjcegoiijjo",
           "name": "Keepa - Amazon Price Tracker",
           "score": 3.67,
-          "ratings": 5252,
+          "ratings": 5255,
           "desc": "Adds price history charts and the option to be alerted on price drops to all supported Amazon sites.",
           "url": "https://chromewebstore.google.com/detail/neebplgakaahbhdphmkckjjcegoiijjo"
         }
@@ -2048,7 +3465,7 @@
       "metadata": {
         "head_keyword": "chấm công",
         "wall_count": 2,
-        "top6_demand": 1027304,
+        "top6_demand": 1028065,
         "avg_top6_score": 4.32,
         "app_id": "vn.greenapp.worktrack",
         "top_pain_terms": [
@@ -2166,13 +3583,13 @@
       "analyzed": 1,
       "metadata": {
         "query": "lazada",
-        "total_ratings": 384,
+        "total_ratings": 388,
         "strong_ext_count": 1,
         "target_ext": {
           "id": "mgibnbelkfjiljlimjcmaomokehnngfl",
           "name": "AiPrice Search by Image for Lazada",
           "score": 4.91,
-          "ratings": 324,
+          "ratings": 328,
           "desc": "AiPrice.com -- Price Tracking on Lazada.",
           "url": "https://chromewebstore.google.com/detail/mgibnbelkfjiljlimjcmaomokehnngfl"
         }
@@ -2228,13 +3645,13 @@
       "title": "[r/appideas] I’m thinking about building an app that isn’t easy to recreate with a few AI prompts and costs me almost nothing to maintain. Do you think it’s a good idea? Would you keep it free or try to make some money from it? If so, how?",
       "summary": "Người dùng trên r/appideas đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (0 pts, 17 bình luận). Tín hiệu: direct request. Nội dung gốc: I’m thinking about building an app that isn’t easy to recreate with a few AI prompts and costs me almost nothing to maintain. Do you think it’s a good idea? Would you keep it free or try to make some money from it? If so, how?",
       "url": "https://www.reddit.com/r/AppIdeas/comments/1ymfmoi/im_thinking_about_building_an_app_that_isnt_easy/",
-      "engagement_score": 83.0,
+      "engagement_score": 84.0,
       "collected_at": "2026-12-17T05:02:01Z",
       "analyzed": 1,
       "metadata": {
         "subreddit": "appideas",
         "upvotes": 0,
-        "comments": 17,
+        "comments": 18,
         "matched_signals": []
       }
     },
@@ -2415,7 +3832,7 @@
       "url": "https://trends.google.com/trending?geo=VN",
       "engagement_score": 72.0,
       "collected_at": "2026-12-17T05:02:01Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "matched_tech_trends": [
           "giá vàng sjc (200+)"
@@ -2438,7 +3855,7 @@
       "metadata": {
         "subreddit": "androidapps",
         "upvotes": 2,
-        "comments": 6,
+        "comments": 8,
         "matched_signals": [
           "looking for",
           "recommend",
@@ -2756,7 +4173,7 @@
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 10208,
+        "stars": 10509,
         "language": "Python",
         "topics": [
           "ccpa",
@@ -2785,7 +4202,7 @@
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 7184,
+        "stars": 7532,
         "language": "Python",
         "topics": [
           "abliterated",
@@ -2808,13 +4225,13 @@
       "market": "US",
       "platform_hint": "Android App",
       "title": "[GitHub 8606★ | C] LewisOrton/tailremote",
-      "summary": "Repo mới tạo trong 30 ngày đạt 8606★ (C). Topics: hevc, hyprland, linux, low-latency, macos, omarchy. Mô tả: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
+      "summary": "Repo mới tạo trong 30 ngày đạt 10403★ (C). Topics: hevc, hyprland, linux, low-latency, macos, omarchy. Mô tả: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
       "url": "https://github.com/LewisOrton/tailremote",
       "engagement_score": 98.0,
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 9145,
+        "stars": 10403,
         "language": "C",
         "topics": [
           "hevc",
@@ -2843,7 +4260,7 @@
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 3651,
+        "stars": 3670,
         "language": "Python",
         "topics": [
           "ai-video-clipper",
@@ -2872,7 +4289,7 @@
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 4042,
+        "stars": 4062,
         "language": "Rust",
         "topics": [],
         "category": "On-device AI / Audio / Video (>100★)"
@@ -2892,7 +4309,7 @@
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 3016,
+        "stars": 3024,
         "language": "Rust",
         "topics": [
           "cli",
@@ -2921,7 +4338,7 @@
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 1553,
+        "stars": 1584,
         "language": "Rust",
         "topics": [
           "3d",
@@ -3008,7 +4425,7 @@
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 718,
+        "stars": 737,
         "language": "JavaScript",
         "topics": [
           "audio",
@@ -3193,6 +4610,29 @@
       }
     },
     {
+      "id": "6a552aff42955fa07051",
+      "source_bot": "pain_hunter_bot",
+      "source_name": "Reddit r/appideas",
+      "signal_type": "reddit_missing_app_request",
+      "market": "US",
+      "platform_hint": "Android",
+      "title": "[r/appideas] Building in public: I launched my cinematic color grading app, and I'm giving early users free lifetime access.",
+      "summary": "Người dùng trên r/appideas đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 0 bình luận). Tín hiệu: automatically, android. Nội dung gốc: Filmi is an Android app that automatically color grades your photos with looks inspired by movies and games like GTA V, Dune and more.  \nV1 is live, and I'm planning to release V2 in the next two days with 50+ additional cinematic filters, including Interstellar.  \nAs a solo developer, I'd love to get some early feedback. Anyone who downloads the app and comments below will receive free lifetime access.  \nhttps://play.google.com/store/apps/details?id=com.app.watchdog&pcampaignid=web\\_share",
+      "url": "https://www.reddit.com/r/AppIdeas/comments/1ymad35/building_in_public_i_launched_my_cinematic_color/",
+      "engagement_score": 96.0,
+      "collected_at": "2026-12-16T15:50:37Z",
+      "analyzed": 1,
+      "metadata": {
+        "subreddit": "appideas",
+        "upvotes": 0,
+        "comments": 9,
+        "matched_signals": [
+          "automatically",
+          "android"
+        ]
+      }
+    },
+    {
       "id": "967f16fb8d9397fa1387",
       "source_bot": "store_clone_bot",
       "source_name": "Play Tường Yếu 1/6 (VN)",
@@ -3235,7 +4675,7 @@
       "metadata": {
         "head_keyword": "quản lý bán hàng",
         "wall_count": 1,
-        "top6_demand": 312358,
+        "top6_demand": 312392,
         "avg_top6_score": 4.6,
         "app_id": "net.citigo.kiotviet.fnb.manager",
         "top_pain_terms": [
@@ -3414,29 +4854,6 @@
       }
     },
     {
-      "id": "6a552aff42955fa07051",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/appideas",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/appideas] Building in public: I launched my cinematic color grading app, and I'm giving early users free lifetime access.",
-      "summary": "Người dùng trên r/appideas đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 0 bình luận). Tín hiệu: automatically, android. Nội dung gốc: Filmi is an Android app that automatically color grades your photos with looks inspired by movies and games like GTA V, Dune and more.  \nV1 is live, and I'm planning to release V2 in the next two days with 50+ additional cinematic filters, including Interstellar.  \nAs a solo developer, I'd love to get some early feedback. Anyone who downloads the app and comments below will receive free lifetime access.  \nhttps://play.google.com/store/apps/details?id=com.app.watchdog&pcampaignid=web\\_share",
-      "url": "https://www.reddit.com/r/AppIdeas/comments/1ymad35/building_in_public_i_launched_my_cinematic_color/",
-      "engagement_score": 94.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "appideas",
-        "upvotes": 0,
-        "comments": 7,
-        "matched_signals": [
-          "automatically",
-          "android"
-        ]
-      }
-    },
-    {
       "id": "ed452e776eff2025a78a",
       "source_bot": "store_clone_bot",
       "source_name": "App Store VN (968★)",
@@ -3474,7 +4891,7 @@
       "analyzed": 1,
       "metadata": {
         "query": "facebook video downloader",
-        "total_ratings": 1681,
+        "total_ratings": 1665,
         "strong_ext_count": 0,
         "target_ext": {
           "id": "jnlfiinenhhbenihclpgladoijjfbgee",
@@ -3931,13 +5348,13 @@
           "web tính thời gian giải rubik",
           "web tính điểm ueh",
           "web tính calo giảm cân",
-          "web tính calo thức ăn",
           "web tính điểm gpa đại học",
+          "web tính calo thức ăn",
           "web tính điểm",
           "web tính điểm ussh",
           "web tính bmi",
           "web tính thời gian học",
-          "web tính điểm hcmus"
+          "web tính gpa"
         ]
       }
     },
@@ -3967,10 +5384,7 @@
           "công cụ pdf online",
           "công cụ marketing online",
           "công cụ dịch online",
-          "công cụ ai online",
-          "công cụ tính tiền điện online",
-          "công cụ tính tiền nước online",
-          "công cụ tính tiền thai sản online"
+          "công cụ ai online"
         ]
       }
     },
@@ -3991,26 +5405,26 @@
         "seed": "tra cứu ",
         "lang": "vi",
         "suggestions": [
-          "tra cứu mã số thuế",
-          "tra cứu số điện thoại ở mỹ",
           "tra cứu mã số thuế cá nhân",
+          "tra cứu mã số thuế",
           "tra cứu thông tin người nộp thuế",
-          "tra cứu phạt nguội",
           "tra cứu nợ thuế",
           "tra cứu thuế",
-          "tra cứu nợ thuế cá nhân bằng cccd",
+          "tra cứu thuế việt nam",
           "tra cứu nợ thuế cá nhân online",
-          "tra cứu bảo hiểm y tế",
-          "tra cứu tính tiền điện",
-          "tra cứu tính tiền bảo hiểm xã hội",
-          "tra cứu hóa đơn máy tính tiền",
-          "tra cứu hóa đơn máy tính tiền trên hoadondientu",
-          "tra cứu hóa đơn máy tính tiền vnpt",
-          "tra cứu hóa đơn máy tính tiền bị lỗi",
-          "tra cứu hóa đơn từ máy tính tiền",
-          "tra cứu hóa đơn xuất từ máy tính tiền",
-          "cách tra cứu hóa đơn máy tính tiền",
-          "tra cứu hóa đơn điện tử máy tính tiền"
+          "tra cứu nợ thuế cá nhân",
+          "tra cứu mã số thuế cá nhân bằng cccd",
+          "tra cứu nợ thuế doanh nghiệp",
+          "tra cứu xe máy vi phạm",
+          "tra cứu xe máy bị mất cắp",
+          "tra cứu xe máy vi phạm giao thông",
+          "tra cứu xe máy chính chủ",
+          "tra cứu xe máy qua biển số",
+          "tra cứu xe máy theo biển số",
+          "tra cứu xe máy có bị phạt nguội hay không",
+          "tra cứu xe máy phạt nguội hà nội",
+          "tra cứu xe máy đã đăng ký",
+          "tra cứu xe máy bị phạt"
         ]
       }
     },
@@ -4061,15 +5475,15 @@
         "lang": "vi",
         "suggestions": [
           "app dịch màn hình máy tính",
+          "app dịch màn hình khi chơi game",
           "app dịch màn hình điện thoại",
-          "app dịch màn hình trực tiếp pc",
           "app dịch màn hình android",
-          "app dịch màn hình ios",
-          "app dịch màn hình chơi game",
           "app dịch màn hình game pc",
-          "app dịch màn hình đọc truyện",
           "app dịch màn hình khi chơi game android",
-          "app dịch màn hình game"
+          "app dịch màn hình cho iphone",
+          "app dịch màn hình game",
+          "app dịch màn hình trực tiếp pc",
+          "app dịch màn hình trực tiếp"
         ]
       }
     },
@@ -4081,7 +5495,7 @@
       "market": "VN",
       "platform_hint": "Android",
       "title": "[Nhu cầu tìm kiếm VN] 'phần mềm quản lý' (16 cụm từ thật)",
-      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'phần mềm quản lý' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): phần mềm quản lý cán bộ công chức viên chức | phần mềm quản lý hồ sơ cán bộ công chức viên chức | phần mềm quản lý đoàn viên | phần mềm quản lý hồ sơ cán bộ công chức viên chức tphcm | phần mềm quản lý bán hàng | phần mềm quản lý cán bộ ccvc vnpt | phần mềm quản lý kho | phần mềm quản lý ccvc cần thơ | phần mềm quản lý cán bộ công chức | phần mềm quản lý nhân sự | phần mềm quản lý tính tiền | phần mềm quản lý tính tiền quán cafe | phần mềm tính tiền quản lý bán hàng miễn phí | phần mềm quản lý xe máy điện vinfast | phần mềm quản lý xe máy | phần mềm quản lý xe máy vinfast | phần mềm quản lý bán xe máy | phần mềm quản lý thuê xe máy | phần mềm quản lý cửa hàng xe máy | phần mềm quản lý sửa chữa xe máy",
+      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'phần mềm quản lý' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): phần mềm quản lý cán bộ công chức viên chức | phần mềm quản lý hồ sơ cán bộ công chức viên chức | phần mềm quản lý đoàn viên | phần mềm quản lý hồ sơ cán bộ công chức viên chức tphcm | phần mềm quản lý bán hàng | phần mềm quản lý cán bộ ccvc vnpt | phần mềm quản lý kho | phần mềm quản lý ccvc cần thơ | phần mềm quản lý nhân sự | phần mềm quản lý cán bộ bộ tài chính | phần mềm quản lý xe máy điện vinfast | phần mềm quản lý xe máy | phần mềm quản lý xe máy vinfast | phần mềm quản lý bán xe máy | phần mềm quản lý thuê xe máy | phần mềm quản lý cửa hàng xe máy | phần mềm quản lý sửa chữa xe máy | phần mềm quản lý gara ô tô xe máy lucky gara | phần mềm quản lý bán hàng phụ tùng xe máy | phần mềm quản lý cửa hàng sửa chữa xe máy",
       "url": "https://www.google.com/search?q=ph%E1%BA%A7n+m%E1%BB%81m+qu%E1%BA%A3n+l%C3%BD",
       "engagement_score": 78.0,
       "collected_at": "2026-12-16T15:50:37Z",
@@ -4098,18 +5512,18 @@
           "phần mềm quản lý cán bộ ccvc vnpt",
           "phần mềm quản lý kho",
           "phần mềm quản lý ccvc cần thơ",
-          "phần mềm quản lý cán bộ công chức",
           "phần mềm quản lý nhân sự",
-          "phần mềm quản lý tính tiền",
-          "phần mềm quản lý tính tiền quán cafe",
-          "phần mềm tính tiền quản lý bán hàng miễn phí",
+          "phần mềm quản lý cán bộ bộ tài chính",
           "phần mềm quản lý xe máy điện vinfast",
           "phần mềm quản lý xe máy",
           "phần mềm quản lý xe máy vinfast",
           "phần mềm quản lý bán xe máy",
           "phần mềm quản lý thuê xe máy",
           "phần mềm quản lý cửa hàng xe máy",
-          "phần mềm quản lý sửa chữa xe máy"
+          "phần mềm quản lý sửa chữa xe máy",
+          "phần mềm quản lý gara ô tô xe máy lucky gara",
+          "phần mềm quản lý bán hàng phụ tùng xe máy",
+          "phần mềm quản lý cửa hàng sửa chữa xe máy"
         ]
       }
     },
@@ -4147,26 +5561,26 @@
         "seed": "chrome extension to ",
         "lang": "en",
         "suggestions": [
-          "chrome extension to speed up video",
           "chrome extension to download youtube videos",
+          "chrome extension to speed up video",
           "chrome extension to block websites",
           "chrome extension to read text out loud",
-          "chrome extension to remove ai overview",
+          "chrome extension to turn off ai overview",
           "chrome extension to take screenshot of entire page",
           "chrome extension to download videos from any site",
           "chrome extension to block youtube shorts",
           "chrome extension to block youtube ads",
           "chrome extension to record screen and audio",
-          "chrome extension to calculate zomato spending",
-          "chrome extension to calculate pixels",
-          "chrome extension to find website technology",
-          "chrome extension to find linkedin email",
-          "chrome extension to find cheapest price",
-          "chrome extension to find color code",
-          "chrome extension to find locators",
-          "chrome extension to find discount codes",
-          "chrome extension to find email address",
-          "chrome extension to find font"
+          "chrome extension log to console",
+          "chrome extension log to file",
+          "chrome extension to record screen",
+          "chrome extension to record audio",
+          "chrome extension to record audio from browser",
+          "chrome extension to record google meet",
+          "chrome extension to record video",
+          "chrome extension to sign pdf",
+          "chrome extension to record zoom meeting",
+          "chrome extension to remember tabs"
         ]
       }
     },
@@ -4192,13 +5606,11 @@
           "free online tool to reduce pdf file size",
           "free online tool to extract audio from video",
           "free online tool to resize images",
-          "free online tool to make passport size photo",
           "free online tool to remove background noise from audio",
           "free online tool to merge videos",
           "free online tool to convert pdf to word",
           "free online tool to edit pdf",
-          "free online tool to find policies for deceased loved ones",
-          "percentage calculator is a free online tool to calculate percentages",
+          "free online tool to convert jpg to pdf",
           "free online tool to sign pdf",
           "free online tool to sign documents"
         ]
@@ -4221,16 +5633,7 @@
         "seed": "free online calculator for ",
         "lang": "en",
         "suggestions": [
-          "free online calculator for kids",
-          "free online calculator for calorie deficit",
-          "free online calculator for work hours",
-          "free online calculator with printable tape",
-          "free online calculator with tape",
-          "free online calculator with tape display",
-          "free online calculator to use",
-          "free online step calculator for weight loss",
-          "free online macro calculator for weight loss",
-          "free online calorie calculator for food"
+          "free online calculator for kids"
         ]
       }
     },
@@ -4253,24 +5656,24 @@
         "suggestions": [
           "is there an app that pays you to walk",
           "is there an app that actually pays you to walk",
-          "is there an app that can take your temperature",
           "is there an app that can take your blood pressure",
           "is there an app that pays you to charge your phone",
-          "is there an app that takes your blood pressure",
           "is there an app that pays you to scroll on tiktok",
+          "is there an app that takes your blood pressure",
           "is there an app that shows you who views your instagram profile",
-          "is there an app that takes your temperature",
           "is there an app that pays you to watch short dramas",
-          "is there an app that calculates calories from photos",
-          "is there an app that calculates calories",
-          "is there an app that calculates nutrition",
-          "is there an app that calculates distance",
-          "is there an app that calculates square footage",
-          "is there an app that calculates time",
-          "is there an app that calculates net carbs",
-          "is there an app that calculates protein",
-          "is there an app that calculates sales tax",
-          "is there an app that calculates your speed"
+          "is there an app that takes your temperature",
+          "is there an app that pays you to read books",
+          "is there an app that translates sign language",
+          "is there an app that teaches sign language",
+          "is there an app for login gov",
+          "how to login yes app",
+          "name of tracking app",
+          "can i log into cash app without the app",
+          "is there an app that remind you to drink water",
+          "is there an app that reminds you to do things",
+          "is there an app that reminds you to take your medicine",
+          "is there an app that reminds you to stand up"
         ]
       }
     },
@@ -4291,7 +5694,7 @@
         "seed": "android alternative to ",
         "lang": "en",
         "suggestions": [
-          "android alternative to airtag",
+          "android alternative to airtags",
           "android alternative to facetime",
           "android alternative to procreate",
           "android alternative to ipad mini",
@@ -4300,11 +5703,7 @@
           "android alternative to apple pay",
           "android alternative to forscore",
           "android alternative to google maps",
-          "android alternative to find my",
-          "android alternative to find my friends",
-          "android alternative to find my iphone",
-          "android alternative to find my phone",
-          "android alternative to apple find my"
+          "android alternative to airdrop"
         ]
       }
     },
@@ -4337,7 +5736,7 @@
       "url": "https://www.producthunt.com/products/opendive-2",
       "engagement_score": 74.0,
       "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 0,
+      "analyzed": 1,
       "metadata": {
         "rank": 8
       }
@@ -4364,6 +5763,16 @@
     }
   ],
   "runs": [
+    {
+      "id": 3,
+      "run_date": "2026-12-18T04:26:30Z",
+      "bots_run": "store,webext,pain,launch,radar",
+      "signals_fetched": 83,
+      "signals_new": 38,
+      "ideas_created": 12,
+      "status": "ok",
+      "notes": ""
+    },
     {
       "id": 2,
       "run_date": "2026-12-17T05:03:19Z",

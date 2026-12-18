@@ -1,8 +1,8 @@
-# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-17)
+# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-18)
 
-- **Thời gian cập nhật (UTC):** `2026-12-17 05:03 UTC`
-- **Tín hiệu quét phiên này:** `77` (mới: `37`)
-- **Đạt chuẩn (qua bài test Tường Top 6):** `32` *(Android Tường Yếu: `19` · Chrome Ext: `9` · WebApp/Hybrid: `5`)* | **Bị chặn Tường đặc/Ít cầu:** `3`
+- **Thời gian cập nhật (UTC):** `2026-12-18 04:26 UTC`
+- **Tín hiệu quét phiên này:** `83` (mới: `38`)
+- **Đạt chuẩn (qua bài test Tường Top 6):** `43` *(Android Tường Yếu: `25` · Chrome Ext: `14` · WebApp/Hybrid: `5`)* | **Bị chặn Tường đặc/Ít cầu:** `4`
 
 ---
 
@@ -15,31 +15,32 @@
 | 3 | **91** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | LinkedIn Scraper Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ahhkeamidjgdgbafglmkpgnnlhadibdg) |
 | 4 | **91** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | ADB WiFi Manager | [Reddit r/tasker](https://www.reddit.com/r/tasker/comments/1yk8ohw/project_share_automatic_adb_wifi_setup_connection/) |
 | 5 | **91** | Chrome Extension (Cửa rộng) | Chrome Extension | Global | AI Prompt Injector | [GitHub New (On-device AI / Audio / Video (>100★))](https://github.com/1276486/ZERO-X-Bypass-Jailbreak) |
-| 6 | **90** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Global (US) | Bluetooth Finder Pro | [Play Tường Yếu 2/6 (US)](https://play.google.com/store/apps/details?id=com.findmybluetooth.headset.headphones.devices) |
-| 7 | **90** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global (US) | Smart Alarm Manager | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1ylpa4l/thoughts_on_best_way_to_automate_toggling_alarms/) |
-| 8 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | Việt Nam | Automatic Zalo Translator | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/abeeejocabhdahopehakmmgmdfkbnemb) |
-| 9 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Shizuku ADB Manager | [Reddit r/automateuser](https://www.reddit.com/r/AutomateUser/comments/1ycydu3/shizuku_keeper_v596_persistent_shizuku_136/) |
-| 10 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Screen Translate AI | [Play Tường Yếu 0/6 (US)](https://play.google.com/store/apps/details?id=com.niven.translator) |
-| 11 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global + VN | Facebook Video Downloader | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/jnlfiinenhhbenihclpgladoijjfbgee) |
-| 12 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | Sheet Export Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ibpbagbedfnlepijbnjeanihpoohkocm) |
-| 13 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | TailRemote Companion | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote) |
-| 14 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | iOS -> Android Port | Việt Nam | Jump Desktop Android | [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2) |
-| 15 | **88** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Việt Nam | Chấm công đơn giản | [Play Tường Yếu 2/6 (VN)](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack) |
-| 16 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global + VN | Local AI Audio Cleaner | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/vovanphuc/HarmoChrono) |
-| 17 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global | App Category Sorter | [Reddit r/tasker](https://www.reddit.com/r/tasker/comments/1yjyhps/proof_of_concept_autosort_newly_installed_apps_by/) |
-| 18 | **87** | Chrome Extension (Cửa rộng) | Chrome Extension | Global | Social Media Downloader Extension | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1ylyjgp/reddit_gifs_videos_download/) |
-| 19 | **87** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | VN | Smart AC Remote | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.universal.ac.remote.control.air.conditioner) |
-| 20 | **87** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | VN | Construction Calc | [Play Tường Yếu 0/6 (VN)](https://play.google.com/store/apps/details?id=com.construction.calculator) |
-| 21 | **87** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | RatioCalc | [App Store VN (968★)](https://apps.apple.com/vn/app/resolutioner/id1563852783?uo=2) |
-| 22 | **86** | WebApp SEO / Micro-SaaS | WebApp / PWA | Việt Nam | Web Tính GPA | [Google Unmet Demand (VN)](https://www.google.com/search?q=web+t%C3%ADnh) |
-| 23 | **86** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Việt Nam | Dịch màn hình nhanh | [Google Unmet Demand (VN)](https://www.google.com/search?q=app+%C4%91%E1%BB%8Dc+th%C3%B4ng+b%C3%A1o) |
-| 24 | **86** | Chrome Extension (Cửa rộng) | Chrome Extension | Global (US) | AutoFill Pro | [App Store VN (22,452★)](https://www.reddit.com/r/chrome_extensions/comments/1ymu8yb/i_found_this_new_autofill_extension/) |
+| 6 | **90** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Smart Location Reminder | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yn2bi0/how_to_get_a_notification_reminder_only_on/) |
+| 7 | **90** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Global (US) | Bluetooth Finder Pro | [Play Tường Yếu 2/6 (US)](https://play.google.com/store/apps/details?id=com.findmybluetooth.headset.headphones.devices) |
+| 8 | **90** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global (US) | Smart Alarm Manager | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1ylpa4l/thoughts_on_best_way_to_automate_toggling_alarms/) |
+| 9 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | VN | Facebook Posts Scraper | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf) |
+| 10 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Tra Cứu Phạt Nguội | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic) |
+| 11 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | Việt Nam | Automatic Zalo Translator | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/abeeejocabhdahopehakmmgmdfkbnemb) |
+| 12 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Shizuku ADB Manager | [Reddit r/automateuser](https://www.reddit.com/r/AutomateUser/comments/1ycydu3/shizuku_keeper_v596_persistent_shizuku_136/) |
+| 13 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Screen Translate AI | [Play Tường Yếu 0/6 (US)](https://play.google.com/store/apps/details?id=com.niven.translator) |
+| 14 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global + VN | Facebook Video Downloader | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/jnlfiinenhhbenihclpgladoijjfbgee) |
+| 15 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | Sheet Export Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ibpbagbedfnlepijbnjeanihpoohkocm) |
+| 16 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | TailRemote Companion | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote) |
+| 17 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Dịch Màn Hình Pro | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen) |
+| 18 | **88** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Việt Nam | Lịch Cắt Điện Pro | [Play Tường Yếu 2/6 (VN)](https://play.google.com/store/apps/details?id=com.evn.cskh.vn) |
+| 19 | **88** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | Linguist TTS Fix | [Reddit r/chrome_extensions](https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/) |
+| 20 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | iOS -> Android Port | Việt Nam | Jump Desktop Android | [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2) |
+| 21 | **88** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Việt Nam | Chấm công đơn giản | [Play Tường Yếu 2/6 (VN)](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack) |
+| 22 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global + VN | Local AI Audio Cleaner | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/vovanphuc/HarmoChrono) |
+| 23 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global | App Category Sorter | [Reddit r/tasker](https://www.reddit.com/r/tasker/comments/1yjyhps/proof_of_concept_autosort_newly_installed_apps_by/) |
+| 24 | **87** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global (US) | Receipt Maker Pro | [Play Tường Yếu 1/6 (US)](https://play.google.com/store/apps/details?id=com.svgapps.android.receiptmaker) |
 
 ### Các kèo bị Wall-Killer v4 tự động đánh rớt (để bạn tham khảo khỏi mất công làm)
 
 - ~~WishList Sync~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'wishlist app' (US) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.44★ (Tổng cầu 7.8M): [Wishlist Maker - Listful (585K, 4.69★) · GoWish - Your Digital Wishlist (5.7M, 3.26★) · Giftful - Gift List & Wishlist (547K, 4.72★) · GiftList - Wishlist & Registry (48K, 4.92★) · Giftster: The Family Wish List (490K, 4.68★)].
 - ~~Calorie Photo Tracker~~ (`67/100` — **Tường đặc (5/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'calorie counter' (US) gặp ngay 5/6 app đạt ≥4.5★ (≥50K tải), TB 4.59★ (Tổng cầu 195.3M): [Calorie Counter - MyNetDiary (9.8M, 4.7★) · MyFitnessPal: Calorie Counter (137.8M, 4.41★) · Calorie Counter by Lose It! (21.8M, 4.61★) · Cronometer: Calorie Counter (6.7M, 4.55★) · BitePal: AI Calorie Counter (6.0M, 4.58★)].
 - ~~ProMovie Android~~ (`67/100` — **Tường đặc (4/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'quay phim chuyên' (VN) gặp ngay 4/6 app đạt ≥4.5★ (≥50K tải), TB 4.57★ (Tổng cầu 698.2M): [Quay video màn hình - AZ (121.5M, 4.84★) · Quay video màn hình: XRecorder (425.2M, 4.77★) · Trình ghi màn hình, Ghi video (115.2M, 4.7★) · Protake - Mobile Cinema Camera (4.4M, 4.33★) · Quay video màn hình (22.4M, 4.68★)].
+- ~~Gentle Alarm Clock~~ (`66/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'gentle alarm' (US) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.42★ (Tổng cầu 3712.5M): [Gentle Wakeup: Sun Alarm Clock (1.0M, 4.69★) · Alarmy - Alarm Clock & Sleep (53.4M, 4.67★) · Sleep as Android: Smart alarm (24.3M, 4.56★) · Gradual Alarm - Wakening (34K, 4.22★) · Alarm Clock Xtreme & Timer (84.3M, 4.49★)].
 
 ---
 
@@ -125,7 +126,23 @@
 - **Từ khóa ASO / SEO:** `ai prompt`, `prompt manager`, `claude assistant`, `gemini tool`
 - **Rủi ro & Cách né:** Vi phạm chính sách của các hãng AI, giải pháp: Chỉ làm công cụ quản lý, không làm tool bypass.
 
-### 6. Bluetooth Finder Pro — `90/100`
+### 6. Smart Location Reminder — `90/100`
+> Nhắc việc thông minh dựa trên địa điểm và lịch trình cụ thể, thay thế các shortcut phức tạp.
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 0/6 ≥4.5★)`
+- **Bằng chứng Top 6 thực tế:** XÁC MINH TƯỜNG YẾU — Gõ 'location reminder' (US) chỉ có 0/6 app đạt ≥4.5★ (TB 3.83★), tổng cầu Top 6 đạt 201K tải: [GPS Alarm - Location Reminder (34K, 4.07★) · Naplarm - Location / GPS Alarm (164K, 4.12★) · GeoMinders: Location Reminder (2K, 3.29★) · RemindMe: Location Reminders (30, 0.0★) · PlaceMemo - Location Reminders (230, 0.0★)].
+- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `19` · Cửa vào `18` · Giải pháp `18`
+- **Nguồn gốc:** [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yn2bi0/how_to_get_a_notification_reminder_only_on/)
+- **Nỗi đau & Cơ hội:** Người dùng Android hiện tại phải dùng các app quản lý tác vụ cồng kềnh hoặc tự viết script Tasker phức tạp chỉ để nhắc việc khi đến nơi vào những ngày cụ thể trong tuần. Các app hiện có thường quá nặng hoặc không hỗ trợ điều kiện thời gian (Thứ 4, Thứ 5) kết hợp địa điểm.
+- **Trích dẫn thực tế:** "I’m trying to set up a simple automation... but only on Wednesdays and Thursdays. What’s the easiest way to set this up?"
+- **Chiến lược thắng & kéo user:** Tập trung vào UI tối giản (Minimalist). Chỉ 3 bước: Chọn địa điểm -> Chọn ngày trong tuần -> Nhập nội dung nhắc. Đánh bại các app Tasker bằng sự đơn giản hóa (One-tap setup).
+- **Tính năng MVP (5–14 ngày):** Geofencing trigger · Lịch trình theo ngày trong tuần · Thông báo tùy chỉnh · Chế độ tiết kiệm pin
+- **Mô hình kiếm tiền:** Freemium (Giới hạn 3 địa điểm miễn phí, trả phí để không giới hạn)
+- **Tech Stack:** `Kotlin, Google Maps SDK, WorkManager`
+- **Từ khóa ASO / SEO:** `location reminder`, `geofence alert`, `task scheduler`, `smart notification`
+- **Rủi ro & Cách né:** Tiêu tốn pin nếu không tối ưu GPS. Giải pháp: Sử dụng Google Play Services Fused Location Provider.
+
+### 7. Bluetooth Finder Pro — `90/100`
 > Công cụ tìm thiết bị Bluetooth bị mất với giao diện sạch, không quảng cáo bẩn & không lừa đảo subscription.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Global (US)` | **Xác minh:** `Cửa mở vừa (Tường 2/6 ≥4.5★)`
@@ -141,7 +158,7 @@
 - **Từ khóa ASO / SEO:** `bluetooth finder`, `find my device`, `bluetooth scanner`, `lost headset finder`
 - **Rủi ro & Cách né:** Độ chính xác của tín hiệu Bluetooth phụ thuộc vào phần cứng điện thoại; né bằng cách thêm hướng dẫn hiệu chuẩn.
 
-### 7. Smart Alarm Manager — `90/100`
+### 8. Smart Alarm Manager — `90/100`
 > Tự động bật/tắt hàng loạt báo thức dựa trên vị trí hoặc NFC, giải quyết nỗi đau quên bật báo thức.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 1/6 ≥4.5★)`
@@ -157,7 +174,39 @@
 - **Từ khóa ASO / SEO:** `alarm manager`, `smart alarm`, `batch alarm`, `nfc alarm`
 - **Rủi ro & Cách né:** Hệ điều hành Android chặn background process; giải quyết bằng cách tối ưu hóa Foreground Service.
 
-### 8. Automatic Zalo Translator — `89/100`
+### 9. Facebook Posts Scraper — `89/100`
+> Xuất dữ liệu bài viết Facebook sang Excel/CSV chỉ với 1 cú click.
+
+- **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `VN` | **Xác minh:** `Chrome Ext (Tường 1/6)`
+- **Bằng chứng Top 6 thực tế:** Chrome Web Store 'facebook export': 725 đánh giá, chỉ 1/6 extension mạnh ≥4.6★ → Dễ lên Top hơn CH Play rất nhiều.
+- **Điểm 5 trục (/20):** Pain `17` · Tiền `18` · MVP `17` · Cửa vào `19` · Giải pháp `18`
+- **Nguồn gốc:** [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf)
+- **Nỗi đau & Cơ hội:** Người làm marketing/nghiên cứu thị trường cần lấy dữ liệu bài viết từ Group/Page Facebook nhưng công cụ hiện tại quá cũ, lỗi thời hoặc không hỗ trợ xuất file chuẩn.
+- **Trích dẫn thực tế:** "Extract and export posts from Facebook pages, groups, and accounts to CSV, JSON, and Excel."
+- **Chiến lược thắng & kéo user:** Xây dựng extension nhẹ, hỗ trợ xuất file Excel/CSV/JSON sạch, có tính năng lọc bài viết theo thời gian/tương tác.
+- **Tính năng MVP (5–14 ngày):** Scrape bài viết từ Page/Group · Xuất file Excel/CSV · Lọc bài viết · Hỗ trợ comment/like count
+- **Mô hình kiếm tiền:** Freemium (Giới hạn số lượng bài viết miễn phí)
+- **Tech Stack:** `JavaScript, DOM scraping, SheetJS`
+- **Từ khóa ASO / SEO:** `facebook export`, `facebook scraper`, `data extraction`, `marketing tool`
+- **Rủi ro & Cách né:** Facebook thay đổi giao diện thường xuyên, cần cập nhật liên tục.
+
+### 10. Tra Cứu Phạt Nguội — `89/100`
+> Tra cứu phạt nguội nhanh, chính xác, thông báo ngay khi có vi phạm mới.
+
+- **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Việt Nam` | **Xác minh:** `Khe hở thật (Tường 1/6 ≥4.5★)`
+- **Bằng chứng Top 6 thực tế:** XÁC MINH TƯỜNG YẾU — Gõ 'tra cứu phạt nguội' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 4.54★), tổng cầu Top 6 đạt 7.9M tải: [Kiểm Tra Phạt Nguội 2026 (33K, 4.79★) · VNeTraffic (7.2M, 4.07★) · Tra Cứu Phạt Nguội 2026 (572K, 4.65★) · Tra Cứu Phạt Nguội GT 2027 (7K, 4.44★) · Tra Cứu Phạt Nguội Ô Tô 2026 (10K, 4.92★)].
+- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `18` · Cửa vào `19` · Giải pháp `17`
+- **Nguồn gốc:** [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic)
+- **Nỗi đau & Cơ hội:** App hiện tại của nhà nước hoặc các bên thứ 3 thường xuyên lỗi đăng nhập, không tra cứu được hoặc UX quá phức tạp. Nhu cầu tra cứu nhanh là cực lớn.
+- **Trích dẫn thực tế:** "quên mk nhập mã otp r đổi mật khẩu không đc"; "app vô dụng, không dùng được, tra cứu phạt nguội nhưng không chọn được loại phương tiện"
+- **Chiến lược thắng & kéo user:** Tập trung vào UX đơn giản: chỉ cần nhập biển số, không cần đăng nhập rườm rà, thông báo đẩy khi có phạt nguội mới.
+- **Tính năng MVP (5–14 ngày):** Tra cứu theo biển số · Lưu biển số xe · Thông báo tự động · Hướng dẫn nộp phạt
+- **Mô hình kiếm tiền:** AdMob (quảng cáo không gây khó chịu) / Affiliate dịch vụ bảo hiểm
+- **Tech Stack:** `Flutter, API tích hợp từ cổng thông tin CSGT`
+- **Từ khóa ASO / SEO:** `tra cứu phạt nguội`, `phạt nguội`, `kiểm tra phạt nguội`, `phạt nguội ô tô`
+- **Rủi ro & Cách né:** Phụ thuộc vào dữ liệu từ cổng thông tin CSGT, cần cập nhật API thường xuyên.
+
+### 11. Automatic Zalo Translator — `89/100`
 > Tiện ích Chrome dịch tin nhắn Zalo Web tức thì, hỗ trợ 100+ ngôn ngữ.
 
 - **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `Việt Nam` | **Xác minh:** `Chrome Ext (Tường 1/6)`
@@ -173,7 +222,7 @@
 - **Từ khóa ASO / SEO:** `zalo`, `dịch zalo`, `zalo translator`, `zalo web`
 - **Rủi ro & Cách né:** Zalo thay đổi cấu trúc DOM của web; cần update extension thường xuyên.
 
-### 9. Shizuku ADB Manager — `89/100`
+### 12. Shizuku ADB Manager — `89/100`
 > Ứng dụng 1-chạm giúp quản lý Shizuku & ADB không cần PC, thay thế các flow Automate phức tạp.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Bọc Tool / Nhu Cầu Mới` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 0/6 ≥4.5★)`
@@ -189,7 +238,7 @@
 - **Từ khóa ASO / SEO:** `shizuku`, `adb wireless`, `no root`, `android automation`
 - **Rủi ro & Cách né:** Google thay đổi chính sách quyền truy cập hệ thống; giải pháp: tuân thủ nghiêm ngặt tài liệu Shizuku chính chủ.
 
-### 10. Screen Translate AI — `89/100`
+### 13. Screen Translate AI — `89/100`
 > Dịch màn hình thời gian thực không quảng cáo bẩn, tập trung vào trải nghiệm mượt mà.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 0/6 ≥4.5★)`
@@ -205,7 +254,7 @@
 - **Từ khóa ASO / SEO:** `screen translator`, `real-time translate`, `bubble translate`, `instant translation`
 - **Rủi ro & Cách né:** Google thay đổi chính sách Accessibility Service; giải pháp: tuân thủ nghiêm ngặt hướng dẫn của Google.
 
-### 11. Facebook Video Downloader — `89/100`
+### 14. Facebook Video Downloader — `89/100`
 > Tải video Facebook chất lượng cao, nhanh chóng, không lỗi thời.
 
 - **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `Global + VN` | **Xác minh:** `Chrome Ext (Tường 0/6)`
@@ -221,7 +270,7 @@
 - **Từ khóa ASO / SEO:** `facebook video downloader`, `fb video download`, `tải video facebook`, `save fb video`
 - **Rủi ro & Cách né:** Facebook thay đổi cơ chế bảo mật video; giải pháp: cập nhật thuật toán bắt link liên tục.
 
-### 12. Sheet Export Pro — `89/100`
+### 15. Sheet Export Pro — `89/100`
 > Xuất dữ liệu từ Gmail/Web sang Google Sheets trong 1 nốt nhạc.
 
 - **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `Global (US)` | **Xác minh:** `Chrome Ext (Tường 0/6)`
@@ -236,51 +285,3 @@
 - **Tech Stack:** `JavaScript, Google Sheets API`
 - **Từ khóa ASO / SEO:** `google sheets export`, `export to sheets`, `gmail to sheets`, `data automation`
 - **Rủi ro & Cách né:** Google thay đổi API; giải pháp: sử dụng OAuth2 chuẩn.
-
-### 13. TailRemote Companion — `89/100`
-> Mobile Companion cho TailRemote - điều khiển máy tính từ xa với độ trễ cực thấp qua Tailscale.
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Bọc Tool / Nhu Cầu Mới` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 0/6 ≥4.5★)`
-- **Bằng chứng Top 6 thực tế:** XÁC MINH TƯỜNG YẾU — Gõ 'remote desktop' (US) chỉ có 0/6 app đạt ≥4.5★ (TB 3.63★), tổng cầu Top 6 đạt 278.2M tải: [Chrome Remote Desktop (38.3M, 2.87★) · Windows App (13.0M, 4.38★) · AnyDesk Remote Desktop (107.5M, 2.77★) · RealVNC Viewer: Remote Desktop (8.1M, 3.9★) · TeamViewer Remote Control (110.0M, 4.4★)].
-- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `15` · Cửa vào `20` · Giải pháp `19`
-- **Nguồn gốc:** [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote)
-- **Nỗi đau & Cơ hội:** TailRemote đang hot trên GitHub (8600+ sao) nhưng chưa có app Android chính chủ. Người dùng cần một cách để điều khiển máy tính từ xa qua điện thoại một cách mượt mà.
-- **Trích dẫn thực tế:** "Need a mobile client for TailRemote"; "Is there an Android app for this?"
-- **Chiến lược thắng & kéo user:** Xây dựng app kết nối trực tiếp với giao thức của TailRemote. Đăng bài trên Reddit r/selfhosted và r/tailscale để kéo user.
-- **Tính năng MVP (5–14 ngày):** Kết nối qua Tailscale IP · Điều khiển chuột và bàn phím · Hỗ trợ stream màn hình độ trễ thấp · Cấu hình nhanh qua QR code
-- **Mô hình kiếm tiền:** Miễn phí (Open Source) hoặc thu phí hỗ trợ phát triển
-- **Tech Stack:** `Rust (FFI), Kotlin, Jetpack Compose`
-- **Từ khóa ASO / SEO:** `remote desktop`, `tailscale remote`, `điều khiển máy tính`, `remote access`
-- **Rủi ro & Cách né:** Phụ thuộc vào sự phát triển của repo gốc; giữ app linh hoạt để hỗ trợ các giao thức khác.
-
-### 14. Jump Desktop Android — `88/100`
-> Giải pháp điều khiển máy tính từ xa (RDP/VNC) mượt mà, ổn định cho Android.
-
-- **Nền tảng:** `iOS -> Android Port` | **Cơ hội:** `iOS Đông Khách -> Android` | **Thị trường:** `Việt Nam` | **Xác minh:** `Khe hở thật (Tường 1/6 ≥4.5★)`
-- **Bằng chứng Top 6 thực tế:** XÁC MINH TƯỜNG YẾU — Gõ 'remote desktop' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 3.97★), tổng cầu Top 6 đạt 278.2M tải: [Chrome Remote Desktop (38.3M, 3.58★) · Windows App (13.0M, 4.58★) · AnyDesk Remote Desktop (107.5M, 3.42★) · Remote Desktop Manager (1.4M, 3.37★) · RealVNC Viewer: Remote Desktop (8.1M, 4.37★)].
-- **Điểm 5 trục (/20):** Pain `18` · Tiền `19` · MVP `15` · Cửa vào `18` · Giải pháp `18`
-- **Nguồn gốc:** [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2)
-- **Nỗi đau & Cơ hội:** Jump Desktop trên iOS cực kỳ thành công (1840 ratings) nhưng không có bản Android chính chủ chất lượng tương đương. Người dùng Android đang phải dùng các app RDP kém chất lượng.
-- **Trích dẫn thực tế:** "Tại sao không có bản Android?"; "Các app RDP trên Android quá lag"
-- **Chiến lược thắng & kéo user:** Port tính năng từ iOS sang Android, tập trung vào giao thức Fluid (độc quyền của Jump) để tăng tốc độ kết nối.
-- **Tính năng MVP (5–14 ngày):** Hỗ trợ RDP/VNC · Giao thức Fluid · Giao diện tối ưu cho tablet · Bảo mật kết nối
-- **Mô hình kiếm tiền:** Paid App (giống iOS) hoặc Subscription
-- **Tech Stack:** `Kotlin + C++ (cho các giao thức kết nối)`
-- **Từ khóa ASO / SEO:** `remote desktop`, `rdp`, `vnc`, `điều khiển từ xa`
-- **Rủi ro & Cách né:** Độ phức tạp kỹ thuật cao; cần thời gian phát triển dài hơn 14 ngày.
-
-### 15. Chấm công đơn giản — `88/100`
-> App chấm công tập trung vào sự tối giản, tốc độ và ổn định thay thế các app cồng kềnh lỗi thời.
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Việt Nam` | **Xác minh:** `Cửa mở vừa (Tường 2/6 ≥4.5★)`
-- **Bằng chứng Top 6 thực tế:** Gõ 'chấm công' (VN): 2/6 app ≥4.5★ (TB 4.32★), tổng cầu Top 6 đạt 1.0M tải: [Bảng chấm công (siêu nhẹ) (686K, 4.77★) · Chấm Công - Quản Lý Nhân Viên (138K, 4.79★) · Sổ Chấm Công - Tính Lương (16K, 4.67★) · Sổ Chấm Công: Cá nhân, Công ty (3K, 4.5★) · Chấm công - Vietnam Post (14K, 2.94★)].
-- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `19` · Cửa vào `16` · Giải pháp `18`
-- **Nguồn gốc:** [Play Tường Yếu 2/6 (VN)](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack)
-- **Nỗi đau & Cơ hội:** Người dùng cực kỳ ức chế với các app hiện tại vì lỗi lag, không hiển thị giờ, không hỗ trợ khôi phục mật khẩu và quảng cáo bẩn. Nhu cầu chấm công cho nhân viên nhỏ lẻ/cá nhân rất lớn nhưng thiếu app mượt mà.
-- **Trích dẫn thực tế:** "App như củ"; "Trải nghiệm app chậm và không có gì gọi là AI"; "Cập nhật xong check in bị lỗi"
-- **Chiến lược thắng & kéo user:** Tập trung vào UX/UI siêu nhẹ, offline-first, không quảng cáo, cho phép xuất file Excel nhanh. Marketing qua các group Facebook quản lý nhân sự/chủ shop.
-- **Tính năng MVP (5–14 ngày):** Check-in/out bằng 1 chạm · Xuất báo cáo chấm công ra Excel/PDF · Lịch sử chấm công offline · Tính lương cơ bản theo ngày công
-- **Mô hình kiếm tiền:** Freemium (bản miễn phí giới hạn, bản Pro thu phí theo tháng/năm)
-- **Tech Stack:** `Flutter + SQLite`
-- **Từ khóa ASO / SEO:** `chấm công`, `tính lương`, `quản lý nhân viên`, `bảng chấm công`
-- **Rủi ro & Cách né:** Đối thủ lớn cập nhật bản mới, cách né: tập trung vào nhóm khách hàng siêu nhỏ (Micro-SME) cần sự đơn giản tuyệt đối.

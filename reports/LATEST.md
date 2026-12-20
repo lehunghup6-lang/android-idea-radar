@@ -1,8 +1,8 @@
-# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-19)
+# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-20)
 
-- **Thời gian cập nhật (UTC):** `2026-12-19 04:20 UTC`
-- **Tín hiệu quét phiên này:** `79` (mới: `22`)
-- **Đạt chuẩn (qua bài test Tường Top 6):** `49` *(Android Tường Yếu: `28` · Chrome Ext: `16` · WebApp/Hybrid: `6`)* | **Bị chặn Tường đặc/Ít cầu:** `5`
+- **Thời gian cập nhật (UTC):** `2026-12-20 04:01 UTC`
+- **Tín hiệu quét phiên này:** `73` (mới: `18`)
+- **Đạt chuẩn (qua bài test Tường Top 6):** `51` *(Android Tường Yếu: `30` · Chrome Ext: `16` · WebApp/Hybrid: `7`)* | **Bị chặn Tường đặc/Ít cầu:** `6`
 
 ---
 
@@ -37,6 +37,7 @@
 
 ### Các kèo bị Wall-Killer v4 tự động đánh rớt (để bạn tham khảo khỏi mất công làm)
 
+- ~~Hypic Android Fix~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.2M): [Hypic - Photo Editor & AI Art (136.9M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.1M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].
 - ~~WishList Sync~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'wishlist app' (US) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.44★ (Tổng cầu 7.8M): [Wishlist Maker - Listful (585K, 4.69★) · GoWish - Your Digital Wishlist (5.7M, 3.26★) · Giftful - Gift List & Wishlist (547K, 4.72★) · GiftList - Wishlist & Registry (48K, 4.92★) · Giftster: The Family Wish List (490K, 4.68★)].
 - ~~Calorie Photo Tracker~~ (`67/100` — **Tường đặc (5/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'calorie counter' (US) gặp ngay 5/6 app đạt ≥4.5★ (≥50K tải), TB 4.59★ (Tổng cầu 195.3M): [Calorie Counter - MyNetDiary (9.8M, 4.7★) · MyFitnessPal: Calorie Counter (137.8M, 4.41★) · Calorie Counter by Lose It! (21.8M, 4.61★) · Cronometer: Calorie Counter (6.7M, 4.55★) · BitePal: AI Calorie Counter (6.0M, 4.58★)].
 - ~~ProMovie Android~~ (`67/100` — **Tường đặc (4/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'quay phim chuyên' (VN) gặp ngay 4/6 app đạt ≥4.5★ (≥50K tải), TB 4.57★ (Tổng cầu 698.2M): [Quay video màn hình - AZ (121.5M, 4.84★) · Quay video màn hình: XRecorder (425.2M, 4.77★) · Trình ghi màn hình, Ghi video (115.2M, 4.7★) · Protake - Mobile Cinema Camera (4.4M, 4.33★) · Quay video màn hình (22.4M, 4.68★)].

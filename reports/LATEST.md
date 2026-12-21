@@ -1,8 +1,8 @@
-# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-20)
+# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-21)
 
-- **Thời gian cập nhật (UTC):** `2026-12-20 04:01 UTC`
-- **Tín hiệu quét phiên này:** `73` (mới: `18`)
-- **Đạt chuẩn (qua bài test Tường Top 6):** `51` *(Android Tường Yếu: `30` · Chrome Ext: `16` · WebApp/Hybrid: `7`)* | **Bị chặn Tường đặc/Ít cầu:** `6`
+- **Thời gian cập nhật (UTC):** `2026-12-21 04:33 UTC`
+- **Tín hiệu quét phiên này:** `79` (mới: `18`)
+- **Đạt chuẩn (qua bài test Tường Top 6):** `56` *(Android Tường Yếu: `34` · Chrome Ext: `16` · WebApp/Hybrid: `8`)* | **Bị chặn Tường đặc/Ít cầu:** `7`
 
 ---
 
@@ -28,15 +28,16 @@
 | 16 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global + VN | Facebook Video Downloader | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/jnlfiinenhhbenihclpgladoijjfbgee) |
 | 17 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | Sheet Export Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ibpbagbedfnlepijbnjeanihpoohkocm) |
 | 18 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | TailRemote Companion | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote) |
-| 19 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Dịch Màn Hình Pro | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen) |
-| 20 | **88** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | Linguist TTS Fix | [Reddit r/chrome_extensions](https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/) |
-| 21 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | iOS -> Android Port | Việt Nam | Jump Desktop Android | [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2) |
-| 22 | **88** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Việt Nam | Chấm công đơn giản | [Play Tường Yếu 2/6 (VN)](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack) |
-| 23 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global + VN | Local AI Audio Cleaner | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/vovanphuc/HarmoChrono) |
-| 24 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global | App Category Sorter | [Reddit r/tasker](https://www.reddit.com/r/tasker/comments/1yjyhps/proof_of_concept_autosort_newly_installed_apps_by/) |
+| 19 | **88** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Việt Nam | Long Châu Pro | [App Store VN (23,211★)](https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2) |
+| 20 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global | AI Video Studio | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/ZSeven-W/craft-flow) |
+| 21 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Dịch Màn Hình Pro | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen) |
+| 22 | **88** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | Linguist TTS Fix | [Reddit r/chrome_extensions](https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/) |
+| 23 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | iOS -> Android Port | Việt Nam | Jump Desktop Android | [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2) |
+| 24 | **88** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Việt Nam | Chấm công đơn giản | [Play Tường Yếu 2/6 (VN)](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack) |
 
 ### Các kèo bị Wall-Killer v4 tự động đánh rớt (để bạn tham khảo khỏi mất công làm)
 
+- ~~Hypic AI Editor~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.7M): [Hypic - Photo Editor & AI Art (137.1M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.3M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].
 - ~~Hypic Android Fix~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.2M): [Hypic - Photo Editor & AI Art (136.9M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.1M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].
 - ~~WishList Sync~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'wishlist app' (US) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.44★ (Tổng cầu 7.8M): [Wishlist Maker - Listful (585K, 4.69★) · GoWish - Your Digital Wishlist (5.7M, 3.26★) · Giftful - Gift List & Wishlist (547K, 4.72★) · GiftList - Wishlist & Registry (48K, 4.92★) · Giftster: The Family Wish List (490K, 4.68★)].
 - ~~Calorie Photo Tracker~~ (`67/100` — **Tường đặc (5/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'calorie counter' (US) gặp ngay 5/6 app đạt ≥4.5★ (≥50K tải), TB 4.59★ (Tổng cầu 195.3M): [Calorie Counter - MyNetDiary (9.8M, 4.7★) · MyFitnessPal: Calorie Counter (137.8M, 4.41★) · Calorie Counter by Lose It! (21.8M, 4.61★) · Cronometer: Calorie Counter (6.7M, 4.55★) · BitePal: AI Calorie Counter (6.0M, 4.58★)].

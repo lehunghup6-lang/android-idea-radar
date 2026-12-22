@@ -1,8 +1,8 @@
-# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-21)
+# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-22)
 
-- **Thời gian cập nhật (UTC):** `2026-12-21 04:33 UTC`
-- **Tín hiệu quét phiên này:** `79` (mới: `18`)
-- **Đạt chuẩn (qua bài test Tường Top 6):** `56` *(Android Tường Yếu: `34` · Chrome Ext: `16` · WebApp/Hybrid: `8`)* | **Bị chặn Tường đặc/Ít cầu:** `7`
+- **Thời gian cập nhật (UTC):** `2026-12-22 05:54 UTC`
+- **Tín hiệu quét phiên này:** `54` (mới: `19`)
+- **Đạt chuẩn (qua bài test Tường Top 6):** `62` *(Android Tường Yếu: `38` · Chrome Ext: `17` · WebApp/Hybrid: `10`)* | **Bị chặn Tường đặc/Ít cầu:** `8`
 
 ---
 
@@ -20,23 +20,24 @@
 | 8 | **90** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Smart Location Reminder | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yn2bi0/how_to_get_a_notification_reminder_only_on/) |
 | 9 | **90** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Global (US) | Bluetooth Finder Pro | [Play Tường Yếu 2/6 (US)](https://play.google.com/store/apps/details?id=com.findmybluetooth.headset.headphones.devices) |
 | 10 | **90** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global (US) | Smart Alarm Manager | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1ylpa4l/thoughts_on_best_way_to_automate_toggling_alarms/) |
-| 11 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | VN | Facebook Posts Scraper | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf) |
-| 12 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Tra Cứu Phạt Nguội | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic) |
-| 13 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | Việt Nam | Automatic Zalo Translator | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/abeeejocabhdahopehakmmgmdfkbnemb) |
-| 14 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Shizuku ADB Manager | [Reddit r/automateuser](https://www.reddit.com/r/AutomateUser/comments/1ycydu3/shizuku_keeper_v596_persistent_shizuku_136/) |
-| 15 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Screen Translate AI | [Play Tường Yếu 0/6 (US)](https://play.google.com/store/apps/details?id=com.niven.translator) |
-| 16 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global + VN | Facebook Video Downloader | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/jnlfiinenhhbenihclpgladoijjfbgee) |
-| 17 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | Sheet Export Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ibpbagbedfnlepijbnjeanihpoohkocm) |
-| 18 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | TailRemote Companion | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote) |
-| 19 | **88** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Việt Nam | Long Châu Pro | [App Store VN (23,211★)](https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2) |
-| 20 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global | AI Video Studio | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/ZSeven-W/craft-flow) |
-| 21 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Dịch Màn Hình Pro | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen) |
-| 22 | **88** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | Linguist TTS Fix | [Reddit r/chrome_extensions](https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/) |
-| 23 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | iOS -> Android Port | Việt Nam | Jump Desktop Android | [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2) |
-| 24 | **88** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Việt Nam | Chấm công đơn giản | [Play Tường Yếu 2/6 (VN)](https://play.google.com/store/apps/details?id=vn.greenapp.worktrack) |
+| 11 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android + Web | Global + VN | Telegram Downloader Pro | [GitHub New (CLI/Media/OCR tools (>100★))](https://github.com/beautifulrem/tdl-next) |
+| 12 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | VN | Facebook Posts Scraper | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf) |
+| 13 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Tra Cứu Phạt Nguội | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic) |
+| 14 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | Việt Nam | Automatic Zalo Translator | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/abeeejocabhdahopehakmmgmdfkbnemb) |
+| 15 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Shizuku ADB Manager | [Reddit r/automateuser](https://www.reddit.com/r/AutomateUser/comments/1ycydu3/shizuku_keeper_v596_persistent_shizuku_136/) |
+| 16 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Screen Translate AI | [Play Tường Yếu 0/6 (US)](https://play.google.com/store/apps/details?id=com.niven.translator) |
+| 17 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global + VN | Facebook Video Downloader | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/jnlfiinenhhbenihclpgladoijjfbgee) |
+| 18 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | Sheet Export Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ibpbagbedfnlepijbnjeanihpoohkocm) |
+| 19 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | TailRemote Companion | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote) |
+| 20 | **88** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Việt Nam | Long Châu Pro | [App Store VN (23,211★)](https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2) |
+| 21 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global | AI Video Studio | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/ZSeven-W/craft-flow) |
+| 22 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Dịch Màn Hình Pro | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen) |
+| 23 | **88** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | Linguist TTS Fix | [Reddit r/chrome_extensions](https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/) |
+| 24 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | iOS -> Android Port | Việt Nam | Jump Desktop Android | [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2) |
 
 ### Các kèo bị Wall-Killer v4 tự động đánh rớt (để bạn tham khảo khỏi mất công làm)
 
+- ~~Shift Manager Pro~~ (`70/100` — **Tường đặc (5/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'shift schedule' (US) gặp ngay 5/6 app đạt ≥4.5★ (≥50K tải), TB 4.66★ (Tổng cầu 20.7M): [Work Shift Calendar (13.7M, 4.68★) · Shift Calendar (since 2013) (3.3M, 4.63★) · Supershift Shift Work Calendar (2.2M, 4.83★) · My Shift Planner - Calendar (1.1M, 4.84★) · NextShift - Shift Calendar (106K, 4.74★)].
 - ~~Hypic AI Editor~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.7M): [Hypic - Photo Editor & AI Art (137.1M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.3M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].
 - ~~Hypic Android Fix~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.2M): [Hypic - Photo Editor & AI Art (136.9M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.1M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].
 - ~~WishList Sync~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'wishlist app' (US) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.44★ (Tổng cầu 7.8M): [Wishlist Maker - Listful (585K, 4.69★) · GoWish - Your Digital Wishlist (5.7M, 3.26★) · Giftful - Gift List & Wishlist (547K, 4.72★) · GiftList - Wishlist & Registry (48K, 4.92★) · Giftster: The Family Wish List (490K, 4.68★)].
@@ -209,7 +210,23 @@
 - **Từ khóa ASO / SEO:** `alarm manager`, `smart alarm`, `batch alarm`, `nfc alarm`
 - **Rủi ro & Cách né:** Hệ điều hành Android chặn background process; giải quyết bằng cách tối ưu hóa Foreground Service.
 
-### 11. Facebook Posts Scraper — `89/100`
+### 11. Telegram Downloader Pro — `89/100`
+> Tải video/file Telegram cực nhanh, hỗ trợ resume, giao diện tối giản cho người dùng phổ thông.
+
+- **Nền tảng:** `Android + Web` | **Cơ hội:** `Bọc Tool / Nhu Cầu Mới` | **Thị trường:** `Global + VN` | **Xác minh:** `Khe hở thật (Tường 1/6 ≥4.5★)`
+- **Bằng chứng Top 6 thực tế:** XÁC MINH TƯỜNG YẾU — Gõ 'telegram downloader' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 4.09★), tổng cầu Top 6 đạt 3077.4M tải: [TDownloader for Telegram (21K, 0.0★) · Tải video Telegram (55K, 4.89★) · Telegram (3077.3M, 3.3★) · KinoDrop : Telegram Downloader (1K, 0.0★) · TelePro - Telegram Downloader (5K, 0.0★)].
+- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `17` · Cửa vào `19` · Giải pháp `18`
+- **Nguồn gốc:** [GitHub New (CLI/Media/OCR tools (>100★))](https://github.com/beautifulrem/tdl-next)
+- **Nỗi đau & Cơ hội:** Người dùng cần tải file/video từ Telegram nhưng các app hiện tại trên Play Store đầy quảng cáo, giới hạn tốc độ hoặc không hỗ trợ resume khi mất mạng.
+- **Trích dẫn thực tế:** "Tại sao không có app nào tải file Telegram mà không bắt xem 30s quảng cáo nhỉ?"
+- **Chiến lược thắng & kéo user:** Tập trung vào tốc độ (Rust engine), giao diện sạch (Material You), không quảng cáo full-screen, thu phí premium cho tính năng batch download.
+- **Tính năng MVP (5–14 ngày):** Dán link Telegram · Tự động resume khi mất kết nối · Chọn chất lượng video · Quản lý file đã tải
+- **Mô hình kiếm tiền:** Freemium (Free tải đơn lẻ, Pro tải hàng loạt/tốc độ cao)
+- **Tech Stack:** `Flutter + Rust (tdl-next core)`
+- **Từ khóa ASO / SEO:** `telegram video downloader`, `telegram file saver`, `tải video telegram`, `telegram media downloader`
+- **Rủi ro & Cách né:** Telegram thay đổi API (cần cập nhật core thường xuyên).
+
+### 12. Facebook Posts Scraper — `89/100`
 > Xuất dữ liệu bài viết Facebook sang Excel/CSV chỉ với 1 cú click.
 
 - **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `VN` | **Xác minh:** `Chrome Ext (Tường 1/6)`
@@ -225,7 +242,7 @@
 - **Từ khóa ASO / SEO:** `facebook export`, `facebook scraper`, `data extraction`, `marketing tool`
 - **Rủi ro & Cách né:** Facebook thay đổi giao diện thường xuyên, cần cập nhật liên tục.
 
-### 12. Tra Cứu Phạt Nguội — `89/100`
+### 13. Tra Cứu Phạt Nguội — `89/100`
 > Tra cứu phạt nguội nhanh, chính xác, thông báo ngay khi có vi phạm mới.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Việt Nam` | **Xác minh:** `Khe hở thật (Tường 1/6 ≥4.5★)`
@@ -241,7 +258,7 @@
 - **Từ khóa ASO / SEO:** `tra cứu phạt nguội`, `phạt nguội`, `kiểm tra phạt nguội`, `phạt nguội ô tô`
 - **Rủi ro & Cách né:** Phụ thuộc vào dữ liệu từ cổng thông tin CSGT, cần cập nhật API thường xuyên.
 
-### 13. Automatic Zalo Translator — `89/100`
+### 14. Automatic Zalo Translator — `89/100`
 > Tiện ích Chrome dịch tin nhắn Zalo Web tức thì, hỗ trợ 100+ ngôn ngữ.
 
 - **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `Việt Nam` | **Xác minh:** `Chrome Ext (Tường 1/6)`
@@ -257,7 +274,7 @@
 - **Từ khóa ASO / SEO:** `zalo`, `dịch zalo`, `zalo translator`, `zalo web`
 - **Rủi ro & Cách né:** Zalo thay đổi cấu trúc DOM của web; cần update extension thường xuyên.
 
-### 14. Shizuku ADB Manager — `89/100`
+### 15. Shizuku ADB Manager — `89/100`
 > Ứng dụng 1-chạm giúp quản lý Shizuku & ADB không cần PC, thay thế các flow Automate phức tạp.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Bọc Tool / Nhu Cầu Mới` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 0/6 ≥4.5★)`
@@ -272,19 +289,3 @@
 - **Tech Stack:** `Kotlin, Shizuku API, Android Service`
 - **Từ khóa ASO / SEO:** `shizuku`, `adb wireless`, `no root`, `android automation`
 - **Rủi ro & Cách né:** Google thay đổi chính sách quyền truy cập hệ thống; giải pháp: tuân thủ nghiêm ngặt tài liệu Shizuku chính chủ.
-
-### 15. Screen Translate AI — `89/100`
-> Dịch màn hình thời gian thực không quảng cáo bẩn, tập trung vào trải nghiệm mượt mà.
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 0/6 ≥4.5★)`
-- **Bằng chứng Top 6 thực tế:** XÁC MINH TƯỜNG YẾU — Gõ 'screen translator' (US) chỉ có 0/6 app đạt ≥4.5★ (TB 4.32★), tổng cầu Top 6 đạt 38.2M tải: [Translate On Screen (12.8M, 4.38★) · Instant Translate On Screen (6.8M, 4.39★) · Bubble Screen Translate (8.2M, 4.2★) · Screen Translate (68K, 4.38★) · Gaminik: Auto Screen Translate (787K, 4.37★)].
-- **Điểm 5 trục (/20):** Pain `19` · Tiền `18` · MVP `17` · Cửa vào `18` · Giải pháp `17`
-- **Nguồn gốc:** [Play Tường Yếu 0/6 (US)](https://play.google.com/store/apps/details?id=com.niven.translator)
-- **Nỗi đau & Cơ hội:** Người dùng cực kỳ ức chế với quảng cáo dày đặc và độ trễ của các app hiện tại. Họ sẵn sàng trả phí nếu app hoạt động ổn định, không lag và dịch chính xác.
-- **Trích dẫn thực tế:** "The app is impossible. It includes ads for every click, lags, takes a long time to scan."
-- **Chiến lược thắng & kéo user:** Tập trung vào UI tối giản, sử dụng API dịch nhanh (Google/DeepL) và mô hình Freemium (không quảng cáo ở tính năng cốt lõi). SEO từ khóa 'screen translator' và 'real-time translate'.
-- **Tính năng MVP (5–14 ngày):** Dịch overlay 1 chạm · Chế độ offline cho ngôn ngữ phổ biến · Tùy chỉnh vùng dịch · Không quảng cáo xen ngang
-- **Mô hình kiếm tiền:** Freemium (Subscription cho tính năng dịch không giới hạn/offline)
-- **Tech Stack:** `Kotlin, Android Accessibility Service, Google ML Kit`
-- **Từ khóa ASO / SEO:** `screen translator`, `real-time translate`, `bubble translate`, `instant translation`
-- **Rủi ro & Cách né:** Google thay đổi chính sách Accessibility Service; giải pháp: tuân thủ nghiêm ngặt hướng dẫn của Google.

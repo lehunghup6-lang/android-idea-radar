@@ -1,13 +1,13 @@
 window.__IDEA_RADAR_DATA__ = {
-  "generated_at": "2026-12-21 04:33 UTC",
+  "generated_at": "2026-12-22 05:54 UTC",
   "version": "v4-wall-killer",
   "stats": {
-    "total_ideas": 63,
-    "passed_ideas": 56,
-    "blocked_walls": 7,
-    "android_open": 34,
-    "chrome_ext": 16,
-    "web_ideas": 8,
+    "total_ideas": 70,
+    "passed_ideas": 62,
+    "blocked_walls": 8,
+    "android_open": 38,
+    "chrome_ext": 17,
+    "web_ideas": 10,
     "top_score": 93,
     "total_signals": 200
   },
@@ -459,6 +459,50 @@ window.__IDEA_RADAR_DATA__ = {
         "smart alarm",
         "batch alarm",
         "nfc alarm"
+      ]
+    },
+    {
+      "id": "836c00e30c6fbdc85c",
+      "title": "Telegram Downloader Pro",
+      "tagline": "Tải video/file Telegram cực nhanh, hỗ trợ resume, giao diện tối giản cho người dùng phổ thông.",
+      "platform": "Android + Web",
+      "opportunity_type": "Bọc Tool / Nhu Cầu Mới",
+      "market": "Global + VN",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub New (CLI/Media/OCR tools (>100★))",
+      "source_url": "https://github.com/beautifulrem/tdl-next",
+      "pain_summary": "Người dùng cần tải file/video từ Telegram nhưng các app hiện tại trên Play Store đầy quảng cáo, giới hạn tốc độ hoặc không hỗ trợ resume khi mất mạng.",
+      "clone_strategy": "Tập trung vào tốc độ (Rust engine), giao diện sạch (Material You), không quảng cáo full-screen, thu phí premium cho tính năng batch download.",
+      "monetization_model": "Freemium (Free tải đơn lẻ, Pro tải hàng loạt/tốc độ cao)",
+      "tech_stack": "Flutter + Rust (tdl-next core)",
+      "risks": "Telegram thay đổi API (cần cập nhật core thường xuyên).",
+      "competition_level": "Khe hở thật (Tường 1/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'telegram downloader' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 4.09★), tổng cầu Top 6 đạt 3077.4M tải: [TDownloader for Telegram (21K, 0.0★) · Tải video Telegram (55K, 4.89★) · Telegram (3077.3M, 3.3★) · KinoDrop : Telegram Downloader (1K, 0.0★) · TelePro - Telegram Downloader (5K, 0.0★)].",
+      "score_total": 89,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 17,
+      "score_competition": 19,
+      "score_clone": 18,
+      "created_at": "2026-12-22T05:54:36Z",
+      "updated_at": "2026-12-22T05:54:36Z",
+      "source_signal_ids": [
+        "a84d6a9cbc32301145c0"
+      ],
+      "customer_quotes": [
+        "Tại sao không có app nào tải file Telegram mà không bắt xem 30s quảng cáo nhỉ?"
+      ],
+      "mvp_features": [
+        "Dán link Telegram",
+        "Tự động resume khi mất kết nối",
+        "Chọn chất lượng video",
+        "Quản lý file đã tải"
+      ],
+      "aso_seo_keywords": [
+        "telegram video downloader",
+        "telegram file saver",
+        "tải video telegram",
+        "telegram media downloader"
       ]
     },
     {
@@ -1489,6 +1533,50 @@ window.__IDEA_RADAR_DATA__ = {
       ]
     },
     {
+      "id": "01893ce9a3a9f57728",
+      "title": "CodeAudit AI",
+      "tagline": "Công cụ quét lỗ hổng code nhanh cho dev, thay thế các tool cồng kềnh",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "Global (US)",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "source_url": "https://www.producthunt.com/products/coderabbit",
+      "pain_summary": "Các công cụ bảo mật code hiện tại quá nặng, yêu cầu cấu hình phức tạp hoặc trả phí doanh nghiệp cao. Dev cần một công cụ nhẹ, quét nhanh ngay trên trình duyệt khi đang xem GitHub/GitLab.",
+      "clone_strategy": "Tập trung vào trải nghiệm 'One-click scan' trên GitHub. SEO từ khóa 'GitHub security extension' và chia sẻ trên các group Reddit r/webdev.",
+      "monetization_model": "Freemium (Quét cơ bản miễn phí, quét sâu/AI nâng cao trả phí theo tháng)",
+      "tech_stack": "React, Plasmo Framework, OpenAI API",
+      "risks": "Cạnh tranh từ các công cụ lớn như Snyk; giải pháp là tập trung vào tốc độ và sự đơn giản cho cá nhân.",
+      "competition_level": "Chrome Extension (Cửa rộng)",
+      "competition_proof": "Tiện ích trình duyệt nhắm từ khóa 'code security' — tránh hoàn toàn bức tường studio trên Google Play.",
+      "score_total": 86,
+      "score_pain": 16,
+      "score_money": 18,
+      "score_mvp": 19,
+      "score_competition": 17,
+      "score_clone": 16,
+      "created_at": "2026-12-22T05:54:36Z",
+      "updated_at": "2026-12-22T05:54:36Z",
+      "source_signal_ids": [
+        "f6a2875a47982d99d52b"
+      ],
+      "customer_quotes": [
+        "I just want to know if this PR has obvious security flaws without running a full enterprise suite."
+      ],
+      "mvp_features": [
+        "Tích hợp trực tiếp vào GitHub PR page",
+        "Quét nhanh các lỗi bảo mật phổ biến (OWASP Top 10)",
+        "Đề xuất sửa lỗi bằng AI",
+        "Báo cáo tóm tắt dạng checklist"
+      ],
+      "aso_seo_keywords": [
+        "code security",
+        "github security",
+        "ai code review",
+        "vulnerability scanner"
+      ]
+    },
+    {
       "id": "d4945d392fd395a4ae",
       "title": "Jupyter Client",
       "tagline": "Công cụ kết nối Jupyter Server chuyên nghiệp cho lập trình viên trên Android.",
@@ -1753,6 +1841,50 @@ window.__IDEA_RADAR_DATA__ = {
         "form filler",
         "password manager",
         "chrome extension"
+      ]
+    },
+    {
+      "id": "ad6905365a8951b67d",
+      "title": "Pro Camera Manual",
+      "tagline": "Chụp ảnh chuyên nghiệp với tùy chỉnh thủ công (ISO, Shutter, Focus) cho Android.",
+      "platform": "iOS -> Android Port",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "VN",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (11,577★)",
+      "source_url": "https://apps.apple.com/vn/app/procamera-raw-manual-camera/id694647259?uo=2",
+      "pain_summary": "Người dùng Android muốn chụp ảnh chuyên nghiệp như DSLR nhưng các app hiện tại hoặc quá nặng hoặc không hỗ trợ đầy đủ API Camera2.",
+      "clone_strategy": "Tập trung vào giao diện chuyên nghiệp, hỗ trợ lưu RAW, tùy chỉnh thủ công mượt mà.",
+      "monetization_model": "Paid app (một lần) hoặc IAP cho bộ lọc màu",
+      "tech_stack": "Kotlin + CameraX API",
+      "risks": "Mỗi dòng điện thoại Android có phần cứng camera khác nhau.",
+      "competition_level": "Khe hở thật (Tường 0/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'manual camera' (VN) chỉ có 0/6 app đạt ≥4.5★ (TB 4.36★), tổng cầu Top 6 đạt 19.6M tải: [Manual Camera DSLR (Lite) (7.7M, 4.15★) · Manual Camera Compatibility (10.0M, 3.97★) · Manual Camera: DSLR Camera Pro (1.9M, 4.41★) · mcpro24fps manual video camera (17K, 4.89★) · Manual 2 - Pro Manual Camera (47K, 0.0★)].",
+      "score_total": 85,
+      "score_pain": 17,
+      "score_money": 17,
+      "score_mvp": 16,
+      "score_competition": 18,
+      "score_clone": 17,
+      "created_at": "2026-12-22T05:54:36Z",
+      "updated_at": "2026-12-22T05:54:36Z",
+      "source_signal_ids": [
+        "0cfdaa1e90b9896c3c1f"
+      ],
+      "customer_quotes": [
+        "Tôi muốn chỉnh tốc độ màn trập trên điện thoại nhưng app mặc định không cho."
+      ],
+      "mvp_features": [
+        "Chỉnh ISO/Shutter",
+        "Lấy nét thủ công",
+        "Hỗ trợ RAW",
+        "Cân bằng trắng"
+      ],
+      "aso_seo_keywords": [
+        "manual camera",
+        "pro camera",
+        "chụp ảnh chuyên nghiệp",
+        "chỉnh thông số camera"
       ]
     },
     {
@@ -2248,6 +2380,94 @@ window.__IDEA_RADAR_DATA__ = {
       ]
     },
     {
+      "id": "648593f6f51525b399",
+      "title": "AI Voice Assistant Local",
+      "tagline": "Trợ lý ảo AI chạy offline hoàn toàn trên thiết bị, bảo mật tuyệt đối, không cần internet.",
+      "platform": "Android App",
+      "opportunity_type": "Bọc Tool / Nhu Cầu Mới",
+      "market": "Global (US)",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub New (Self-hosted missing Mobile App (>100★))",
+      "source_url": "https://github.com/codeWithNitish01/OpenUltron",
+      "pain_summary": "Người dùng lo ngại quyền riêng tư khi dùng Google Assistant/Siri, muốn một trợ lý AI cá nhân không gửi dữ liệu lên cloud.",
+      "clone_strategy": "Tối ưu hóa mô hình LLM nhỏ (Gemma/Llama 3) chạy local trên Android, giao diện HUD tương lai.",
+      "monetization_model": "Bán license trọn đời hoặc subscription cho các model AI nâng cao",
+      "tech_stack": "Kotlin + ML Kit + ONNX Runtime",
+      "risks": "Yêu cầu phần cứng cao (cần tối ưu mô hình).",
+      "competition_level": "Cửa mở vừa (Tường 2/6 ≥4.5★)",
+      "competition_proof": "Gõ 'ai assistant' (US): 2/6 app ≥4.5★ (TB 4.16★), tổng cầu Top 6 đạt 9445.5M tải: [Perplexity - Ask Anything (136.6M, 4.6★) · Google Gemini (2791.7M, 4.6★) · Google Assistant (6347.9M, 3.74★) · DeepSeek - AI Assistant (106.2M, 3.21★) · Luzia: AI Assistant & Chat  (51.4M, 4.43★)].",
+      "score_total": 83,
+      "score_pain": 16,
+      "score_money": 18,
+      "score_mvp": 15,
+      "score_competition": 16,
+      "score_clone": 18,
+      "created_at": "2026-12-22T05:54:36Z",
+      "updated_at": "2026-12-22T05:54:36Z",
+      "source_signal_ids": [
+        "098a0670a095109b40e1"
+      ],
+      "customer_quotes": [
+        "Tôi muốn một con AI hiểu tôi nhưng không muốn nó nghe lén để quảng cáo."
+      ],
+      "mvp_features": [
+        "Voice wake-up offline",
+        "Xử lý lệnh local",
+        "Giao diện HUD",
+        "Không cần internet"
+      ],
+      "aso_seo_keywords": [
+        "offline ai assistant",
+        "private ai bot",
+        "local llm android",
+        "ai voice control"
+      ]
+    },
+    {
+      "id": "90556fa41b36e13abf",
+      "title": "Health Pharmacy App",
+      "tagline": "Ứng dụng đặt thuốc và tư vấn dược sĩ, thay thế trải nghiệm tệ của các app nhà thuốc hiện tại.",
+      "platform": "iOS -> Android Port",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "VN",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,218★)",
+      "source_url": "https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2",
+      "pain_summary": "App nhà thuốc hiện tại ở VN rất nặng, hay lỗi giỏ hàng, trải nghiệm người dùng cũ kỹ.",
+      "clone_strategy": "Tối ưu tốc độ tải trang, tìm kiếm bằng giọng nói/hình ảnh đơn thuốc, chat với dược sĩ thời gian thực.",
+      "monetization_model": "Hoa hồng từ đơn hàng (Affiliate/B2B)",
+      "tech_stack": "Flutter + Node.js",
+      "risks": "Quy định pháp lý về bán thuốc online.",
+      "competition_level": "Cửa mở vừa (Tường 2/6 ≥4.5★)",
+      "competition_proof": "Gõ 'mua thuốc' (VN): 2/6 app ≥4.5★ (TB 4.08★), tổng cầu Top 6 đạt 7.7M tải: [Pharmacity - Nhà thuốc uy tín (961K, 4.67★) · Long Châu - Chuyên gia thuốc (6.2M, 3.8★) · MEDIGO - Đặt thuốc nhanh 24/7 (323K, 4.62★) · Nhà Thuốc An Khang (205K, 3.35★) · Giá Thuốc Tốt (9K, 4.27★)].",
+      "score_total": 83,
+      "score_pain": 18,
+      "score_money": 18,
+      "score_mvp": 15,
+      "score_competition": 16,
+      "score_clone": 16,
+      "created_at": "2026-12-22T05:54:36Z",
+      "updated_at": "2026-12-22T05:54:36Z",
+      "source_signal_ids": [
+        "f0896dda53ab0b0df1ac"
+      ],
+      "customer_quotes": [
+        "App cứ bị văng khi tôi đang chọn thuốc, rất bực mình."
+      ],
+      "mvp_features": [
+        "Tìm thuốc",
+        "Chat dược sĩ",
+        "Lịch sử mua hàng",
+        "Đặt hàng nhanh"
+      ],
+      "aso_seo_keywords": [
+        "mua thuốc online",
+        "nhà thuốc trực tuyến",
+        "đặt thuốc",
+        "tư vấn dược sĩ"
+      ]
+    },
+    {
       "id": "e9979bc3424b7f3b54",
       "title": "TabCanvas Browser",
       "tagline": "Trình quản lý tab trình duyệt dạng canvas không gian, thay thế thanh tab truyền thống.",
@@ -2425,6 +2645,50 @@ window.__IDEA_RADAR_DATA__ = {
       ]
     },
     {
+      "id": "b569a475e2ecf27cb6",
+      "title": "QuickCode Reviewer",
+      "tagline": "WebApp tóm tắt và kiểm tra lỗi code từ file hoặc link repo",
+      "platform": "WebApp / PWA",
+      "opportunity_type": "WebApp SEO / SaaS",
+      "market": "Global + VN",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "source_url": "https://www.producthunt.com/products/coderabbit",
+      "pain_summary": "Người học lập trình và dev junior cần feedback nhanh về code của họ nhưng không muốn chờ đợi hoặc setup môi trường phức tạp.",
+      "clone_strategy": "Xây dựng landing page tối ưu SEO cho các từ khóa 'code review online', 'check code security'. Dùng TikTok/Reels để demo khả năng sửa lỗi code trong 30 giây.",
+      "monetization_model": "AdMob (cho bản free) + Subscription cho tính năng AI cao cấp",
+      "tech_stack": "Next.js, Tailwind CSS, Vercel AI SDK",
+      "risks": "Chi phí API token cao; giải pháp là giới hạn lượt quét mỗi ngày cho user miễn phí.",
+      "competition_level": "WebApp SEO / Micro-SaaS",
+      "competition_proof": "Chạy thẳng trên trình duyệt (từ khóa Google SEO: 'code review'), không cần thuyết phục người dùng tải app trên CH Play.",
+      "score_total": 81,
+      "score_pain": 15,
+      "score_money": 16,
+      "score_mvp": 18,
+      "score_competition": 17,
+      "score_clone": 15,
+      "created_at": "2026-12-22T05:54:36Z",
+      "updated_at": "2026-12-22T05:54:36Z",
+      "source_signal_ids": [
+        "f6a2875a47982d99d52b"
+      ],
+      "customer_quotes": [
+        "I need a quick second opinion on my code snippets before pushing to production."
+      ],
+      "mvp_features": [
+        "Dán code trực tiếp để review",
+        "Upload file code (.js, .py, .java)",
+        "Giải thích lỗi bằng tiếng Việt/Anh",
+        "Tự động format code"
+      ],
+      "aso_seo_keywords": [
+        "code review",
+        "check code",
+        "ai code helper",
+        "fix code"
+      ]
+    },
+    {
       "id": "30811c433d04c2e948",
       "title": "Long Châu - Chuyên gia thuốc (Port)",
       "tagline": "Phiên bản Android tối ưu hóa cho trải nghiệm mua thuốc và tư vấn dược sĩ.",
@@ -2512,6 +2776,50 @@ window.__IDEA_RADAR_DATA__ = {
         "mua thuốc",
         "tư vấn sức khỏe",
         "thuốc online"
+      ]
+    },
+    {
+      "id": "b5163fa550dd3cfe26",
+      "title": "Shift Manager Pro",
+      "tagline": "App quản lý lịch làm việc cho nhân viên bán lẻ, thay thế bản Android lỗi thời của HotSchedules.",
+      "platform": "iOS -> Android Port",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Global (US)",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (67,446★)",
+      "source_url": "https://apps.apple.com/us/app/hotschedules/id294934058?uo=2",
+      "pain_summary": "Bản Android của đối thủ quá tệ (3.5★), lag, crash thường xuyên, khiến nhân viên không xem được lịch làm việc.",
+      "clone_strategy": "Tập trung vào sự ổn định, thông báo đẩy (push notification) đúng giờ, giao diện mượt mà.",
+      "monetization_model": "SaaS cho chủ cửa hàng (B2B) hoặc thu phí nhỏ từ người dùng",
+      "tech_stack": "React Native + Firebase",
+      "risks": "Cần tích hợp với hệ thống quản lý của cửa hàng.",
+      "competition_level": "Tường đặc (5/6 app ≥4.5★)",
+      "competition_proof": "LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'shift schedule' (US) gặp ngay 5/6 app đạt ≥4.5★ (≥50K tải), TB 4.66★ (Tổng cầu 20.7M): [Work Shift Calendar (13.7M, 4.68★) · Shift Calendar (since 2013) (3.3M, 4.63★) · Supershift Shift Work Calendar (2.2M, 4.83★) · My Shift Planner - Calendar (1.1M, 4.84★) · NextShift - Shift Calendar (106K, 4.74★)].",
+      "score_total": 70,
+      "score_pain": 19,
+      "score_money": 19,
+      "score_mvp": 16,
+      "score_competition": 5,
+      "score_clone": 11,
+      "created_at": "2026-12-22T05:54:36Z",
+      "updated_at": "2026-12-22T05:54:36Z",
+      "source_signal_ids": [
+        "7a7fb73ba05df1a9294f"
+      ],
+      "customer_quotes": [
+        "App này crash mỗi khi tôi mở lịch, thật kinh khủng."
+      ],
+      "mvp_features": [
+        "Xem lịch làm việc",
+        "Yêu cầu đổi ca",
+        "Đồng bộ lịch cá nhân",
+        "Thông báo nhắc ca"
+      ],
+      "aso_seo_keywords": [
+        "employee schedule",
+        "shift planner",
+        "work schedule app",
+        "quản lý ca làm"
       ]
     },
     {
@@ -2832,6 +3140,442 @@ window.__IDEA_RADAR_DATA__ = {
   ],
   "signals": [
     {
+      "id": "a84d6a9cbc32301145c0",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub New (CLI/Media/OCR tools (>100★))",
+      "signal_type": "github_wrapper_candidate",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[GitHub 3042★ | Rust] beautifulrem/tdl-next",
+      "summary": "Repo mới tạo trong 30 ngày đạt 3042★ (Rust). Topics: cli, downloader, file-transfer, mtproto, ratatui, resumable-download. Mô tả: A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "engagement_score": 98.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "stars": 3042,
+        "language": "Rust",
+        "topics": [
+          "cli",
+          "downloader",
+          "file-transfer",
+          "mtproto",
+          "ratatui",
+          "resumable-download",
+          "rust",
+          "tdl"
+        ],
+        "category": "CLI/Media/OCR tools (>100★)"
+      }
+    },
+    {
+      "id": "098a0670a095109b40e1",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub New (Self-hosted missing Mobile App (>100★))",
+      "signal_type": "github_wrapper_candidate",
+      "market": "US",
+      "platform_hint": "Android App",
+      "title": "[GitHub 2769★ | Python] codeWithNitish01/OpenUltron",
+      "summary": "Repo mới tạo trong 30 ngày đạt 2769★ (Python). Topics: ai-assistant, jarvis, llm, local-first, nemotron, ollama. Mô tả: Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "engagement_score": 98.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "stars": 2769,
+        "language": "Python",
+        "topics": [
+          "ai-assistant",
+          "jarvis",
+          "llm",
+          "local-first",
+          "nemotron",
+          "ollama",
+          "openjarvis",
+          "openrouter"
+        ],
+        "category": "Self-hosted missing Mobile App (>100★)"
+      }
+    },
+    {
+      "id": "5ae3c4c93a8bd119aac7",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (13,024★)",
+      "signal_type": "ios_proven_demand_gap",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 13,024 ratings | $5.99] Procreate Pocket — Graphics & Design",
+      "summary": "App iOS ĐÔNG KHÁCH #13 (US top-paid): Procreate Pocket | $5.99 — 13,024 ratings (3.81★), phát hành 2014-12-17. Thể loại: Graphics & Design. CẦU THẬT (13,024 đánh giá iOS, 3.81★) NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Play US! Mô tả: App of the Year winner Procreate Pocket is the most feature-packed and versatile art app ever designed for iPhone.\n\nProcreate Pocket has everything you need to create expressive sketches, gorgeous illustrations, design concepts, enhanced photos, and beautiful animations. Offering hundreds of handmade brushes, a suite of intuitive artistic tools, and an advanced layer system. Work on the couch, on the train, at the beach, or while waiting in line for coffee.\nIt’s a creative co",
+      "url": "https://apps.apple.com/us/app/procreate-pocket/id916366645?uo=2",
+      "engagement_score": 97.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 13024,
+        "ios_score": 3.81,
+        "release_date": "2014-12-17",
+        "play_check": {
+          "status": "missing_on_android",
+          "closest_android": "Sketchbook"
+        }
+      }
+    },
+    {
+      "id": "0cfdaa1e90b9896c3c1f",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (11,577★)",
+      "signal_type": "ios_proven_demand_gap",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 11,577 ratings | 99.000đ] ProCamera. Raw+ Manual Camera — Photo & Video",
+      "summary": "App iOS ĐÔNG KHÁCH #49 (VN top-paid): ProCamera. Raw+ Manual Camera | 99.000đ — 11,577 ratings (4.79★), phát hành 2013-09-18. Thể loại: Photo & Video. CẦU THẬT (11,577 đánh giá iOS, 4.79★) NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Play VN! Mô tả: THE ORIGINAL: ProCamera is the ultimate photo and video app for photography enthusiasts, creative minds, and professional users. Experience the power of a DSLR camera in the palm of your hand with ProCamera's robust features and seamless integration with your iOS photo library.\n\nProCamera brings a perfect blend of simplicity and sophistication, allowing you to effortlessly capture stunning images and videos with your iPhone and iPad. Choose from easy point-and-shoot mode or d",
+      "url": "https://apps.apple.com/vn/app/procamera-raw-manual-camera/id694647259?uo=2",
+      "engagement_score": 97.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 11577,
+        "ios_score": 4.79,
+        "release_date": "2013-09-18",
+        "play_check": {
+          "status": "missing_on_android",
+          "closest_android": "Manual Camera: DSLR Camera Pro"
+        }
+      }
+    },
+    {
+      "id": "7a7fb73ba05df1a9294f",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (67,446★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 67,446 ratings | $2.99] HotSchedules — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #9 (US top-paid): HotSchedules | $2.99 — 67,446 ratings (4.59★), phát hành 2008-10-31. Thể loại: Business. CẦU LỚN (67,446 đánh giá iOS) NHƯNG bản Android (HotSchedules) cực tệ: 3.56★, update cuối Dec 9, 2026. Mô tả: HotSchedules is the industry's leading employee scheduling app because it’s the fastest and easiest way to manage your schedule and communicate with your team.  \n\nTeam members love it because they can swap, pick-up or release shifts with one click. Work-life balance is easily managed with automatic shift pick ups when you want more hours, and time off requests for when you don’t.  Calendar sync and notifications keep your Schedules and the roster automatically updated to your",
+      "url": "https://apps.apple.com/us/app/hotschedules/id294934058?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 67446,
+        "ios_score": 4.59,
+        "release_date": "2008-10-31",
+        "play_check": {
+          "status": "exists",
+          "android_title": "HotSchedules",
+          "android_id": "com.tdr3.hs.android",
+          "android_score": 3.56,
+          "real_installs": 1506411,
+          "months_since_update": 0.4,
+          "last_updated": "Dec 9, 2026"
+        }
+      }
+    },
+    {
+      "id": "047e0b17c54a549cf5b2",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (31,753★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 31,753 ratings] frenzy - friends only — Utilities",
+      "summary": "App iOS ĐÔNG KHÁCH #3 (US top-free): frenzy - friends only — 31,753 ratings (4.8★), phát hành 2025-12-12. Thể loại: Utilities. CẦU LỚN (31,753 đánh giá iOS) NHƯNG bản Android (frenzy - friends only) cực tệ: 2.53★, update cuối N/A. Mô tả: Frenzy is the free social app ONLY for your BFFs.\n\nShare pics, create your digital scrapbook, raise virtual pets, play daily games and much more.\n\nNo followers. No algorithm. No strangers. Just your bffs.\n\nSHARE REAL MOMENTS\n- Share moments with friends-only snaps and a friends-only feed\n- Capture unfiltered moments\n\nDAILY CHECK-INS WITH FRIENDS\n- Raise a virtual pet with your BFF\n- Track how much water you drink with friends\n- Daily fit check in your private group\n\nDIGITAL S",
+      "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 31753,
+        "ios_score": 4.8,
+        "release_date": "2025-12-12",
+        "play_check": {
+          "status": "exists",
+          "android_title": "frenzy - friends only",
+          "android_id": "com.keitamorlaye.orbitrush",
+          "android_score": 2.53,
+          "real_installs": 20081,
+          "months_since_update": null,
+          "last_updated": ""
+        }
+      }
+    },
+    {
+      "id": "f44ba1ae1ebf9e47f783",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (7,885,935★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 7,885,935 ratings] McDonald's — Food & Drink",
+      "summary": "App iOS ĐÔNG KHÁCH #65 (US top-free): McDonald's — 7,885,935 ratings (4.84★), phát hành 2014-10-25. Thể loại: Food & Drink. CẦU LỚN (7,885,935 đánh giá iOS) NHƯNG bản Android (McDonald's) cực tệ: 3.92★, update cuối Nov 20, 2026. Mô tả: Download the app now to get go-tos with McDelivery or for pickup with Mobile Order & Pay. Plus, enjoy the latest from McDonald's like first looks at limited time menu items, redeemable food and partner rewards, app exclusive deals, bonus offers and other features to make the most of your visit to the Golden Arches.*\n\nMobile Order & Pay\nNow use your Arch Card Balance to conveniently pay for your favorites in the app before ordering ahead with Mobile Order & Pay for pickup or o",
+      "url": "https://apps.apple.com/us/app/mcdonalds/id922103212?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 7885935,
+        "ios_score": 4.84,
+        "release_date": "2014-10-25",
+        "play_check": {
+          "status": "exists",
+          "android_title": "McDonald's",
+          "android_id": "com.mcdonalds.app",
+          "android_score": 3.92,
+          "real_installs": 86400317,
+          "months_since_update": 1.0,
+          "last_updated": "Nov 20, 2026"
+        }
+      }
+    },
+    {
+      "id": "5930726a9867f360a562",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (689★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 689 ratings | 199.000đ] FL Studio Mobile — Music",
+      "summary": "App iOS ĐÔNG KHÁCH #50 (VN top-paid): FL Studio Mobile | 199.000đ — 689 ratings (3.0★), phát hành 2011-06-21. Thể loại: Music. CẦU LỚN (689 đánh giá iOS) NHƯNG bản Android (FL Studio Mobile) cực tệ: 3.84★, update cuối 14 thg 12, 2026. Mô tả: Create and save complete multi-track music projects on your iPad, iPhone or Mac. Record, sequence, edit, mix and render complete songs.\n\n\nFEATURE HIGHLIGHTS\n\n* Audio recording, track-length stem/wav import\n* Browse sample and presets with preview\n* Effects modules (see Included Content)\n* Full-screen MacBook and iMac Trackpad and Mouse support.\n* High quality synthesizers, sampler, drum kits & sliced-loop beats\n* Instrument modules (see Included Content)\n* Load projects in th",
+      "url": "https://apps.apple.com/vn/app/fl-studio-mobile/id432850619?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 689,
+        "ios_score": 3.0,
+        "release_date": "2011-06-21",
+        "play_check": {
+          "status": "exists",
+          "android_title": "FL Studio Mobile",
+          "android_id": "com.imageline.FLM",
+          "android_score": 3.84,
+          "real_installs": 1405958,
+          "months_since_update": 0.3,
+          "last_updated": "14 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "27e09b911c619bffd317",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,056★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 23,056 ratings] Viettel Tammi — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #1 (VN top-free): Viettel Tammi — 23,056 ratings (2.95★), phát hành 2026-04-15. Thể loại: Business. CẦU LỚN (23,056 đánh giá iOS) NHƯNG bản Android (Viettel Tammi) cực tệ: 3.11★, update cuối 12 thg 12, 2026. Mô tả: Chào mừng bạn đến với Tammi – người bạn đồng hành số giúp cuộc sống của bạn và gia đình trở nên nhẹ nhàng, hài hòa hơn. Chỉ với một ứng dụng, bạn có thể trải nghiệm đầy đủ những nhu cầu, tiện ích dịch vụ thiết yếu của đời sống. Chúng tôi tin rằng công nghệ chỉ thực sự có ý nghĩa khi giúp bạn tiết kiệm thời gian cho những việc quan trọng nhất. \nTammi được thiết kế với giao diện tinh giản, dễ sử dụng cho mọi thành viên trong nhà: \n• Viễn thông thông minh: Quản lý, chia sẻ gói c",
+      "url": "https://apps.apple.com/vn/app/viettel-tammi/id6749427319?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 23056,
+        "ios_score": 2.95,
+        "release_date": "2026-04-15",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Viettel Tammi",
+          "android_id": "com.viettel.appviettel",
+          "android_score": 3.11,
+          "real_installs": 13916392,
+          "months_since_update": 0.3,
+          "last_updated": "12 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "f0896dda53ab0b0df1ac",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,218★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 23,218 ratings] Long Châu - Chuyên gia thuốc — Medical",
+      "summary": "App iOS ĐÔNG KHÁCH #20 (VN top-free): Long Châu - Chuyên gia thuốc — 23,218 ratings (4.5★), phát hành 2021-09-16. Thể loại: Medical. CẦU LỚN (23,218 đánh giá iOS) NHƯNG bản Android (Long Châu - Chuyên gia thuốc) cực tệ: 3.8★, update cuối 18 thg 12, 2026. Mô tả: FPT Long Châu - Thuốc & Sức khỏe \r\nChào mừng bạn đến với FPT Long Châu – Ứng dụng chăm sóc sức khỏe toàn diện cho cả gia đình.\r\nTải App ngay để an tâm sống khỏe với các tiện ích vượt trội:\r\n1.  TÌM SẢN PHẨM & TƯ VẤN DỄ DÀNG\r\n  • Chat với Dược sĩ: Chụp hình đơn hàng hoặc sản phẩm gửi ngay cho Dược sĩ để được tư vấn chính xác và tìm đúng sản phẩm bạn cần.\r\n  • Mua sắm đa dạng: Hàng ngàn sản phẩm Thực phẩm chức năng, Dược mỹ phẩm & Thiết bị y tế chính hãng.\r\n2. TIÊM CHỦNG LONG C",
+      "url": "https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 23218,
+        "ios_score": 4.5,
+        "release_date": "2021-09-16",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Long Châu - Chuyên gia thuốc",
+          "android_id": "vn.frt.longchau.app",
+          "android_score": 3.8,
+          "real_installs": 6167065,
+          "months_since_update": 0.1,
+          "last_updated": "18 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "c13a728e9744d09e980b",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (22,522★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 22,522 ratings] My VNPT — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #56 (VN top-free): My VNPT — 22,522 ratings (2.95★), phát hành 2015-07-31. Thể loại: Business. CẦU LỚN (22,522 đánh giá iOS) NHƯNG bản Android (My VNPT) cực tệ: 2.93★, update cuối 16 thg 12, 2026. Mô tả: My VNPT - THUẬN TIỆN, MINH BẠCH, NHIỀU ƯU ĐÃI\r\nMy VNPT là ứng dụng di động giúp người sử dụng và quản lý các sản phẩm, dịch vụ của VNPT nhanh chóng và thuận tiện. Quý khách sẽ được cập nhật liên tục về các sản phẩm dịch vụ mới phù hợp nhu cầu cá nhân và các chương trình khuyến mại thiết thực, trong đó có nhiều khuyến mại dành riêng cho khách hàng sử dụng My VNPT.\r\nVới My VNPT, khách hàng có thể quản lý dịch vụ, tra cứu thông tin và kiểm soát chi tiêu hiệu quả:\r\n-\tQuản lý Onli",
+      "url": "https://apps.apple.com/vn/app/my-vnpt/id1017188399?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 22522,
+        "ios_score": 2.95,
+        "release_date": "2015-07-31",
+        "play_check": {
+          "status": "exists",
+          "android_title": "My VNPT",
+          "android_id": "com.vnp.myvinaphone",
+          "android_score": 2.93,
+          "real_installs": 11976218,
+          "months_since_update": 0.2,
+          "last_updated": "16 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "d0c5efcb555f82f27ebf",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #1] Readwise Books",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Readwise Books. Mô tả: Buy, read, and track all your books in one beautiful place Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/readwise",
+      "engagement_score": 84.5,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 1
+      }
+    },
+    {
+      "id": "1b5a8bbe26699bc5b2fc",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #2] Koji",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Koji. Mô tả: Talk to 100 customers this week without booking one call Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/koji-ai-native-research-platform",
+      "engagement_score": 83.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 2
+      }
+    },
+    {
+      "id": "d719659be45b9aefb8c5",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #3] Boski",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Boski. Mô tả: Text a shopper that buys, tracks and handles your returns Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/boski",
+      "engagement_score": 81.5,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 3
+      }
+    },
+    {
+      "id": "406ca5a2410647a09667",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #4] Tembo Bots",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Tembo Bots. Mô tả: Hire AI teammates that own whole jobs, like QA or on-call Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/tembo-bots",
+      "engagement_score": 80.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 4
+      }
+    },
+    {
+      "id": "44de07739f38abe5c68f",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #5] Descript Expand Frame & Erase",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Descript Expand Frame & Erase. Mô tả: Reframe videos and remove objects without a reshoot Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/descript",
+      "engagement_score": 78.5,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 5
+      }
+    },
+    {
+      "id": "ac1d3d44c46eccafb391",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #6] OpenWaka",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): OpenWaka. Mô tả: An open-source AI employee for your whole team Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/openwaka",
+      "engagement_score": 77.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 6
+      }
+    },
+    {
+      "id": "093357f32d473eead887",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #7] Year of Travel",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Year of Travel. Mô tả: Your year of travel, drawn on a globe Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/year-of-travel",
+      "engagement_score": 75.5,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 7
+      }
+    },
+    {
+      "id": "f6a2875a47982d99d52b",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #8] CodeRabbit Secure",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): CodeRabbit Secure. Mô tả: Agentic security to fix hidden risks in your code Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "engagement_score": 74.0,
+      "collected_at": "2026-12-22T05:54:09Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 8
+      }
+    },
+    {
       "id": "3d844f87ee244499ddd1",
       "source_bot": "launch_wrapper_bot",
       "source_name": "GitHub New (CLI/Media/OCR tools (>100★))",
@@ -2845,7 +3589,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 4149,
+        "stars": 4176,
         "language": "Rust",
         "topics": [],
         "category": "CLI/Media/OCR tools (>100★)"
@@ -2859,15 +3603,16 @@ window.__IDEA_RADAR_DATA__ = {
       "market": "US",
       "platform_hint": "WebApp / PWA",
       "title": "[GitHub 1241★ | Unknown] IA-pour-adultes/ai-best-video-tool",
-      "summary": "Repo mới tạo trong 30 ngày đạt 1241★ (Unknown). Topics: uncensored-ai-image-video-generator. Mô tả: Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git. Cơ hội Blue Ocean: Công cụ mới nổi trên GitHub → Biến thành WebApp ăn SEO hoặc PWA cài trên điện thoại.",
+      "summary": "Repo mới tạo trong 30 ngày đạt 1237★ (Unknown). Topics: ai-image-generator-free, uncensored-ai-image-video-generator. Mô tả: Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git. Cơ hội Blue Ocean: Công cụ mới nổi trên GitHub → Biến thành WebApp ăn SEO hoặc PWA cài trên điện thoại.",
       "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
       "engagement_score": 98.0,
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 1241,
+        "stars": 1237,
         "language": "Unknown",
         "topics": [
+          "ai-image-generator-free",
           "uncensored-ai-image-video-generator"
         ],
         "category": "On-device AI / Audio / Video (>100★)"
@@ -2887,7 +3632,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 445,
+        "stars": 454,
         "language": "JavaScript",
         "topics": [
           "ai-native",
@@ -2910,7 +3655,7 @@ window.__IDEA_RADAR_DATA__ = {
       "market": "VN",
       "platform_hint": "Android",
       "title": "[TƯỜNG 1/6 | Cầu 3.8M | VN] 'tính vật liệu xây dựng' — Máy tính xây dựng dân dụng",
-      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'tính vật liệu xây dựng': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.44★, NHƯNG TỔNG CẦU RẤT LỚN: 3.8M lượt tải! Top 5 thực tế màn hình đầu: [Construction Forms & Templates (30K, 0.0★) · Máy tính xây dựng AI: Bê tông (35K, 4.9★) · VẬT LIỆU XÂY DỰNG (57, 0.0★) · Construction Calculator A1 Pro (5K, 0.0★) · Máy tính xây dựng dân dụng (1.4M, 3.79★)]. App yếu mẫu: Máy tính xây dựng dân dụng (1.4M, 3.79★, ra 31 thg 3, 2021). Lỗi bị chửi nhiều nhất: UX/quảng cáo/crash. Review 1-2★: Cả màn hình đầu đều đánh giá trung bình/yếu.",
+      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'tính vật liệu xây dựng': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.57★, NHƯNG TỔNG CẦU RẤT LỚN: 1.7M lượt tải! Top 5 thực tế màn hình đầu: [Construction Forms & Templates (30K, 0.0★) · Máy tính xây dựng AI: Bê tông (36K, 4.91★) · VẬT LIỆU XÂY DỰNG (58, 0.0★) · Construction Calculator A1 Pro (5K, 0.0★) · Máy tính xây dựng dân dụng (1.4M, 3.79★)]. App yếu mẫu: Máy tính xây dựng dân dụng (1.4M, 3.79★, ra 31 thg 3, 2021). Lỗi bị chửi nhiều nhất: UX/quảng cáo/crash. Review 1-2★: Cả màn hình đầu đều đánh giá trung bình/yếu.",
       "url": "https://play.google.com/store/apps/details?id=com.construction.calculator",
       "engagement_score": 94.0,
       "collected_at": "2026-12-21T04:33:05Z",
@@ -2918,8 +3663,8 @@ window.__IDEA_RADAR_DATA__ = {
       "metadata": {
         "head_keyword": "tính vật liệu xây dựng",
         "wall_count": 1,
-        "top6_demand": 3843408,
-        "avg_top6_score": 4.44,
+        "top6_demand": 1740657,
+        "avg_top6_score": 4.57,
         "app_id": "com.construction.calculator",
         "top_pain_terms": []
       }
@@ -3075,7 +3820,7 @@ window.__IDEA_RADAR_DATA__ = {
       "metadata": {
         "head_keyword": "điều khiển điều hòa",
         "wall_count": 2,
-        "top6_demand": 214288148,
+        "top6_demand": 214355022,
         "avg_top6_score": 4.12,
         "app_id": "com.universal.ac.remote.control.air.conditioner",
         "top_pain_terms": [
@@ -3620,7 +4365,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-19T04:20:16Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 2728,
+        "stars": 2801,
         "language": "Unknown",
         "topics": [
           "algebraic-effects",
@@ -4616,7 +5361,7 @@ window.__IDEA_RADAR_DATA__ = {
       "analyzed": 1,
       "metadata": {
         "query": "facebook export",
-        "total_ratings": 720,
+        "total_ratings": 721,
         "strong_ext_count": 1,
         "target_ext": {
           "id": "pcgmeaboohehcdfhgpjccdjmoephandf",
@@ -5156,8 +5901,8 @@ window.__IDEA_RADAR_DATA__ = {
       "metadata": {
         "head_keyword": "xem camera ip",
         "wall_count": 1,
-        "top6_demand": 107400552,
-        "avg_top6_score": 3.79,
+        "top6_demand": 157395915,
+        "avg_top6_score": 3.81,
         "app_id": "com.kapron.ap.aicamview.tv",
         "top_pain_terms": [
           "ad",
@@ -5421,13 +6166,13 @@ window.__IDEA_RADAR_DATA__ = {
       "analyzed": 1,
       "metadata": {
         "query": "amazon price tracker",
-        "total_ratings": 5446,
+        "total_ratings": 5448,
         "strong_ext_count": 0,
         "target_ext": {
           "id": "neebplgakaahbhdphmkckjjcegoiijjo",
           "name": "Keepa - Amazon Price Tracker",
-          "score": 3.67,
-          "ratings": 5255,
+          "score": 3.69,
+          "ratings": 5257,
           "desc": "Adds price history charts and the option to be alerted on price drops to all supported Amazon sites.",
           "url": "https://chromewebstore.google.com/detail/neebplgakaahbhdphmkckjjcegoiijjo"
         }
@@ -5841,8 +6586,7 @@ window.__IDEA_RADAR_DATA__ = {
       "analyzed": 1,
       "metadata": {
         "matched_tech_trends": [
-          "tết dương lịch (1000+)",
-          "bảo hiểm (1000+)"
+          "iphone duo (200+)"
         ]
       }
     },
@@ -6180,7 +6924,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 11041,
+        "stars": 11253,
         "language": "Python",
         "topics": [
           "ccpa",
@@ -6209,7 +6953,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 8273,
+        "stars": 8360,
         "language": "Python",
         "topics": [
           "abliterated",
@@ -6238,7 +6982,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 12494,
+        "stars": 13106,
         "language": "C",
         "topics": [
           "hevc",
@@ -6345,7 +7089,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 1666,
+        "stars": 1684,
         "language": "Rust",
         "topics": [
           "3d",
@@ -6403,7 +7147,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 1007,
+        "stars": 1017,
         "language": "TypeScript",
         "topics": [
           "ai-agent",
@@ -6432,7 +7176,7 @@ window.__IDEA_RADAR_DATA__ = {
       "collected_at": "2026-12-16T15:50:37Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 776,
+        "stars": 781,
         "language": "JavaScript",
         "topics": [
           "audio",
@@ -6510,8 +7254,8 @@ window.__IDEA_RADAR_DATA__ = {
       "metadata": {
         "head_keyword": "screen translator",
         "wall_count": 0,
-        "top6_demand": 1707096176,
-        "avg_top6_score": 4.3,
+        "top6_demand": 38260577,
+        "avg_top6_score": 4.33,
         "app_id": "com.niven.translator",
         "top_pain_terms": [
           "ad",
@@ -6682,7 +7426,7 @@ window.__IDEA_RADAR_DATA__ = {
       "metadata": {
         "head_keyword": "quản lý bán hàng",
         "wall_count": 1,
-        "top6_demand": 312392,
+        "top6_demand": 312778,
         "avg_top6_score": 4.6,
         "app_id": "net.citigo.kiotviet.fnb.manager",
         "top_pain_terms": [
@@ -6952,7 +7696,7 @@ window.__IDEA_RADAR_DATA__ = {
       "analyzed": 1,
       "metadata": {
         "query": "shopee",
-        "total_ratings": 1146,
+        "total_ratings": 1153,
         "strong_ext_count": 1,
         "target_ext": {
           "id": "likamafaejphcadlcclbnjddckicmblo",
@@ -7081,483 +7825,19 @@ window.__IDEA_RADAR_DATA__ = {
           "offline"
         ]
       }
-    },
-    {
-      "id": "97f388dd40d40ca4734f",
-      "source_bot": "store_clone_bot",
-      "source_name": "Play Tường Yếu 2/6 (US)",
-      "signal_type": "open_wall_opportunity",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[TƯỜNG 2/6 | Cầu 18.2M | US] 'bluetooth finder' — Find My Bluetooth Device",
-      "summary": "XÁC MINH KHE HỞ THẬT (US) cho từ khóa gốc 'bluetooth finder': Tường Top 6 CHỈ CÓ 2/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.45★, NHƯNG TỔNG CẦU RẤT LỚN: 18.2M lượt tải! Top 5 thực tế màn hình đầu: [Find My Bluetooth Device (1.3M, 4.59★) · Bluetooth Finder: HotCold (6K, 4.87★) · Bluetooth Finder and Scanner (2.6M, 4.47★) · Find My Bluetooth Device UFind (348K, 4.52★) · BlueRadar: Bluetooth Finder (405K, 4.26★)]. App yếu mẫu: Find My Bluetooth Device (13.5M, 4.02★, ra Mar 1, 2019). Lỗi bị chửi nhiều nhất: ad, subscription, ads, scam, charge, expensive. Review 1-2★: [1★] Bluetooth is not working help | [1★] no, this didn't work for me to find the Bluetooth device. | [1★] why can't I cancel my subscription with the app, I didn't even use it but they took my money after a month | [1★] \"free trial\" just enter card details. I'll use a free app ty | [1★] bait for a free trial. not actually a free app. its £15 a month. | [1★] The app doesn't find my device",
-      "url": "https://play.google.com/store/apps/details?id=com.findmybluetooth.headset.headphones.devices",
-      "engagement_score": 88.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "head_keyword": "bluetooth finder",
-        "wall_count": 2,
-        "top6_demand": 18215081,
-        "avg_top6_score": 4.46,
-        "app_id": "com.findmybluetooth.headset.headphones.devices",
-        "top_pain_terms": [
-          "ad",
-          "subscription",
-          "ads",
-          "scam",
-          "charge",
-          "expensive"
-        ]
-      }
-    },
-    {
-      "id": "5a6292df19be29770d0d",
-      "source_bot": "web_ext_bot",
-      "source_name": "Chrome Web Store (VN)",
-      "signal_type": "chrome_extension_gap",
-      "market": "VN",
-      "platform_hint": "Chrome Extension",
-      "title": "[Chrome Ext | Tường 1/6 | 253 ratings] 'tiktok shop' — TikTok Shop Product Scout, Research & Margin",
-      "summary": "Chrome Web Store (VN) từ khóa 'tiktok shop': Tổng 272 đánh giá trong Top 6, NHƯNG CHỈ CÓ 1/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [TikTok Shop Product Scout, R (0.0★, 0 ratings) · Product Image & Video Downlo (3.0★, 1 ratings) · Delzonic: TikTok Shop Produc (5.0★, 3 ratings) · TikTok Downloader, Sort & An (4.8★, 249 ratings)]. Extension mẫu để làm sạch & ngon hơn: TikTok Shop Product Scout, Research & Margin (0.0★, 0 ratings) — Instant on-page scorecard for TikTok Shop products: net margin after fees, sales, saturation and risk. Free, scored in your browser.",
-      "url": "https://chromewebstore.google.com/detail/ojbkkhbnonjhkbmnllbcdfokpgibgbae",
-      "engagement_score": 86.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "query": "tiktok shop",
-        "total_ratings": 272,
-        "strong_ext_count": 1,
-        "target_ext": {
-          "id": "ojbkkhbnonjhkbmnllbcdfokpgibgbae",
-          "name": "TikTok Shop Product Scout, Research & Margin",
-          "score": 0.0,
-          "ratings": 0,
-          "desc": "Instant on-page scorecard for TikTok Shop products: net margin after fees, sales, saturation and risk. Free, scored in your browser.",
-          "url": "https://chromewebstore.google.com/detail/ojbkkhbnonjhkbmnllbcdfokpgibgbae"
-        }
-      }
-    },
-    {
-      "id": "9dcc865678d45272b964",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #1] AWS Amplify",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): AWS Amplify. Mô tả: Fast Hosting, Postgres, and auth for web apps on AWS. Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/aws",
-      "engagement_score": 84.5,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 1
-      }
-    },
-    {
-      "id": "bc5be534c03d7e4b17ac",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/appideas",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Both",
-      "title": "[r/appideas] What’s a problem you face regularly that you wish someone would solve?",
-      "summary": "Người dùng trên r/appideas đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (0 pts, 18 bình luận). Tín hiệu: direct request. Nội dung gốc: I’m a developer looking to build something actually useful instead of another random side project",
-      "url": "https://www.reddit.com/r/AppIdeas/comments/1yk5s0l/whats_a_problem_you_face_regularly_that_you_wish/",
-      "engagement_score": 84.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "appideas",
-        "upvotes": 0,
-        "comments": 18,
-        "matched_signals": []
-      }
-    },
-    {
-      "id": "8167af4a57fea7abfb38",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #2] SparrowCRM",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): SparrowCRM. Mô tả: Unified context AI CRM to research, reach & retain customers Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/sparrowcrm",
-      "engagement_score": 83.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 2
-      }
-    },
-    {
-      "id": "c5dd91f9fd923da65445",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #3] Willow Notetaker",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Willow Notetaker. Mô tả: Take meeting notes without inviting a bot Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/willow-voice",
-      "engagement_score": 81.5,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 3
-      }
-    },
-    {
-      "id": "f237da202b03776b24e1",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/somebodymakethis",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Both",
-      "title": "[r/somebodymakethis] What features or additions would you like to see in an independent game project?",
-      "summary": "Người dùng trên r/somebodymakethis đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (0 pts, 6 bình luận). Tín hiệu: looking for. Nội dung gốc: I'm working on an independent game project built with Three.js, and I'm looking for ideas on what to add or improve.\n\nWhat features, mechanics, systems, or additions would you personally love to see in a game like this?\n\nI'm open to any creative suggestions. It doesn't have to be something conventional.\n\nI'd love to hear what the community thinks!",
-      "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1yltu8s/what_features_or_additions_would_you_like_to_see/",
-      "engagement_score": 81.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "somebodymakethis",
-        "upvotes": 0,
-        "comments": 7,
-        "matched_signals": [
-          "looking for"
-        ]
-      }
-    },
-    {
-      "id": "431c5fecbb0dfb304f3a",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/appideas",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Both",
-      "title": "[r/appideas] Script-to-video app that matches your own image folder, generates voiceover, and builds phrase cards",
-      "summary": "Người dùng trên r/appideas đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (2 pts, 0 bình luận). Tín hiệu: looking for, automate, automatically. Nội dung gốc: **Body:**\n\nNot a dev and don't have the bandwidth to build this, so throwing it out here for anyone looking for an app idea.\n\n**The Concept:**  \nMost AI video generators force you to use generic stock clips. This app automates the tedious grunt work of editing while letting creators use their own visuals—taking you from a raw script to a rough cut in minutes.\n\n**How the pipeline works:**\n\n* **Script Analysis:** You paste in a script, and an AI agent breaks it down by proper nouns, actions, and emotional beats.\n* **Smart Visual Matching:** It scans a folder of your own uploaded images (or pulls from a database/web search) to map the right visuals to the right lines.\n* **Voice & Sync:** It generates an AI voiceover and automatically cuts your matched images in and out to align with the narration.\n* **Auto Phrase Cards:** It spots the snappiest or most trending lines in your script and automatically generates visual text/image cards for them.\n* **Final Polish:** Once the rough cut is assembled, you jump in to add your own filters, effects, and personal touches.\n\n**Target Audience:**  \nSolo creators making commentary videos, history breakdowns, art exposés, short fiction, or quick soci",
-      "url": "https://www.reddit.com/r/AppIdeas/comments/1ykl2z7/scripttovideo_app_that_matches_your_own_image/",
-      "engagement_score": 81.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "appideas",
-        "upvotes": 2,
-        "comments": 0,
-        "matched_signals": [
-          "looking for",
-          "automate",
-          "automatically"
-        ]
-      }
-    },
-    {
-      "id": "c412f2b70a7cbe7325d9",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/selfhosted",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[r/selfhosted] Reitti (self-hosted location history): Historical Places, Map Extensions, a new Statistics report and Coverage Discovery",
-      "summary": "Người dùng trên r/selfhosted đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 0 bình luận). Tín hiệu: automatically, notification, extension. Nội dung gốc: Hey r/selfhosted,\n\nIt has been about three months since my last post here when I shipped the Panoramax street-photo integration. For anyone who has not seen it before, **Reitti** is a self-hosted personal location tracker and Google Timeline alternative (AGPL-3.0) that works with OwnTracks, GPSLogger, GPX/FIT imports, Immich, and couple more integrations.\n\nToday I published my last major release of the year. Quite a bit landed over the past few months, so instead of dumping a huge changelog, here are the biggest things that are new since September.\n\n# Historical Places\n\nIf you have five or ten years of location history, you probably know the problem: places change over time. A bakery you visited in 2014 might be a completely different shop today, and regular reverse geocoders only know what is at those coordinates right now.\n\nTogether with my reverse geocoder [Paikka](https://github.com/dedicatedcode/paikka), Reitti now stores and displays the **full history of a POI**. When you scroll back to an older visit, you see what that place was actually called when you were there. You can backfill existing places with a single \"Load History\" button in settings, and you can also pull POI po",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1ymbip9/reitti_selfhosted_location_history_historical/",
-      "engagement_score": 80.5,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "selfhosted",
-        "upvotes": 1,
-        "comments": 0,
-        "matched_signals": [
-          "automatically",
-          "notification",
-          "extension"
-        ]
-      }
-    },
-    {
-      "id": "cc391c4626e512e24637",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #4] viewtower.ai",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): viewtower.ai. Mô tả: Manage and Sync AI Agent Skills across your team and agents. Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/viewtower-ai",
-      "engagement_score": 80.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 4
-      }
-    },
-    {
-      "id": "e44e659934ef27bec312",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/selfhosted",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[r/selfhosted] Four-tier hardware matrix for self-hosting local coding agents: 128 GB vs 256 GB vs 512 GB (Strix Halo vs Mac Studio, power & Wh/task)",
-      "summary": "Người dùng trên r/selfhosted đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 0 bình luận). Tín hiệu: offline. Nội dung gốc: I wanted to see what you actually need to buy if you want to self-host coding agents 100% offline with zero cloud API keys, so I ran the exact same 8 multi-file Python/TypeScript tasks in Pi (seed 42, hidden test suite) across four local memory tiers: a single 128 GB AMD Strix Halo mini PC (\\~$4,000), two clustered into 256 GB (\\~$8,000), a Mac Studio M5 Ultra capped strictly to 256 GB (\\~$11,300, 0 swap verified), and the full 512 GB baseline (\\~$22,800).\n\nThe surprise for a self-hosted home setup was the single 128 GB box. Running Inkling 2 Mini on AMD Loom (72.9 GB peak RAM, 16.2 W idle / 99.8 W load, 9.5 Wh per solve) solved 7/8 tasks in a 4.6m median, beating both 256 GB Mac Studio setups on accuracy (6/8, though the Mac was much faster at 2.5m median and drew only 1.4 W idle / 5.3 Wh per solve).\n\nClustering two 128 GB Strix Halos into 256 GB was the only sub-512 GB rig to match 8/8 using resident 550B DeepSeek V4.1 Flash Q2, but wall time jumped to 20.7m median and energy hit 78.8 Wh per solve. If you run two concurrent agents, keeping those two 128 GB nodes independent finished both tasks in 4m 26s vs 32m 15s serialized on the cluster.\n\nAll 66 task CSVs, memory-cap receipts,",
-      "url": "https://www.reddit.com/r/selfhosted/comments/1ymc65b/fourtier_hardware_matrix_for_selfhosting_local/",
-      "engagement_score": 79.5,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "selfhosted",
-        "upvotes": 1,
-        "comments": 0,
-        "matched_signals": [
-          "offline"
-        ]
-      }
-    },
-    {
-      "id": "bc81a2859de194a1ffa0",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #5] G-MOS",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): G-MOS. Mô tả: Create self-updating ad creatives from your product feed Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/g-mos",
-      "engagement_score": 78.5,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 5
-      }
-    },
-    {
-      "id": "d6d4585489d152d991f8",
-      "source_bot": "demand_radar_bot",
-      "source_name": "Google Unmet Demand (VN)",
-      "signal_type": "search_demand_cluster",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[Nhu cầu tìm kiếm VN] 'web tính' (10 cụm từ thật)",
-      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'web tính' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): web tính thời gian giải rubik | web tính điểm ueh | web tính calo giảm cân | web tính điểm gpa đại học | web tính calo thức ăn | web tính điểm | web tính điểm ussh | web tính bmi | web tính thời gian học | web tính gpa | web tính xu nông sản play together | web tính giá nông sản play together | web tính điểm nông lâm | web tính xu nông trại",
-      "url": "https://www.google.com/search?q=web+t%C3%ADnh",
-      "engagement_score": 78.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "seed": "web tính ",
-        "lang": "vi",
-        "suggestions": [
-          "web tính thời gian giải rubik",
-          "web tính điểm ueh",
-          "web tính calo giảm cân",
-          "web tính điểm gpa đại học",
-          "web tính calo thức ăn",
-          "web tính điểm",
-          "web tính điểm ussh",
-          "web tính bmi",
-          "web tính thời gian học",
-          "web tính gpa",
-          "web tính xu nông sản play together",
-          "web tính giá nông sản play together",
-          "web tính điểm nông lâm",
-          "web tính xu nông trại"
-        ]
-      }
-    },
-    {
-      "id": "e39218a54e6fd6bc777c",
-      "source_bot": "demand_radar_bot",
-      "source_name": "Google Unmet Demand (VN)",
-      "signal_type": "search_demand_cluster",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[Nhu cầu tìm kiếm VN] 'công cụ online' (13 cụm từ thật)",
-      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'công cụ online' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): công cụ online | công cụ online miễn phí | công cụ vẽ online | công cụ vẽ online miễn phí | công cụ photoshop online | công cụ dạy online | công cụ pdf online | công cụ marketing online | công cụ dịch online | công cụ ai online | công cụ tính tiền điện online | công cụ tính tiền nước online | công cụ tính tiền thai sản online",
-      "url": "https://www.google.com/search?q=c%C3%B4ng+c%E1%BB%A5+online",
-      "engagement_score": 78.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "seed": "công cụ online ",
-        "lang": "vi",
-        "suggestions": [
-          "công cụ online",
-          "công cụ online miễn phí",
-          "công cụ vẽ online",
-          "công cụ dạy online",
-          "công cụ photoshop online",
-          "công cụ vẽ online miễn phí",
-          "công cụ pdf online",
-          "công cụ marketing online",
-          "công cụ dịch online",
-          "công cụ ai online"
-        ]
-      }
-    },
-    {
-      "id": "1470fbc5178e0649e1d5",
-      "source_bot": "demand_radar_bot",
-      "source_name": "Google Unmet Demand (VN)",
-      "signal_type": "search_demand_cluster",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[Nhu cầu tìm kiếm VN] 'tra cứu' (20 cụm từ thật)",
-      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'tra cứu' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): tra cứu mã số thuế | tra cứu số điện thoại ở mỹ | tra cứu mã số thuế cá nhân | tra cứu thông tin người nộp thuế | tra cứu phạt nguội | tra cứu nợ thuế | tra cứu thuế | tra cứu nợ thuế cá nhân bằng cccd | tra cứu nợ thuế cá nhân online | tra cứu bảo hiểm y tế | tra cứu tính tiền điện | tra cứu tính tiền bảo hiểm xã hội | tra cứu hóa đơn máy tính tiền | tra cứu hóa đơn máy tính tiền trên hoadondientu | tra cứu hóa đơn máy tính tiền vnpt | tra cứu hóa đơn máy tính tiền bị lỗi | tra cứu hóa đơn từ máy tính tiền | tra cứu hóa đơn xuất từ máy tính tiền | cách tra cứu hóa đơn máy tính tiền | tra cứu hóa đơn điện tử máy tính tiền",
-      "url": "https://www.google.com/search?q=tra+c%E1%BB%A9u",
-      "engagement_score": 78.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "seed": "tra cứu ",
-        "lang": "vi",
-        "suggestions": [
-          "tra cứu mã số thuế cá nhân",
-          "tra cứu mã số thuế",
-          "tra cứu thông tin người nộp thuế",
-          "tra cứu nợ thuế",
-          "tra cứu thuế",
-          "tra cứu thuế việt nam",
-          "tra cứu nợ thuế cá nhân online",
-          "tra cứu nợ thuế cá nhân",
-          "tra cứu mã số thuế cá nhân bằng cccd",
-          "tra cứu nợ thuế doanh nghiệp",
-          "tra cứu nông lâm",
-          "tra cứu nông lâm 2026",
-          "tra cứu nông nghiệp",
-          "tra cứu nông lâm tphcm",
-          "tra cứu nông học",
-          "tra cứu nông lâm 2025",
-          "tra cứu nông nghiệp 2026",
-          "tra cứu giá nông sản",
-          "tra cứu đh nông lâm",
-          "tra cứu đất nông nghiệp"
-        ]
-      }
-    },
-    {
-      "id": "564bb2d7c891ec2a47a3",
-      "source_bot": "demand_radar_bot",
-      "source_name": "Google Unmet Demand (VN)",
-      "signal_type": "search_demand_cluster",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[Nhu cầu tìm kiếm VN] 'app đọc thông báo' (9 cụm từ thật)",
-      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'app đọc thông báo' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): app đọc thông báo chuyển khoản | app đọc thông báo chuyển khoản ngân hàng | app đọc thông báo | app đọc thông báo ngân hàng | app đọc thông báo biến động số dư | app đọc thông báo điện thoại | đọc thông báo trên app mb | app đọc biển báo giao thông | cách đọc thông báo trên app mb bank | app đọc biển báo giao thông miễn phí",
-      "url": "https://www.google.com/search?q=app+%C4%91%E1%BB%8Dc+th%C3%B4ng+b%C3%A1o",
-      "engagement_score": 78.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "seed": "app đọc thông báo ",
-        "lang": "vi",
-        "suggestions": [
-          "app đọc thông báo chuyển khoản",
-          "app đọc thông báo chuyển khoản ngân hàng",
-          "app đọc thông báo",
-          "app đọc thông báo ngân hàng",
-          "app đọc thông báo biến động số dư",
-          "app đọc thông báo điện thoại",
-          "đọc thông báo trên app mb",
-          "app đọc biển báo giao thông",
-          "cách đọc thông báo trên app mb bank",
-          "app đọc biển báo giao thông miễn phí"
-        ]
-      }
-    },
-    {
-      "id": "0a0fe831aef3be7ae2d9",
-      "source_bot": "demand_radar_bot",
-      "source_name": "Google Unmet Demand (VN)",
-      "signal_type": "search_demand_cluster",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[Nhu cầu tìm kiếm VN] 'app dịch màn hình' (10 cụm từ thật)",
-      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'app dịch màn hình' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): app dịch màn hình android | app dịch màn hình máy tính | app dịch màn hình ios | app dịch màn hình theo thời gian thực | app dịch màn hình video | app dịch màn hình khi xem phim | app dịch màn hình không quảng cáo | app dịch màn hình cho iphone | app dịch màn hình khi chơi game android | app dịch màn hình game",
-      "url": "https://www.google.com/search?q=app+d%E1%BB%8Bch+m%C3%A0n+h%C3%ACnh",
-      "engagement_score": 78.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "seed": "app dịch màn hình ",
-        "lang": "vi",
-        "suggestions": [
-          "app dịch màn hình máy tính",
-          "app dịch màn hình khi chơi game",
-          "app dịch màn hình điện thoại",
-          "app dịch màn hình android",
-          "app dịch màn hình game pc",
-          "app dịch màn hình khi chơi game android",
-          "app dịch màn hình cho iphone",
-          "app dịch màn hình game",
-          "app dịch màn hình trực tiếp pc",
-          "app dịch màn hình trực tiếp"
-        ]
-      }
-    },
-    {
-      "id": "5c9336f3f530e78563b7",
-      "source_bot": "demand_radar_bot",
-      "source_name": "Google Unmet Demand (VN)",
-      "signal_type": "search_demand_cluster",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[Nhu cầu tìm kiếm VN] 'phần mềm quản lý' (16 cụm từ thật)",
-      "summary": "Người dùng VN đang tìm trên Google quanh cụm 'phần mềm quản lý' (ưu tiên lọc ra những nhu cầu ngách hẹp CHƯA có app lớn chiếm lĩnh): phần mềm quản lý cán bộ công chức viên chức | phần mềm quản lý hồ sơ cán bộ công chức viên chức | phần mềm quản lý đoàn viên | phần mềm quản lý hồ sơ cán bộ công chức viên chức tphcm | phần mềm quản lý bán hàng | phần mềm quản lý cán bộ ccvc vnpt | phần mềm quản lý kho | phần mềm quản lý ccvc cần thơ | phần mềm quản lý nhân sự | phần mềm quản lý cán bộ bộ tài chính | phần mềm quản lý nông nghiệp | phần mềm quản lý nông sản | phần mềm quản lý hội viên nông dân | phần mềm quản lý sản xuất nông nghiệp | phần mềm quản lý vật tư nông nghiệp | phần mềm quản lý thu mua nông sản | phần mềm quản lý bán hàng nông sản | phần mềm quản lý bán vật tư nông nghiệp | phần mềm quản lý bán hàng vật tư nông nghiệp | tải phần mềm quản lý hội viên nông dân",
-      "url": "https://www.google.com/search?q=ph%E1%BA%A7n+m%E1%BB%81m+qu%E1%BA%A3n+l%C3%BD",
-      "engagement_score": 78.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "seed": "phần mềm quản lý ",
-        "lang": "vi",
-        "suggestions": [
-          "phần mềm quản lý cán bộ công chức viên chức",
-          "phần mềm quản lý hồ sơ cán bộ công chức viên chức",
-          "phần mềm quản lý đoàn viên",
-          "phần mềm quản lý hồ sơ cán bộ công chức viên chức tphcm",
-          "phần mềm quản lý bán hàng",
-          "phần mềm quản lý cán bộ ccvc vnpt",
-          "phần mềm quản lý kho",
-          "phần mềm quản lý ccvc cần thơ",
-          "phần mềm quản lý nhân sự",
-          "phần mềm quản lý cán bộ bộ tài chính",
-          "phần mềm quản lý nông nghiệp",
-          "phần mềm quản lý nông sản",
-          "phần mềm quản lý hội viên nông dân",
-          "phần mềm quản lý sản xuất nông nghiệp",
-          "phần mềm quản lý vật tư nông nghiệp",
-          "phần mềm quản lý thu mua nông sản",
-          "phần mềm quản lý bán hàng nông sản",
-          "phần mềm quản lý bán vật tư nông nghiệp",
-          "phần mềm quản lý bán hàng vật tư nông nghiệp",
-          "tải phần mềm quản lý hội viên nông dân"
-        ]
-      }
-    },
-    {
-      "id": "8f7cbbfbb254aa6ff2c9",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #6] Google Lyria 4",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Google Lyria 4. Mô tả: Make, edit and remix songs with stems and a song plan Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/google",
-      "engagement_score": 77.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 6
-      }
     }
   ],
   "runs": [
+    {
+      "id": 7,
+      "run_date": "2026-12-22T05:54:36Z",
+      "bots_run": "store,webext,pain,launch,radar",
+      "signals_fetched": 54,
+      "signals_new": 19,
+      "ideas_created": 7,
+      "status": "ok",
+      "notes": ""
+    },
     {
       "id": 6,
       "run_date": "2026-12-21T04:33:28Z",

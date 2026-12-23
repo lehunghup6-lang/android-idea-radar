@@ -1,8 +1,8 @@
-# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-22)
+# Báo Cáo IdeaRadar v4 — Soi Tường Top 6 + Chrome Ext & WebApp SEO (2026-12-23)
 
-- **Thời gian cập nhật (UTC):** `2026-12-22 05:54 UTC`
-- **Tín hiệu quét phiên này:** `54` (mới: `19`)
-- **Đạt chuẩn (qua bài test Tường Top 6):** `62` *(Android Tường Yếu: `38` · Chrome Ext: `17` · WebApp/Hybrid: `10`)* | **Bị chặn Tường đặc/Ít cầu:** `8`
+- **Thời gian cập nhật (UTC):** `2026-12-23 05:12 UTC`
+- **Tín hiệu quét phiên này:** `59` (mới: `22`)
+- **Đạt chuẩn (qua bài test Tường Top 6):** `69` *(Android Tường Yếu: `43` · Chrome Ext: `19` · WebApp/Hybrid: `11`)* | **Bị chặn Tường đặc/Ít cầu:** `9`
 
 ---
 
@@ -20,24 +20,25 @@
 | 8 | **90** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Smart Location Reminder | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1yn2bi0/how_to_get_a_notification_reminder_only_on/) |
 | 9 | **90** | Cửa mở vừa (Tường 2/6 ≥4.5★) | Android App | Global (US) | Bluetooth Finder Pro | [Play Tường Yếu 2/6 (US)](https://play.google.com/store/apps/details?id=com.findmybluetooth.headset.headphones.devices) |
 | 10 | **90** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Global (US) | Smart Alarm Manager | [Reddit r/shortcuts](https://www.reddit.com/r/shortcuts/comments/1ylpa4l/thoughts_on_best_way_to_automate_toggling_alarms/) |
-| 11 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android + Web | Global + VN | Telegram Downloader Pro | [GitHub New (CLI/Media/OCR tools (>100★))](https://github.com/beautifulrem/tdl-next) |
-| 12 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | VN | Facebook Posts Scraper | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf) |
-| 13 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Tra Cứu Phạt Nguội | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic) |
-| 14 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | Việt Nam | Automatic Zalo Translator | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/abeeejocabhdahopehakmmgmdfkbnemb) |
-| 15 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Shizuku ADB Manager | [Reddit r/automateuser](https://www.reddit.com/r/AutomateUser/comments/1ycydu3/shizuku_keeper_v596_persistent_shizuku_136/) |
-| 16 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Screen Translate AI | [Play Tường Yếu 0/6 (US)](https://play.google.com/store/apps/details?id=com.niven.translator) |
-| 17 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global + VN | Facebook Video Downloader | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/jnlfiinenhhbenihclpgladoijjfbgee) |
-| 18 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | Sheet Export Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ibpbagbedfnlepijbnjeanihpoohkocm) |
-| 19 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | TailRemote Companion | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote) |
-| 20 | **88** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Việt Nam | Long Châu Pro | [App Store VN (23,211★)](https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2) |
-| 21 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global | AI Video Studio | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/ZSeven-W/craft-flow) |
-| 22 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Dịch Màn Hình Pro | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen) |
-| 23 | **88** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | Linguist TTS Fix | [Reddit r/chrome_extensions](https://www.reddit.com/r/chrome_extensions/comments/1yn4sti/did_the_linguist_extension_text_to_speech/) |
-| 24 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | iOS -> Android Port | Việt Nam | Jump Desktop Android | [App Store VN (1,840★)](https://apps.apple.com/vn/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=2) |
+| 11 | **89** | Chrome Extension (Cửa rộng) | Chrome Extension | Global (US) | Prompt Engineer Pro | [Product Hunt Daily](https://www.producthunt.com/products/claude) |
+| 12 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android + Web | Global + VN | Telegram Downloader Pro | [GitHub New (CLI/Media/OCR tools (>100★))](https://github.com/beautifulrem/tdl-next) |
+| 13 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | VN | Facebook Posts Scraper | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf) |
+| 14 | **89** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Tra Cứu Phạt Nguội | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.ots.c08.vnetraffic) |
+| 15 | **89** | Chrome Ext (Tường 1/6) | Chrome Extension | Việt Nam | Automatic Zalo Translator | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/abeeejocabhdahopehakmmgmdfkbnemb) |
+| 16 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Shizuku ADB Manager | [Reddit r/automateuser](https://www.reddit.com/r/AutomateUser/comments/1ycydu3/shizuku_keeper_v596_persistent_shizuku_136/) |
+| 17 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | Screen Translate AI | [Play Tường Yếu 0/6 (US)](https://play.google.com/store/apps/details?id=com.niven.translator) |
+| 18 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global + VN | Facebook Video Downloader | [Chrome Web Store (VN)](https://chromewebstore.google.com/detail/jnlfiinenhhbenihclpgladoijjfbgee) |
+| 19 | **89** | Chrome Ext (Tường 0/6) | Chrome Extension | Global (US) | Sheet Export Pro | [Chrome Web Store (US)](https://chromewebstore.google.com/detail/ibpbagbedfnlepijbnjeanihpoohkocm) |
+| 20 | **89** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Global (US) | TailRemote Companion | [GitHub New (Self-hosted missing Mobile App (>100★))](https://github.com/LewisOrton/tailremote) |
+| 21 | **88** | Chrome Extension (Cửa rộng) | Chrome Extension | Global + VN | Chrome Extension: AI Web Summarizer | [Product Hunt Daily](https://www.producthunt.com/products/rex-chat) |
+| 22 | **88** | Khe hở thật (Tường 0/6 ≥4.5★) | Android App | Việt Nam | Long Châu Pro | [App Store VN (23,211★)](https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2) |
+| 23 | **88** | WebApp SEO / Micro-SaaS | WebApp / PWA | Global | AI Video Studio | [GitHub New (Browser Extension / Web Utility (>40★))](https://github.com/ZSeven-W/craft-flow) |
+| 24 | **88** | Khe hở thật (Tường 1/6 ≥4.5★) | Android App | Việt Nam | Dịch Màn Hình Pro | [Play Tường Yếu 1/6 (VN)](https://play.google.com/store/apps/details?id=com.recognize_text.translate.screen) |
 
 ### Các kèo bị Wall-Killer v4 tự động đánh rớt (để bạn tham khảo khỏi mất công làm)
 
 - ~~Shift Manager Pro~~ (`70/100` — **Tường đặc (5/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'shift schedule' (US) gặp ngay 5/6 app đạt ≥4.5★ (≥50K tải), TB 4.66★ (Tổng cầu 20.7M): [Work Shift Calendar (13.7M, 4.68★) · Shift Calendar (since 2013) (3.3M, 4.63★) · Supershift Shift Work Calendar (2.2M, 4.83★) · My Shift Planner - Calendar (1.1M, 4.84★) · NextShift - Shift Calendar (106K, 4.74★)].
+- ~~AdGuard Safari Blocker (Android Port)~~ (`69/100` — **Tường đặc (4/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chặn quảng cáo' (VN) gặp ngay 4/6 app đạt ≥4.5★ (≥50K tải), TB 4.51★ (Tổng cầu 147.1M): [Tắt quảng cáo tự bật lên (14.3M, 4.7★) · FREE ADBLOCKER BROWSER (56.0M, 4.85★) · AdGuard Content Blocker (22.7M, 4.05★) · Adblock Browser: Fast & Secure (32.9M, 4.7★) · AdBlock for Samsung Browser (18.8M, 4.53★)].
 - ~~Hypic AI Editor~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.7M): [Hypic - Photo Editor & AI Art (137.1M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.3M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].
 - ~~Hypic Android Fix~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.2M): [Hypic - Photo Editor & AI Art (136.9M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.1M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].
 - ~~WishList Sync~~ (`68/100` — **Tường đặc (3/6 app ≥4.5★)**): LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'wishlist app' (US) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.44★ (Tổng cầu 7.8M): [Wishlist Maker - Listful (585K, 4.69★) · GoWish - Your Digital Wishlist (5.7M, 3.26★) · Giftful - Gift List & Wishlist (547K, 4.72★) · GiftList - Wishlist & Registry (48K, 4.92★) · Giftster: The Family Wish List (490K, 4.68★)].
@@ -210,7 +211,23 @@
 - **Từ khóa ASO / SEO:** `alarm manager`, `smart alarm`, `batch alarm`, `nfc alarm`
 - **Rủi ro & Cách né:** Hệ điều hành Android chặn background process; giải quyết bằng cách tối ưu hóa Foreground Service.
 
-### 11. Telegram Downloader Pro — `89/100`
+### 11. Prompt Engineer Pro — `89/100`
+> Thư viện prompt tối ưu cho Claude & GPT
+
+- **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `Global (US)` | **Xác minh:** `Chrome Extension (Cửa rộng)`
+- **Bằng chứng Top 6 thực tế:** Tiện ích trình duyệt nhắm từ khóa 'prompt library' — tránh hoàn toàn bức tường studio trên Google Play.
+- **Điểm 5 trục (/20):** Pain `17` · Tiền `16` · MVP `19` · Cửa vào `19` · Giải pháp `18`
+- **Nguồn gốc:** [Product Hunt Daily](https://www.producthunt.com/products/claude)
+- **Nỗi đau & Cơ hội:** Người dùng thường xuyên quên cấu trúc prompt hiệu quả cho các model mới như Claude Opus. Cần một công cụ lưu trữ và chèn nhanh vào trình duyệt.
+- **Trích dẫn thực tế:** "I always forget the best prompt structure"; "Hard to manage prompts across different AI tools"
+- **Chiến lược thắng & kéo user:** Extension cho phép lưu prompt theo danh mục, hỗ trợ chèn nhanh bằng phím tắt vào giao diện chat của Claude/ChatGPT.
+- **Tính năng MVP (5–14 ngày):** Lưu trữ prompt cá nhân · Thư viện prompt cộng đồng · Phím tắt chèn prompt · Đồng bộ đám mây
+- **Mô hình kiếm tiền:** Freemium (tính năng sync), Bán gói prompt chuyên nghiệp
+- **Tech Stack:** `JavaScript, Chrome Extension API, Supabase`
+- **Từ khóa ASO / SEO:** `prompt library`, `ai prompt helper`, `claude prompts`, `chatgpt assistant`
+- **Rủi ro & Cách né:** Nền tảng AI thay đổi giao diện
+
+### 12. Telegram Downloader Pro — `89/100`
 > Tải video/file Telegram cực nhanh, hỗ trợ resume, giao diện tối giản cho người dùng phổ thông.
 
 - **Nền tảng:** `Android + Web` | **Cơ hội:** `Bọc Tool / Nhu Cầu Mới` | **Thị trường:** `Global + VN` | **Xác minh:** `Khe hở thật (Tường 1/6 ≥4.5★)`
@@ -226,7 +243,7 @@
 - **Từ khóa ASO / SEO:** `telegram video downloader`, `telegram file saver`, `tải video telegram`, `telegram media downloader`
 - **Rủi ro & Cách né:** Telegram thay đổi API (cần cập nhật core thường xuyên).
 
-### 12. Facebook Posts Scraper — `89/100`
+### 13. Facebook Posts Scraper — `89/100`
 > Xuất dữ liệu bài viết Facebook sang Excel/CSV chỉ với 1 cú click.
 
 - **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `VN` | **Xác minh:** `Chrome Ext (Tường 1/6)`
@@ -242,7 +259,7 @@
 - **Từ khóa ASO / SEO:** `facebook export`, `facebook scraper`, `data extraction`, `marketing tool`
 - **Rủi ro & Cách né:** Facebook thay đổi giao diện thường xuyên, cần cập nhật liên tục.
 
-### 13. Tra Cứu Phạt Nguội — `89/100`
+### 14. Tra Cứu Phạt Nguội — `89/100`
 > Tra cứu phạt nguội nhanh, chính xác, thông báo ngay khi có vi phạm mới.
 
 - **Nền tảng:** `Android App` | **Cơ hội:** `Tường Play Yếu` | **Thị trường:** `Việt Nam` | **Xác minh:** `Khe hở thật (Tường 1/6 ≥4.5★)`
@@ -258,7 +275,7 @@
 - **Từ khóa ASO / SEO:** `tra cứu phạt nguội`, `phạt nguội`, `kiểm tra phạt nguội`, `phạt nguội ô tô`
 - **Rủi ro & Cách né:** Phụ thuộc vào dữ liệu từ cổng thông tin CSGT, cần cập nhật API thường xuyên.
 
-### 14. Automatic Zalo Translator — `89/100`
+### 15. Automatic Zalo Translator — `89/100`
 > Tiện ích Chrome dịch tin nhắn Zalo Web tức thì, hỗ trợ 100+ ngôn ngữ.
 
 - **Nền tảng:** `Chrome Extension` | **Cơ hội:** `Chrome Extension` | **Thị trường:** `Việt Nam` | **Xác minh:** `Chrome Ext (Tường 1/6)`
@@ -273,19 +290,3 @@
 - **Tech Stack:** `JavaScript (Vanilla) + Chrome Extension API + Google Translate API`
 - **Từ khóa ASO / SEO:** `zalo`, `dịch zalo`, `zalo translator`, `zalo web`
 - **Rủi ro & Cách né:** Zalo thay đổi cấu trúc DOM của web; cần update extension thường xuyên.
-
-### 15. Shizuku ADB Manager — `89/100`
-> Ứng dụng 1-chạm giúp quản lý Shizuku & ADB không cần PC, thay thế các flow Automate phức tạp.
-
-- **Nền tảng:** `Android App` | **Cơ hội:** `Bọc Tool / Nhu Cầu Mới` | **Thị trường:** `Global (US)` | **Xác minh:** `Khe hở thật (Tường 0/6 ≥4.5★)`
-- **Bằng chứng Top 6 thực tế:** XÁC MINH TƯỜNG YẾU — Gõ 'shizuku manager' (US) chỉ có 0/6 app đạt ≥4.5★ (TB 4.29★), tổng cầu Top 6 đạt 552.8M tải: [Shizuku (48.2M, 4.18★) · TaskManager - [Shizuku/Root] (44K, 4.29★) · Running Services Monitor (16K, 4.32★) · Solid Explorer File Manager (14.2M, 4.49★) · Root Prefs & SQLite Editor (2K, 0.0★)].
-- **Điểm 5 trục (/20):** Pain `18` · Tiền `17` · MVP `17` · Cửa vào `19` · Giải pháp `18`
-- **Nguồn gốc:** [Reddit r/automateuser](https://www.reddit.com/r/AutomateUser/comments/1ycydu3/shizuku_keeper_v596_persistent_shizuku_136/)
-- **Nỗi đau & Cơ hội:** Người dùng Android 11+ cần dùng Shizuku để can thiệp hệ thống nhưng phải cài Automate và tự viết flow cực khó. Các app hiện tại trên Play Store thường bị bỏ hoang hoặc quảng cáo quá nhiều.
-- **Trích dẫn thực tế:** "I'm tired of setting up Shizuku every time I reboot my phone."; "Is there a simpler way to keep ADB active without a PC?"
-- **Chiến lược thắng & kéo user:** Tạo giao diện UI cực sạch, tập trung vào tính năng 'Auto-start on boot' và 'One-tap ADB activation'. Marketing qua các group Reddit/XDA.
-- **Tính năng MVP (5–14 ngày):** Auto-start Shizuku on boot · One-tap ADB wireless activation · Connection status dashboard · Battery-optimized background service
-- **Mô hình kiếm tiền:** Freemium (Pro cho tính năng Auto-start)
-- **Tech Stack:** `Kotlin, Shizuku API, Android Service`
-- **Từ khóa ASO / SEO:** `shizuku`, `adb wireless`, `no root`, `android automation`
-- **Rủi ro & Cách né:** Google thay đổi chính sách quyền truy cập hệ thống; giải pháp: tuân thủ nghiêm ngặt tài liệu Shizuku chính chủ.

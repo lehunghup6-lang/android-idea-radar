@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23 05:12 UTC",
+  "generated_at": "2026-12-24 05:20 UTC",
   "version": "v4-wall-killer",
   "stats": {
-    "total_ideas": 78,
-    "passed_ideas": 69,
-    "blocked_walls": 9,
-    "android_open": 43,
-    "chrome_ext": 19,
-    "web_ideas": 11,
+    "total_ideas": 82,
+    "passed_ideas": 74,
+    "blocked_walls": 8,
+    "android_open": 47,
+    "chrome_ext": 20,
+    "web_ideas": 12,
     "top_score": 93,
     "total_signals": 200
   },
@@ -279,6 +279,51 @@
         "prompt manager",
         "claude assistant",
         "gemini tool"
+      ]
+    },
+    {
+      "id": "6883265e8c70601676",
+      "title": "ZaDark - Zalo Dark Mode Extension",
+      "tagline": "Mang trải nghiệm Dark Mode mượt mà cho Zalo Web, thay thế hoàn toàn giao diện mặc định gây mỏi mắt.",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "Việt Nam",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (VN)",
+      "source_url": "https://chromewebstore.google.com/detail/llfhpkkeljlgnjgkholeppfnepmjppob",
+      "pain_summary": "Zalo Web mặc định không có chế độ tối, gây khó chịu cho người dùng văn phòng làm việc đêm. Các extension hiện tại chưa tối ưu hoặc bị bỏ hoang.",
+      "clone_strategy": "Tối ưu hiệu năng render CSS, thêm tính năng tự động chuyển đổi theo giờ, SEO từ khóa 'Zalo Dark Mode' trên Google Search.",
+      "monetization_model": "Donate / Freemium (tính năng nâng cao)",
+      "tech_stack": "JavaScript, CSS, Manifest V3",
+      "risks": "Zalo cập nhật giao diện làm vỡ layout (cần update CSS thường xuyên).",
+      "competition_level": "Chrome Ext (Tường 0/6)",
+      "competition_proof": "Chrome Web Store 'zalo': 66 đánh giá, chỉ 0/6 extension mạnh ≥4.6★ → Dễ lên Top hơn CH Play rất nhiều.",
+      "score_total": 90,
+      "score_pain": 18,
+      "score_money": 15,
+      "score_mvp": 20,
+      "score_competition": 19,
+      "score_clone": 18,
+      "created_at": "2026-12-24T05:20:42Z",
+      "updated_at": "2026-12-24T05:20:42Z",
+      "source_signal_ids": [
+        "5be7a519993a2cd781dc"
+      ],
+      "customer_quotes": [
+        "Cực kỳ cần thiết cho dân văn phòng hay làm đêm.",
+        "Zalo web sáng quá, dùng cái này đỡ mỏi mắt hẳn."
+      ],
+      "mvp_features": [
+        "Chế độ Dark Mode tự động",
+        "Tùy chỉnh độ sáng/tương phản",
+        "Bật/tắt nhanh bằng phím tắt",
+        "Không thu thập dữ liệu người dùng"
+      ],
+      "aso_seo_keywords": [
+        "zalo dark mode",
+        "giao diện tối zalo",
+        "zalo web dark",
+        "dark mode cho zalo"
       ]
     },
     {
@@ -907,6 +952,51 @@
       ]
     },
     {
+      "id": "9a28742080b350103b",
+      "title": "Camera IP Viewer Pro",
+      "tagline": "Ứng dụng xem camera IP ổn định, không quảng cáo bẩn, hỗ trợ đa dạng dòng camera cũ.",
+      "platform": "Android App",
+      "opportunity_type": "Tường Play Yếu",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (VN)",
+      "source_url": "https://play.google.com/store/apps/details?id=com.yoosee",
+      "pain_summary": "Các app camera hiện tại (Yoosee, v.v.) bị người dùng chửi rủa vì quảng cáo quá nhiều, lag và lỗi kết nối. Nhu cầu xem camera là hàng ngày.",
+      "clone_strategy": "Tập trung vào tốc độ load cam, loại bỏ quảng cáo gây phiền, hỗ trợ giao thức ONVIF phổ biến.",
+      "monetization_model": "Freemium (bản Pro không quảng cáo, lưu cloud)",
+      "tech_stack": "Kotlin, ExoPlayer, RTSP library",
+      "risks": "Độ phức tạp về kỹ thuật kết nối các dòng cam khác nhau.",
+      "competition_level": "Khe hở thật (Tường 1/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'xem camera ip' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 3.94★), tổng cầu Top 6 đạt 157.2M tải: [Yoosee (68.4M, 2.98★) · IP Camera Viewer (4.4M, 3.77★) · IP Camera: Xem camera giám sát (17K, 0.0★) · EZVIZ (50.7M, 4.64★) · Security Camera: IP Cam Viewer (791, 0.0★)].",
+      "score_total": 88,
+      "score_pain": 19,
+      "score_money": 18,
+      "score_mvp": 15,
+      "score_competition": 19,
+      "score_clone": 17,
+      "created_at": "2026-12-24T05:20:42Z",
+      "updated_at": "2026-12-24T05:20:42Z",
+      "source_signal_ids": [
+        "d0b8b925d51e9730fb25"
+      ],
+      "customer_quotes": [
+        "Quảng cáo che hết màn hình, không xem được cam.",
+        "App quá lag, mỗi lần mở là hiện quảng cáo."
+      ],
+      "mvp_features": [
+        "Quét camera trong mạng LAN",
+        "Hỗ trợ ONVIF/RTSP",
+        "Xem đa màn hình",
+        "Chụp ảnh nhanh"
+      ],
+      "aso_seo_keywords": [
+        "xem camera ip",
+        "camera giám sát",
+        "xem cam yoosee",
+        "ip camera viewer"
+      ]
+    },
+    {
       "id": "7b417aded0a2fd322b",
       "title": "Chrome Extension: AI Web Summarizer",
       "tagline": "Tóm tắt nội dung trang web, bài báo, tài liệu chỉ với 1 cú click.",
@@ -1307,6 +1397,51 @@
         "app folder",
         "auto sort apps",
         "launcher tool"
+      ]
+    },
+    {
+      "id": "2a001058df6b35d1a1",
+      "title": "Resolutioner Pro - Calculator",
+      "tagline": "Công cụ tính toán tỷ lệ khung hình và độ phân giải chuyên nghiệp cho Designer & Developer.",
+      "platform": "Android + Web",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Global + VN",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (970★)",
+      "source_url": "https://apps.apple.com/vn/app/resolutioner/id1563852783?uo=2",
+      "pain_summary": "Người dùng Android thiếu một công cụ tính toán tỷ lệ khung hình (Aspect Ratio) nhanh, gọn, không quảng cáo như bản iOS.",
+      "clone_strategy": "Làm bản Android cực nhẹ, tập trung vào UX/UI sạch, không quảng cáo để thu hút người dùng từ các app đầy rác hiện tại.",
+      "monetization_model": "Trả phí một lần (One-time purchase) hoặc Ad-free",
+      "tech_stack": "Flutter hoặc Kotlin (Android), React (Web)",
+      "risks": "Thị trường ngách nhỏ, cần SEO tốt để tiếp cận người dùng chuyên nghiệp.",
+      "competition_level": "Khe hở thật (Tường 0/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'tính độ phân giải' (VN) chỉ có 0/6 app đạt ≥4.5★ (TB 3.99★), tổng cầu Top 6 đạt 13.5M tải: [Pixels: Đổi Độ Phân Giải+DPI (5.8M, 4.48★) · PPI Calc - DPI Calculator (2.1M, 4.71★) · Screen Resolution DPI Changer (594K, 4.09★) · DPI Calculator (4.5M, 3.6★) · Đổi độ phân giải & DPI no root (448K, 3.05★)].",
+      "score_total": 87,
+      "score_pain": 16,
+      "score_money": 17,
+      "score_mvp": 19,
+      "score_competition": 18,
+      "score_clone": 17,
+      "created_at": "2026-12-24T05:20:42Z",
+      "updated_at": "2026-12-24T05:20:42Z",
+      "source_signal_ids": [
+        "b01ca1531a41f3abd3a8"
+      ],
+      "customer_quotes": [
+        "Rất tiện cho việc tính toán scale hình ảnh.",
+        "Đơn giản, không quảng cáo, đúng thứ tôi cần."
+      ],
+      "mvp_features": [
+        "Tính toán Aspect Ratio",
+        "Scale độ phân giải",
+        "Lưu preset cá nhân",
+        "Giao diện Material Design"
+      ],
+      "aso_seo_keywords": [
+        "tính độ phân giải",
+        "aspect ratio calculator",
+        "tính tỷ lệ ảnh",
+        "resolution calculator"
       ]
     },
     {
@@ -2070,6 +2205,51 @@
       ]
     },
     {
+      "id": "1026036f07462887fc",
+      "title": "Long Chau Health",
+      "tagline": "Ứng dụng tra cứu thuốc và tư vấn dược sĩ nhanh chóng, ổn định cho người dùng Android.",
+      "platform": "Android App",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,236★)",
+      "source_url": "https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2",
+      "pain_summary": "App Long Châu hiện tại trên Android bị chê lag và trải nghiệm kém, trong khi người dùng cần tra cứu thông tin thuốc chính xác hàng ngày.",
+      "clone_strategy": "Tối ưu tốc độ tìm kiếm, xây dựng database thuốc chuẩn, tập trung vào tính năng chat với dược sĩ.",
+      "monetization_model": "B2B (Hợp tác nhà thuốc) / Affiliate",
+      "tech_stack": "Kotlin, Firebase, Room Database",
+      "risks": "Cần dữ liệu dược phẩm chính xác và uy tín.",
+      "competition_level": "Khe hở thật (Tường 1/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'tra cứu thuốc' (VN) chỉ có 1/6 app đạt ≥4.5★ (TB 4.25★), tổng cầu Top 6 đạt 6.5M tải: [Tra Cứu Thuốc (16, 0.0★) · Giá Thuốc Tốt (9K, 4.27★) · MEDIGO - Đặt thuốc nhanh 24/7 (323K, 4.62★) · 3GMP Thuốc tốt 3 miền (10K, 4.26★) · Long Châu - Chuyên gia thuốc (6.2M, 3.8★)].",
+      "score_total": 85,
+      "score_pain": 18,
+      "score_money": 17,
+      "score_mvp": 16,
+      "score_competition": 18,
+      "score_clone": 16,
+      "created_at": "2026-12-24T05:20:42Z",
+      "updated_at": "2026-12-24T05:20:42Z",
+      "source_signal_ids": [
+        "45592ea0ae87b13744a2"
+      ],
+      "customer_quotes": [
+        "App hay bị đứng khi tìm thuốc.",
+        "Giao diện khó dùng, tìm mãi không thấy thuốc."
+      ],
+      "mvp_features": [
+        "Tra cứu thuốc theo tên/thành phần",
+        "Chat với dược sĩ",
+        "Lưu đơn thuốc",
+        "Tìm nhà thuốc gần nhất"
+      ],
+      "aso_seo_keywords": [
+        "tra cứu thuốc",
+        "nhà thuốc long châu",
+        "tư vấn dược sĩ",
+        "mua thuốc online"
+      ]
+    },
+    {
       "id": "ad6905365a8951b67d",
       "title": "Pro Camera Manual",
       "tagline": "Chụp ảnh chuyên nghiệp với tùy chỉnh thủ công (ISO, Shutter, Focus) cho Android.",
@@ -2379,6 +2559,51 @@
         "auto wallpaper",
         "daily wallpaper",
         "blur wallpaper"
+      ]
+    },
+    {
+      "id": "3dce641cf12328ccdd",
+      "title": "Hypic AI Editor",
+      "tagline": "Trình chỉnh sửa ảnh AI chuyên nghiệp cho Android, khắc phục lỗi crash và lag của bản gốc.",
+      "platform": "Android App",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Global + VN",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (77,424★)",
+      "source_url": "https://apps.apple.com/vn/app/hypic-photo-editor-ai-art/id1644042837?uo=2",
+      "pain_summary": "Bản Android của Hypic hiện tại bị đánh giá 1.47★ do lỗi nghiêm trọng, trong khi bản iOS cực kỳ thành công với 77k lượt đánh giá.",
+      "clone_strategy": "Tối ưu hóa engine xử lý ảnh cho Android, tập trung vào các tính năng AI hot nhất: xóa nền, thay đổi phong cách, làm nét.",
+      "monetization_model": "Subscription (SaaS)",
+      "tech_stack": "Kotlin, OpenCV, TensorFlow Lite",
+      "risks": "Cạnh tranh cao với các app chỉnh sửa ảnh lớn (PicsArt, v.v.).",
+      "competition_level": "Cửa mở vừa (Tường 2/6 ≥4.5★)",
+      "competition_proof": "Gõ 'chỉnh sửa ảnh' (VN): 2/6 app ≥4.5★ (TB 3.87★), tổng cầu Top 6 đạt 3027.3M tải: [Hypic - Photo Editor & AI Art (137.6M, 1.47★) · Meitu Chỉnh ảnh Flash và video (145.8M, 4.62★) · Trình chỉnh sửa ảnh - Polish (333.9M, 4.89★) · Picsart: Chỉnh Ảnh & Video (1454.9M, 3.72★) · B612 AI Chỉnh Ảnh và Video HD (874.9M, 4.13★)].",
+      "score_total": 84,
+      "score_pain": 18,
+      "score_money": 19,
+      "score_mvp": 15,
+      "score_competition": 16,
+      "score_clone": 11,
+      "created_at": "2026-12-21T04:33:28Z",
+      "updated_at": "2026-12-24T05:20:42Z",
+      "source_signal_ids": [
+        "624bd904aad8ebc716bb"
+      ],
+      "customer_quotes": [
+        "App crash liên tục trên Android.",
+        "Tính năng hay nhưng không dùng được vì quá lag."
+      ],
+      "mvp_features": [
+        "Xóa nền AI",
+        "Bộ lọc nghệ thuật",
+        "Chỉnh sửa khuôn mặt",
+        "Nâng cấp chất lượng ảnh"
+      ],
+      "aso_seo_keywords": [
+        "chỉnh sửa ảnh",
+        "ai photo editor",
+        "xóa nền ảnh",
+        "làm nét ảnh"
       ]
     },
     {
@@ -3184,52 +3409,6 @@
       ]
     },
     {
-      "id": "3dce641cf12328ccdd",
-      "title": "Hypic AI Editor",
-      "tagline": "Trình chỉnh sửa ảnh AI chuyên nghiệp, mượt mà cho Android.",
-      "platform": "Android App",
-      "opportunity_type": "iOS Đông Khách -> Android",
-      "market": "Global + VN",
-      "source_bot": "store_clone_bot",
-      "source_name": "App Store VN (77,424★)",
-      "source_url": "https://apps.apple.com/vn/app/hypic-photo-editor-ai-art/id1644042837?uo=2",
-      "pain_summary": "Bản Android của Hypic bị đánh giá cực thấp (1.46★) do lỗi crash và không tối ưu, trong khi bản iOS rất thành công. Người dùng Android đang rất cần một app chỉnh ảnh AI chất lượng.",
-      "clone_strategy": "Tối ưu hóa engine xử lý ảnh cho Android, tập trung vào các tính năng AI hot nhất hiện nay.",
-      "monetization_model": "Subscription (Premium)",
-      "tech_stack": "Kotlin/C++ (OpenCV)",
-      "risks": "Cạnh tranh khốc liệt với các app chỉnh ảnh lớn, cần tập trung vào một tính năng AI độc đáo.",
-      "competition_level": "Tường đặc (3/6 app ≥4.5★)",
-      "competition_proof": "LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'chỉnh sửa ảnh' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 3.91★ (Tổng cầu 3009.7M): [Hypic - Photo Editor & AI Art (137.1M, 1.46★) · Meitu Chỉnh ảnh Flash và video (145.7M, 4.62★) · Picsart: Chỉnh Ảnh & Video (1454.3M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.8M, 4.89★) · B612 AI Chỉnh Ảnh và Video HD (874.8M, 4.13★)].",
-      "score_total": 68,
-      "score_pain": 18,
-      "score_money": 19,
-      "score_mvp": 15,
-      "score_competition": 5,
-      "score_clone": 11,
-      "created_at": "2026-12-21T04:33:28Z",
-      "updated_at": "2026-12-21T04:33:28Z",
-      "source_signal_ids": [
-        "624bd904aad8ebc716bb"
-      ],
-      "customer_quotes": [
-        "App quá tệ trên Android",
-        "Crash liên tục",
-        "Không dùng được AI"
-      ],
-      "mvp_features": [
-        "AI Background Removal",
-        "AI Avatar",
-        "Chỉnh sửa ảnh chuyên nghiệp",
-        "Bộ lọc ảnh"
-      ],
-      "aso_seo_keywords": [
-        "chỉnh sửa ảnh",
-        "ai photo editor",
-        "làm đẹp ảnh",
-        "chỉnh ảnh"
-      ]
-    },
-    {
       "id": "df6939afeced8dbd92",
       "title": "Hypic Android Fix",
       "tagline": "Trình chỉnh sửa ảnh AI tối ưu cho Android, thay thế bản port lỗi thời.",
@@ -3501,6 +3680,355 @@
   ],
   "signals": [
     {
+      "id": "d0b8b925d51e9730fb25",
+      "source_bot": "store_clone_bot",
+      "source_name": "Play Tường Yếu 1/6 (VN)",
+      "signal_type": "broken_wall_goldmine",
+      "market": "VN",
+      "platform_hint": "Android",
+      "title": "[TƯỜNG 1/6 | Cầu 157.2M | VN] 'xem camera ip' — Yoosee",
+      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'xem camera ip': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 3.94★, NHƯNG TỔNG CẦU RẤT LỚN: 157.2M lượt tải! Top 5 thực tế màn hình đầu: [Yoosee (68.4M, 2.98★) · IP Camera Viewer (4.4M, 3.77★) · IP Camera: Xem camera giám sát (17K, 0.0★) · EZVIZ (50.7M, 4.64★) · Security Camera: IP Cam Viewer (791, 0.0★)]. App yếu mẫu: Yoosee (68.4M, 2.98★, ra 30 thg 5, 2015). Lỗi bị chửi nhiều nhất: quảng cáo, lỗi, thiếu, ad, ads, need. Review 1-2★: [1★] rất tệ. ứng dụng quá nhiều quản cáo. khuyên mọi người k nên dùng. | [1★] hỏng gửi đi bảo hành thì không bảo hành, mất 2 lần phí gửi đi gửi về. nhân viên thì cộc lốc thiếu trách nhiệm. app thì toàn quảng cáo nhảy sang ứng dụng khác, phiền phức, chất lượng cam thì kém, ban đêm xem ngư | [1★] quá nhiều quảng cáo. k vì lỡ mua chắc dùng imou luôn rồi | [1★] nó Quảng cáo như chưa từng được quảng cáo. đang gấp coi cam bật app lên toàn là quảng cáo chỉ muốn đập bỏ. CHÁN! | [1★] Quảng Cáo quá nhìu, nhà có báo động đợi xem đc cam thì mất mợ hết đồ cũng chả biết đứa nào trộm. | [1★] hãng cam siêu mất dạy . tốn tiền mua cam xong bắt mua vip. k mua vip thì chèn 2 3 cái quảng cáo. bấm thoát thì đưa thẳng vào app đang quảng cáo.nếu ai đang có ý định mua thì nên đổi sang hãng khác",
+      "url": "https://play.google.com/store/apps/details?id=com.yoosee",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "head_keyword": "xem camera ip",
+        "wall_count": 1,
+        "top6_demand": 157187022,
+        "avg_top6_score": 3.94,
+        "app_id": "com.yoosee",
+        "top_pain_terms": [
+          "quảng cáo",
+          "lỗi",
+          "thiếu",
+          "ad",
+          "ads",
+          "need"
+        ]
+      }
+    },
+    {
+      "id": "4cffb8001f22891f0b71",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (34,530★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 34,530 ratings] frenzy - friends only — Utilities",
+      "summary": "App iOS ĐÔNG KHÁCH #2 (US top-free): frenzy - friends only — 34,530 ratings (4.8★), phát hành 2025-12-12. Thể loại: Utilities. CẦU LỚN (34,530 đánh giá iOS) NHƯNG bản Android (frenzy - friends only) cực tệ: 3.0★, update cuối N/A. Mô tả: Frenzy is the free social app ONLY for your BFFs.\n\nShare pics, create your digital scrapbook, raise virtual pets, play daily games and much more.\n\nNo followers. No algorithm. No strangers. Just your bffs.\n\nSHARE REAL MOMENTS\n- Share moments with friends-only snaps and a friends-only feed\n- Capture unfiltered moments\n\nDAILY CHECK-INS WITH FRIENDS\n- Raise a virtual pet with your BFF\n- Track how much water you drink with friends\n- Daily fit check in your private group\n\nDIGITAL S",
+      "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 34530,
+        "ios_score": 4.8,
+        "release_date": "2025-12-12",
+        "play_check": {
+          "status": "exists",
+          "android_title": "frenzy - friends only",
+          "android_id": "com.keitamorlaye.orbitrush",
+          "android_score": 3.0,
+          "real_installs": 28486,
+          "months_since_update": null,
+          "last_updated": ""
+        }
+      }
+    },
+    {
+      "id": "51642375a8d416148d2d",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (134★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 134 ratings] DFAS myPay — Finance",
+      "summary": "App iOS ĐÔNG KHÁCH #44 (US top-free): DFAS myPay — 134 ratings (3.22★), phát hành 2026-12-05. Thể loại: Finance. CẦU LỚN (134 đánh giá iOS) NHƯNG bản Android (DFAS myPay) cực tệ: 3.46★, update cuối Nov 16, 2026. Mô tả: myPay is the official account management system for military members, military retirees, annuitants and former spouses, and federal civilian employees (DoW, VA, HHS, DoE, USAGM).\nmyPay displays your current pay account information and allows you to make select changes to your DFAS pay record. \n \nWith myPay, YOU can: \n*Features may vary by Service and Status\n•\tView, print, or save pay and tax statements\n•\tLeave and Earnings Statement \n•\tRetiree and Annuitant Account Statements",
+      "url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 134,
+        "ios_score": 3.22,
+        "release_date": "2026-12-05",
+        "play_check": {
+          "status": "exists",
+          "android_title": "DFAS myPay",
+          "android_id": "mil.dfas.mypay",
+          "android_score": 3.46,
+          "real_installs": 50199,
+          "months_since_update": 1.2,
+          "last_updated": "Nov 16, 2026"
+        }
+      }
+    },
+    {
+      "id": "d7fb5c1186a6f6610c7a",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (690★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 690 ratings | 199.000đ] FL Studio Mobile — Music",
+      "summary": "App iOS ĐÔNG KHÁCH #28 (VN top-paid): FL Studio Mobile | 199.000đ — 690 ratings (3.0★), phát hành 2011-06-21. Thể loại: Music. CẦU LỚN (690 đánh giá iOS) NHƯNG bản Android (FL Studio Mobile) cực tệ: 3.84★, update cuối 14 thg 12, 2026. Mô tả: Create and save complete multi-track music projects on your iPad, iPhone or Mac. Record, sequence, edit, mix and render complete songs.\n\n\nFEATURE HIGHLIGHTS\n\n* Audio recording, track-length stem/wav import\n* Browse sample and presets with preview\n* Effects modules (see Included Content)\n* Full-screen MacBook and iMac Trackpad and Mouse support.\n* High quality synthesizers, sampler, drum kits & sliced-loop beats\n* Instrument modules (see Included Content)\n* Load projects in th",
+      "url": "https://apps.apple.com/vn/app/fl-studio-mobile/id432850619?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 690,
+        "ios_score": 3.0,
+        "release_date": "2011-06-21",
+        "play_check": {
+          "status": "exists",
+          "android_title": "FL Studio Mobile",
+          "android_id": "com.imageline.FLM",
+          "android_score": 3.84,
+          "real_installs": 1407335,
+          "months_since_update": 0.3,
+          "last_updated": "14 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "3ad2857a7cf27f7fc6f6",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,186★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 23,186 ratings] Viettel Tammi — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #1 (VN top-free): Viettel Tammi — 23,186 ratings (2.95★), phát hành 2026-04-15. Thể loại: Business. CẦU LỚN (23,186 đánh giá iOS) NHƯNG bản Android (Viettel Tammi) cực tệ: 3.12★, update cuối 23 thg 12, 2026. Mô tả: Chào mừng bạn đến với Tammi – người bạn đồng hành số giúp cuộc sống của bạn và gia đình trở nên nhẹ nhàng, hài hòa hơn. Chỉ với một ứng dụng, bạn có thể trải nghiệm đầy đủ những nhu cầu, tiện ích dịch vụ thiết yếu của đời sống. Chúng tôi tin rằng công nghệ chỉ thực sự có ý nghĩa khi giúp bạn tiết kiệm thời gian cho những việc quan trọng nhất. \nTammi được thiết kế với giao diện tinh giản, dễ sử dụng cho mọi thành viên trong nhà: \n• Viễn thông thông minh: Quản lý, chia sẻ gói c",
+      "url": "https://apps.apple.com/vn/app/viettel-tammi/id6749427319?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 23186,
+        "ios_score": 2.95,
+        "release_date": "2026-04-15",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Viettel Tammi",
+          "android_id": "com.viettel.appviettel",
+          "android_score": 3.12,
+          "real_installs": 14060909,
+          "months_since_update": 0.0,
+          "last_updated": "23 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "45592ea0ae87b13744a2",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,236★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 23,236 ratings] Long Châu - Chuyên gia thuốc — Medical",
+      "summary": "App iOS ĐÔNG KHÁCH #39 (VN top-free): Long Châu - Chuyên gia thuốc — 23,236 ratings (4.5★), phát hành 2021-09-16. Thể loại: Medical. CẦU LỚN (23,236 đánh giá iOS) NHƯNG bản Android (Long Châu - Chuyên gia thuốc) cực tệ: 3.8★, update cuối 18 thg 12, 2026. Mô tả: FPT Long Châu - Thuốc & Sức khỏe \r\nChào mừng bạn đến với FPT Long Châu – Ứng dụng chăm sóc sức khỏe toàn diện cho cả gia đình.\r\nTải App ngay để an tâm sống khỏe với các tiện ích vượt trội:\r\n1.  TÌM SẢN PHẨM & TƯ VẤN DỄ DÀNG\r\n  • Chat với Dược sĩ: Chụp hình đơn hàng hoặc sản phẩm gửi ngay cho Dược sĩ để được tư vấn chính xác và tìm đúng sản phẩm bạn cần.\r\n  • Mua sắm đa dạng: Hàng ngàn sản phẩm Thực phẩm chức năng, Dược mỹ phẩm & Thiết bị y tế chính hãng.\r\n2. TIÊM CHỦNG LONG C",
+      "url": "https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 23236,
+        "ios_score": 4.5,
+        "release_date": "2021-09-16",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Long Châu - Chuyên gia thuốc",
+          "android_id": "vn.frt.longchau.app",
+          "android_score": 3.8,
+          "real_installs": 6176933,
+          "months_since_update": 0.2,
+          "last_updated": "18 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "2ae10b3d598ca633488d",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (77,470★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 77,470 ratings] Hypic - Photo Editor & AI Art — Photo & Video",
+      "summary": "App iOS ĐÔNG KHÁCH #53 (VN top-free): Hypic - Photo Editor & AI Art — 77,470 ratings (4.35★), phát hành 2022-11-07. Thể loại: Photo & Video. CẦU LỚN (77,470 đánh giá iOS) NHƯNG bản Android (Hypic - Photo Editor & AI Art) cực tệ: 1.47★, update cuối 23 thg 12, 2026. Mô tả: Transform Your Photos with the Power of AI – Say Hello to Hypic!\n\nReady to turn everyday selfies into stunning masterpieces? Hypic is your all-in-one photo editor designed to elevate your pictures with the magic of AI. Whether you're going for artsy, aesthetic, or just ultra-polished, Hypic has everything you need.\n\nWhy You’ll Love Hypic:\nAI Magic in a Tap\nTurn photos into artwork instantly. Remove backgrounds, generate avatars, cartoon yourself, or enhance image quality — al",
+      "url": "https://apps.apple.com/vn/app/hypic-photo-editor-ai-art/id1644042837?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 77470,
+        "ios_score": 4.35,
+        "release_date": "2022-11-07",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Hypic - Photo Editor & AI Art",
+          "android_id": "com.xt.retouchoversea",
+          "android_score": 1.47,
+          "real_installs": 137629582,
+          "months_since_update": 0.0,
+          "last_updated": "23 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "b01ca1531a41f3abd3a8",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (970★)",
+      "signal_type": "ios_proven_demand_gap",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 970 ratings | 29.000đ] Resolutioner — Developer Tools",
+      "summary": "App iOS ĐÔNG KHÁCH #35 (VN top-paid): Resolutioner | 29.000đ — 970 ratings (4.61★), phát hành 2021-05-11. Thể loại: Developer Tools. CẦU THẬT (970 đánh giá iOS, 4.61★) NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Play VN! Mô tả: Resolutioner by Sun Apps is a simple utility app for calculating and scaling resolutions and aspect ratios. You can input an aspect ratio and calculate a resolution based on it, or you can input a resolution and scale it up or down. For quick reference, you can save an aspect ratio to your Saved Presets, and load it back into the calculator with just one tap.\n\nNO ADS OR PREMIUM FEATURES\nThe price you see is the price you pay. There are no ads, premium features, subscriptions,",
+      "url": "https://apps.apple.com/vn/app/resolutioner/id1563852783?uo=2",
+      "engagement_score": 92.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 970,
+        "ios_score": 4.61,
+        "release_date": "2021-05-11",
+        "play_check": {
+          "status": "missing_on_android",
+          "closest_android": "Resolution Changer - Ipad View"
+        }
+      }
+    },
+    {
+      "id": "5be7a519993a2cd781dc",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (VN)",
+      "signal_type": "chrome_extension_gap",
+      "market": "VN",
+      "platform_hint": "Chrome Extension",
+      "title": "[Chrome Ext | Tường 0/6 | 66 ratings] 'zalo' — ZaDark – Zalo Dark Mode",
+      "summary": "Chrome Web Store (VN) từ khóa 'zalo': Tổng 66 đánh giá trong Top 6, NHƯNG CHỈ CÓ 0/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [ZaDark – Zalo Dark Mode (4.76★, 66 ratings)]. Extension mẫu để làm sạch & ngon hơn: ZaDark – Zalo Dark Mode (4.76★, 66 ratings) — Dark Mode cho Zalo Web",
+      "url": "https://chromewebstore.google.com/detail/llfhpkkeljlgnjgkholeppfnepmjppob",
+      "engagement_score": 86.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "query": "zalo",
+        "total_ratings": 66,
+        "strong_ext_count": 0,
+        "target_ext": {
+          "id": "llfhpkkeljlgnjgkholeppfnepmjppob",
+          "name": "ZaDark – Zalo Dark Mode",
+          "score": 4.76,
+          "ratings": 66,
+          "desc": "Dark Mode cho Zalo Web",
+          "url": "https://chromewebstore.google.com/detail/llfhpkkeljlgnjgkholeppfnepmjppob"
+        }
+      }
+    },
+    {
+      "id": "ca7ae9a474cf20d60cfb",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #2] Devin for iPhone and iPad",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Devin for iPhone and iPad. Mô tả: Start, steer and merge coding agent work from your phone Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "engagement_score": 83.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 2
+      }
+    },
+    {
+      "id": "a0131d3e76f694c76f9f",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #3] SpareScope",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): SpareScope. Mô tả: Turn a spare phone into a PCB microscope in your browser Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/sparescope",
+      "engagement_score": 81.5,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 3
+      }
+    },
+    {
+      "id": "a87c60019de2f2926c72",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #4] MusicXML Singer",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): MusicXML Singer. Mô tả: Hear every choir part sung, by you or by your AI agent Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/musicxml-singer",
+      "engagement_score": 80.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 4
+      }
+    },
+    {
+      "id": "795be93dc90e2ce7392e",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #5] Bob",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Bob. Mô tả: Open-source 3D engine your AI agent can drive Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "engagement_score": 78.5,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 5
+      }
+    },
+    {
+      "id": "9ea3412e6cfa31b477c1",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #7] Mistral 5",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Mistral 5. Mô tả: Open-weight frontier models for agentic and coding workloads Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "engagement_score": 75.5,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 7
+      }
+    },
+    {
+      "id": "2a5b9bae4b030cf332ff",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[Product Hunt #8] Tesla Dive",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Tesla Dive. Mô tả: Control your Mac from your Tesla, by touch or voice Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/tesla-dive",
+      "engagement_score": 74.0,
+      "collected_at": "2026-12-24T05:19:51Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 8
+      }
+    },
+    {
       "id": "f0f6b0bf32e57c04cdc6",
       "source_bot": "launch_wrapper_bot",
       "source_name": "GitHub New (CLI/Media/OCR tools (>100★))",
@@ -3508,16 +4036,15 @@
       "market": "US",
       "platform_hint": "Android + Web",
       "title": "[GitHub 4499★ | C] anomalyco/blood",
-      "summary": "Repo mới tạo trong 30 ngày đạt 4499★ (C). Topics: algebraic-effects, blood, cli, compiler, programming-language, refinement-types. Mô tả: A stupidly fast language for building anything.. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
+      "summary": "Repo mới tạo trong 30 ngày đạt 7834★ (C). Topics: blood, cli, compiler, programming-language, refinement-types, systems-programming. Mô tả: A stupidly fast language for building anything.. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
       "url": "https://github.com/anomalyco/blood",
       "engagement_score": 98.0,
       "collected_at": "2026-12-23T05:12:08Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 4499,
+        "stars": 7834,
         "language": "C",
         "topics": [
-          "algebraic-effects",
           "blood",
           "cli",
           "compiler",
@@ -3804,7 +4331,7 @@
       "metadata": {
         "head_keyword": "quản lý bán hàng",
         "wall_count": 2,
-        "top6_demand": 1026496,
+        "top6_demand": 1026607,
         "avg_top6_score": 4.67,
         "app_id": "vn.aseller.offline",
         "top_pain_terms": []
@@ -3848,6 +4375,23 @@
       "title": "[Product Hunt #1] rex-chat",
       "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): rex-chat. Mô tả: AI sessions in Rex as an iMessage-like chat for focused work Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
       "url": "https://www.producthunt.com/products/rex-chat",
+      "engagement_score": 84.5,
+      "collected_at": "2026-12-23T05:12:08Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 1
+      }
+    },
+    {
+      "id": "8e2a606cb4f8c8a8965c",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #7] Claude Opus 5.6",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Claude Opus 5.6. Mô tả: Anthropic's new model for coding, design and 3D builds Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/claude",
       "engagement_score": 84.5,
       "collected_at": "2026-12-23T05:12:08Z",
       "analyzed": 1,
@@ -3941,23 +4485,6 @@
       }
     },
     {
-      "id": "8e2a606cb4f8c8a8965c",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #7] Claude Opus 5.6",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Claude Opus 5.6. Mô tả: Anthropic's new model for coding, design and 3D builds Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/claude",
-      "engagement_score": 75.5,
-      "collected_at": "2026-12-23T05:12:08Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 7
-      }
-    },
-    {
       "id": "555501c23d860bf64332",
       "source_bot": "launch_wrapper_bot",
       "source_name": "Product Hunt Daily",
@@ -3989,7 +4516,7 @@
       "analyzed": 1,
       "metadata": {
         "matched_tech_trends": [
-          "apple cyber attack (2000+)"
+          "ziaire williams (200+)"
         ]
       }
     },
@@ -4036,7 +4563,7 @@
       "collected_at": "2026-12-22T05:54:09Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 3160,
+        "stars": 3584,
         "language": "Python",
         "topics": [
           "ai-agent",
@@ -4443,7 +4970,7 @@
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 4195,
+        "stars": 4220,
         "language": "Rust",
         "topics": [],
         "category": "CLI/Media/OCR tools (>100★)"
@@ -4486,7 +5013,7 @@
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 467,
+        "stars": 469,
         "language": "JavaScript",
         "topics": [
           "ai-native",
@@ -5123,13 +5650,13 @@
       "market": "US",
       "platform_hint": "Android + Web",
       "title": "[Product Hunt #5] Perplexity for Engineering",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Perplexity for Engineering. Mô tả: The coding agent that switches models mid-task Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Perplexity Search API. Mô tả: Fast web search for AI agents, rebuilt on 100B+ documents Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
       "url": "https://www.producthunt.com/products/perplexity-ai",
       "engagement_score": 78.5,
       "collected_at": "2026-12-20T04:01:40Z",
       "analyzed": 1,
       "metadata": {
-        "rank": 5
+        "rank": 6
       }
     },
     {
@@ -5277,8 +5804,8 @@
       "metadata": {
         "head_keyword": "dịch màn hình",
         "wall_count": 0,
-        "top6_demand": 48495893,
-        "avg_top6_score": 4.26,
+        "top6_demand": 48582330,
+        "avg_top6_score": 4.25,
         "app_id": "com.recognize_text.translate.screen",
         "top_pain_terms": [
           "quảng cáo",
@@ -5346,7 +5873,7 @@
       "market": "US",
       "platform_hint": "iOS->Android Port",
       "title": "[iOS 67,449 ratings | $2.99] HotSchedules — Business",
-      "summary": "App iOS ĐÔNG KHÁCH #6 (US top-paid): HotSchedules | $2.99 — 67,449 ratings (4.59★), phát hành 2008-10-31. Thể loại: Business. CẦU LỚN (67,449 đánh giá iOS) NHƯNG bản Android (HotSchedules) cực tệ: 3.56★, update cuối Dec 9, 2026. Mô tả: HotSchedules is the industry's leading employee scheduling app because it’s the fastest and easiest way to manage your schedule and communicate with your team.  \n\nTeam members love it because they can swap, pick-up or release shifts with one click. Work-life balance is easily managed with automatic shift pick ups when you want more hours, and time off requests for when you don’t.  Calendar sync and notifications keep your Schedules and the roster automatically updated to your",
+      "summary": "App iOS ĐÔNG KHÁCH #11 (US top-paid): HotSchedules | $2.99 — 67,449 ratings (4.59★), phát hành 2008-10-31. Thể loại: Business. CẦU LỚN (67,449 đánh giá iOS) NHƯNG bản Android (HotSchedules) cực tệ: 3.56★, update cuối Dec 9, 2026. Mô tả: HotSchedules is the industry's leading employee scheduling app because it’s the fastest and easiest way to manage your schedule and communicate with your team.  \n\nTeam members love it because they can swap, pick-up or release shifts with one click. Work-life balance is easily managed with automatic shift pick ups when you want more hours, and time off requests for when you don’t.  Calendar sync and notifications keep your Schedules and the roster automatically updated to your",
       "url": "https://apps.apple.com/us/app/hotschedules/id294934058?uo=2",
       "engagement_score": 94.0,
       "collected_at": "2026-12-19T04:20:16Z",
@@ -5360,8 +5887,8 @@
           "android_title": "HotSchedules",
           "android_id": "com.tdr3.hs.android",
           "android_score": 3.56,
-          "real_installs": 1506034,
-          "months_since_update": 0.3,
+          "real_installs": 1506715,
+          "months_since_update": 0.5,
           "last_updated": "Dec 9, 2026"
         }
       }
@@ -5845,7 +6372,7 @@
       "collected_at": "2026-12-18T04:25:53Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 1035,
+        "stars": 1049,
         "language": "TypeScript",
         "topics": [
           "ai-agent",
@@ -5973,8 +6500,8 @@
       "metadata": {
         "head_keyword": "tra cứu phạt nguội",
         "wall_count": 1,
-        "top6_demand": 7902885,
-        "avg_top6_score": 4.53,
+        "top6_demand": 7953046,
+        "avg_top6_score": 4.5,
         "app_id": "com.ots.c08.vnetraffic",
         "top_pain_terms": [
           "lỗi",
@@ -6208,14 +6735,14 @@
       "market": "VN",
       "platform_hint": "Chrome Extension",
       "title": "[Chrome Ext | Tường 1/6 | 725 ratings] 'facebook export' — Posts Scraper - Export posts from Facebook Pages, Groups and More",
-      "summary": "Chrome Web Store (VN) từ khóa 'facebook export': Tổng 725 đánh giá trong Top 6, NHƯNG CHỈ CÓ 1/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [Comment Exporter for Faceboo (4.86★, 35 ratings) · Posts Exporter for Facebook (3.0★, 2 ratings) · Tagged Photo Exporter (4.88★, 674 ratings) · Posts Scraper - Export posts (3.6★, 5 ratings)]. Extension mẫu để làm sạch & ngon hơn: Posts Scraper - Export posts from Facebook Pages, Groups and More (3.6★, 5 ratings) — Extract and export posts from Facebook pages, groups, and accounts to CSV, JSON, and Excel.",
+      "summary": "Chrome Web Store (VN) từ khóa 'facebook export': Tổng 727 đánh giá trong Top 6, NHƯNG CHỈ CÓ 1/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [Comment Exporter for Faceboo (4.86★, 36 ratings) · Posts Exporter for Facebook (3.0★, 2 ratings) · Export Group Members for Fac (4.0★, 4 ratings) · Posts Scraper - Export posts (3.6★, 5 ratings)]. Extension mẫu để làm sạch & ngon hơn: Posts Scraper - Export posts from Facebook Pages, Groups and More (3.6★, 5 ratings) — Extract and export posts from Facebook pages, groups, and accounts to CSV, JSON, and Excel.",
       "url": "https://chromewebstore.google.com/detail/pcgmeaboohehcdfhgpjccdjmoephandf",
       "engagement_score": 92.0,
       "collected_at": "2026-12-18T04:25:53Z",
       "analyzed": 1,
       "metadata": {
         "query": "facebook export",
-        "total_ratings": 721,
+        "total_ratings": 727,
         "strong_ext_count": 1,
         "target_ext": {
           "id": "pcgmeaboohehcdfhgpjccdjmoephandf",
@@ -6242,7 +6769,7 @@
       "analyzed": 1,
       "metadata": {
         "query": "bulk image downloader",
-        "total_ratings": 2382,
+        "total_ratings": 2384,
         "strong_ext_count": 2,
         "target_ext": {
           "id": "facoldpeadablbngjnohbmgaehknhcaj",
@@ -6269,13 +6796,13 @@
       "analyzed": 1,
       "metadata": {
         "query": "video speed controller",
-        "total_ratings": 11532,
+        "total_ratings": 11541,
         "strong_ext_count": 0,
         "target_ext": {
           "id": "nffaoalbilbmmfgbnbgppjihopabppdk",
           "name": "Video Speed Controller",
           "score": 4.12,
-          "ratings": 4555,
+          "ratings": 4554,
           "desc": "Speed up, slow down, advance and rewind HTML5 audio/video with shortcuts",
           "url": "https://chromewebstore.google.com/detail/nffaoalbilbmmfgbnbgppjihopabppdk"
         }
@@ -6780,12 +7307,13 @@
       "metadata": {
         "head_keyword": "lịch cắt điện",
         "wall_count": 1,
-        "top6_demand": 10335341,
-        "avg_top6_score": 4.08,
+        "top6_demand": 10337228,
+        "avg_top6_score": 4.07,
         "app_id": "com.evn.cskh.vn",
         "top_pain_terms": [
-          "lỗi",
-          "văng"
+          "thiếu",
+          "cũ quá",
+          "lỗi"
         ]
       }
     },
@@ -7713,417 +8241,19 @@
           "workaround"
         ]
       }
-    },
-    {
-      "id": "85b6bde52744f2b30500",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/shortcuts",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "iOS->Android Port",
-      "title": "[r/shortcuts] thoughts on best way to automate toggling alarms on/off at night/day",
-      "summary": "Người dùng trên r/shortcuts đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (3 pts, 10 bình luận). Tín hiệu: automate, shortcut. Nội dung gốc: I am a heavy sleeper. I have multiple alarms from 5:45 AM to 8 AM, every 15 minutes apart. I need them.\n\nRight now I have an iOS shortcut that:\n\n* If I run it during the day, it'll turn all the alarms off\n* If I run it during the evening/night, it'll turn all the alarms on\n\nThis works but I'm wondering if there are better ideas for how to accomplish this. Sometimes I forget to run the shortcut at night so the alarms never turn on. And if I wake up and forget to run the shortcut, then the alarms will keep tripping so I'll have to stop what I'm doing (getting kids lunch ready) and go to my phone.\n\nI'm thinking I could use an NFC chip. One to turn on, one to turn off. \n\n  \nAny other ideas/thoughts?",
-      "url": "https://www.reddit.com/r/shortcuts/comments/1ylpa4l/thoughts_on_best_way_to_automate_toggling_alarms/",
-      "engagement_score": 98.5,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "shortcuts",
-        "upvotes": 3,
-        "comments": 10,
-        "matched_signals": [
-          "automate",
-          "shortcut"
-        ]
-      }
-    },
-    {
-      "id": "db442dbbda7300dd933e",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (CLI/Media/OCR tools (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[GitHub 12516★ | Python] microsoft/FreeHand",
-      "summary": "Repo mới tạo trong 30 ngày đạt 12516★ (Python). Topics: agent-harness, agentopt, ai-agents, cli, coding-agent, llm-agents. Mô tả: The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
-      "url": "https://github.com/microsoft/FreeHand",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 12516,
-        "language": "Python",
-        "topics": [
-          "agent-harness",
-          "agentopt",
-          "ai-agents",
-          "cli",
-          "coding-agent",
-          "llm-agents",
-          "terminal-agent"
-        ],
-        "category": "CLI/Media/OCR tools (>100★)"
-      }
-    },
-    {
-      "id": "16bd2958a8e3d5b219d8",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (CLI/Media/OCR tools (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[GitHub 9894★ | Python] gary23w/f-ck_data_brokers",
-      "summary": "Repo mới tạo trong 30 ngày đạt 10208★ (Python). Topics: ccpa, cli, data-brokers, data-deletion, gdpr, lgpd. Mô tả: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 11416,
-        "language": "Python",
-        "topics": [
-          "ccpa",
-          "cli",
-          "data-brokers",
-          "data-deletion",
-          "gdpr",
-          "lgpd",
-          "mcp",
-          "mcp-server"
-        ],
-        "category": "CLI/Media/OCR tools (>100★)"
-      }
-    },
-    {
-      "id": "ad6d1cde48ef96a07adf",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (CLI/Media/OCR tools (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android App",
-      "title": "[GitHub 7107★ | Python] 51bodila/all-uncensored-ai",
-      "summary": "Repo mới tạo trong 30 ngày đạt 7107★ (Python). Topics: abliterated, cli, gguf, llm, local-ai, local-llm. Mô tả: Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 8433,
-        "language": "Python",
-        "topics": [
-          "abliterated",
-          "cli",
-          "gguf",
-          "llm",
-          "local-ai",
-          "local-llm",
-          "offline-ai",
-          "ollama"
-        ],
-        "category": "CLI/Media/OCR tools (>100★)"
-      }
-    },
-    {
-      "id": "29679c1c9bcf8bd27610",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (Self-hosted missing Mobile App (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android App",
-      "title": "[GitHub 8606★ | C] LewisOrton/tailremote",
-      "summary": "Repo mới tạo trong 30 ngày đạt 10403★ (C). Topics: hevc, hyprland, linux, low-latency, macos, omarchy. Mô tả: The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 13660,
-        "language": "C",
-        "topics": [
-          "hevc",
-          "hyprland",
-          "linux",
-          "low-latency",
-          "macos",
-          "omarchy",
-          "remote-desktop",
-          "screen-sharing"
-        ],
-        "category": "Self-hosted missing Mobile App (>100★)"
-      }
-    },
-    {
-      "id": "448da9a136bedecd12fd",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (Self-hosted missing Mobile App (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android App",
-      "title": "[GitHub 3638★ | Python] iamajmeena/neonclipping",
-      "summary": "Repo mới tạo trong 30 ngày đạt 3638★ (Python). Topics: ai-video-clipper, clipping, faster-whisper, ffmpeg, gameplay-clipper, local-llm. Mô tả: Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
-      "url": "https://github.com/iamajmeena/neonclipping",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 3670,
-        "language": "Python",
-        "topics": [
-          "ai-video-clipper",
-          "clipping",
-          "faster-whisper",
-          "ffmpeg",
-          "gameplay-clipper",
-          "local-llm",
-          "ollama",
-          "open-source-video-editor"
-        ],
-        "category": "Self-hosted missing Mobile App (>100★)"
-      }
-    },
-    {
-      "id": "55dd299f3ff032ea7a86",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (On-device AI / Audio / Video (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[GitHub 4016★ | Rust] openai/mcpfs",
-      "summary": "Repo mới tạo trong 30 ngày đạt 4016★ (Rust). Topics: . Mô tả: MCP Filesystem Tools. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
-      "url": "https://github.com/openai/mcpfs",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 4116,
-        "language": "Rust",
-        "topics": [],
-        "category": "On-device AI / Audio / Video (>100★)"
-      }
-    },
-    {
-      "id": "b82dee64980b9b159523",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (On-device AI / Audio / Video (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[GitHub 3015★ | Rust] beautifulrem/tdl-next",
-      "summary": "Repo mới tạo trong 30 ngày đạt 3015★ (Rust). Topics: cli, downloader, file-transfer, mtproto, ratatui, resumable-download. Mô tả: A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
-      "url": "https://github.com/beautifulrem/tdl-next",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 3053,
-        "language": "Rust",
-        "topics": [
-          "cli",
-          "downloader",
-          "file-transfer",
-          "mtproto",
-          "ratatui",
-          "resumable-download",
-          "rust",
-          "tdl"
-        ],
-        "category": "On-device AI / Audio / Video (>100★)"
-      }
-    },
-    {
-      "id": "7dce6d51fca6c035d853",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (On-device AI / Audio / Video (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[GitHub 1538★ | Rust] EL4CTEO/rust-blender-mcp",
-      "summary": "Repo mới tạo trong 30 ngày đạt 1538★ (Rust). Topics: 3d, 3d-modeling, ai-agents, blender, blender-addon, claude. Mô tả: Blender MCP, in Rust. 20x faster tool calls.. Cơ hội Blue Ocean: Tool CLI/Dev mới tạo tăng sao nhanh (CHƯA có app cho người phổ thông) → Bọc thành WebApp 1-chạm hoặc App Android!",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 1708,
-        "language": "Rust",
-        "topics": [
-          "3d",
-          "3d-modeling",
-          "ai-agents",
-          "blender",
-          "blender-addon",
-          "claude",
-          "claude-code",
-          "gamedev"
-        ],
-        "category": "On-device AI / Audio / Video (>100★)"
-      }
-    },
-    {
-      "id": "3ec627342eaca59b6beb",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (On-device AI / Audio / Video (>100★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "WebApp / PWA",
-      "title": "[GitHub 1384★ | PowerShell] 1276486/ZERO-X-Bypass-Jailbreak",
-      "summary": "Repo mới tạo trong 30 ngày đạt 1384★ (PowerShell). Topics: ai-jailbreak, ai-security, ai-tools, antivirus-evasion, c2, claude. Mô tả: ZERO-X 破甲 — AI client jailbreak & prompt-injection tool for Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / Doubao. One-click instruction injection · AI jailbreak · prompt injection · LLM security · EDR bypass · shellcode · webshell · reverse engineering · pentest · red team · Windows. | 交流群：1群 764635322 · 2群 1129853613 · 3群 1102892555. Cơ hội Blue Ocean: Công cụ mới nổi trên GitHub → Biến thành WebApp ăn SEO hoặc PWA cài trên điện thoại.",
-      "url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 1399,
-        "language": "PowerShell",
-        "topics": [
-          "ai-jailbreak",
-          "ai-security",
-          "ai-tools",
-          "antivirus-evasion",
-          "c2",
-          "claude",
-          "claude-code",
-          "codex"
-        ],
-        "category": "On-device AI / Audio / Video (>100★)"
-      }
-    },
-    {
-      "id": "f5eb4e43c74b49f9e367",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (Browser Extension / Web Utility (>40★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "WebApp / PWA",
-      "title": "[GitHub 920★ | TypeScript] andrewngcanton-gif/MCP-SuperAssistant-G",
-      "summary": "Repo mới tạo trong 30 ngày đạt 1007★ (TypeScript). Topics: ai-agent, aistudio, argon, assistant, carbon, chrome-extension. Mô tả: Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.. Cơ hội Blue Ocean: Công cụ mới nổi trên GitHub → Biến thành WebApp ăn SEO hoặc PWA cài trên điện thoại.",
-      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 1017,
-        "language": "TypeScript",
-        "topics": [
-          "ai-agent",
-          "aistudio",
-          "argon",
-          "assistant",
-          "carbon",
-          "chrome-extension",
-          "coding-agent",
-          "gemini"
-        ],
-        "category": "Browser Extension / Web Utility (>40★)"
-      }
-    },
-    {
-      "id": "df3d126367014ee7c1e3",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "GitHub New (Browser Extension / Web Utility (>40★))",
-      "signal_type": "github_wrapper_candidate",
-      "market": "US",
-      "platform_hint": "WebApp / PWA",
-      "title": "[GitHub 708★ | JavaScript] vovanphuc/HarmoChrono",
-      "summary": "Repo mới tạo trong 30 ngày đạt 708★ (JavaScript). Topics: audio, chrome-extension, livekit, music-source-separation, noise-suppression, onnx. Mô tả: Reduce background noise, separate vocals from music, and use a voice sample to keep or mute one speaker in real time. Runs locally on CPU or in the browser with WebGPU or WebAssembly.. Cơ hội Blue Ocean: Công cụ mới nổi trên GitHub → Biến thành WebApp ăn SEO hoặc PWA cài trên điện thoại.",
-      "url": "https://github.com/vovanphuc/HarmoChrono",
-      "engagement_score": 98.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "stars": 788,
-        "language": "JavaScript",
-        "topics": [
-          "audio",
-          "chrome-extension",
-          "livekit",
-          "music-source-separation",
-          "noise-suppression",
-          "onnx",
-          "onnxruntime",
-          "pipecat"
-        ],
-        "category": "Browser Extension / Web Utility (>40★)"
-      }
-    },
-    {
-      "id": "865ecdd52b536ea8b303",
-      "source_bot": "store_clone_bot",
-      "source_name": "Play Tường Yếu 0/6 (VN)",
-      "signal_type": "broken_wall_goldmine",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[TƯỜNG 0/6 | Cầu 1.5M | VN] 'tính vật liệu xây dựng' — Máy tính xây dựng dân dụng",
-      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'tính vật liệu xây dựng': Tường Top 6 CHỈ CÓ 0/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.35★, NHƯNG TỔNG CẦU RẤT LỚN: 1.5M lượt tải! Top 5 thực tế màn hình đầu: [Construction Forms & Templates (30K, 0.0★) · VẬT LIỆU XÂY DỰNG (56, 0.0★) · Máy tính xây dựng AI: Bê tông (35K, 4.9★) · BuildOVE: Construction Manager (10K, 0.0★) · Máy tính xây dựng dân dụng (1.4M, 3.79★)]. App yếu mẫu: Máy tính xây dựng dân dụng (1.4M, 3.79★, ra 31 thg 3, 2021). Lỗi bị chửi nhiều nhất: UX/quảng cáo/crash. Review 1-2★: Cả màn hình đầu đều đánh giá trung bình/yếu.",
-      "url": "https://play.google.com/store/apps/details?id=com.construction.calculator",
-      "engagement_score": 97.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "head_keyword": "tính vật liệu xây dựng",
-        "wall_count": 0,
-        "top6_demand": 1498964,
-        "avg_top6_score": 4.35,
-        "app_id": "com.construction.calculator",
-        "top_pain_terms": []
-      }
-    },
-    {
-      "id": "c6dba61e3bcb6fb97756",
-      "source_bot": "store_clone_bot",
-      "source_name": "Play Tường Yếu 0/6 (VN)",
-      "signal_type": "broken_wall_goldmine",
-      "market": "VN",
-      "platform_hint": "Android",
-      "title": "[TƯỜNG 0/6 | Cầu 106.7M | VN] 'xem camera ip' — IP Camera Viewer",
-      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'xem camera ip': Tường Top 6 CHỈ CÓ 0/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 3.69★, NHƯNG TỔNG CẦU RẤT LỚN: 106.7M lượt tải! Top 5 thực tế màn hình đầu: [IP Camera Viewer (4.4M, 3.77★) · Yoosee (68.2M, 2.98★) · IP Camera: Xem camera giám sát (15K, 0.0★) · Imou Life (33.4M, 4.37★) · CameraFTP IP Camera Viewer (348K, 3.29★)]. App yếu mẫu: IP Camera Viewer (4.4M, 3.77★, ra 20 thg 1, 2021). Lỗi bị chửi nhiều nhất: ad, lỗi. Review 1-2★: [1★] thanh toán tiền 1 năm rồi mà sao không được tiền trừ rồi báo ok qua gmail rồi sao ko dc app này lỗi à adm xem lại sửa lỗi | [1★] Trải nghiệm tệ hại với ưng dụng này, TRả tiền gói trọn đời rồi nhưng dùng qua app trên tivi Androi Tv chỉ xem được 1 camera, còn lại không xem được,,, | [1★] Đã mua premium rồi mà vẫn còn cứ đòi mua pro | [1★] cứ kết nối hoài ko dc (…) hơn 1 tháng á(...) | [2★] biling don't worry my children can't get no avail",
-      "url": "https://play.google.com/store/apps/details?id=com.kapron.ap.aicamview.tv",
-      "engagement_score": 97.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "head_keyword": "xem camera ip",
-        "wall_count": 0,
-        "top6_demand": 106676298,
-        "avg_top6_score": 3.69,
-        "app_id": "com.kapron.ap.aicamview.tv",
-        "top_pain_terms": [
-          "ad",
-          "lỗi"
-        ]
-      }
-    },
-    {
-      "id": "377f888fd01fb63f9ed3",
-      "source_bot": "store_clone_bot",
-      "source_name": "Play Tường Yếu 0/6 (US)",
-      "signal_type": "broken_wall_goldmine",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[TƯỜNG 0/6 | Cầu 38.2M | US] 'screen translator' — Bubble Screen Translate",
-      "summary": "XÁC MINH KHE HỞ THẬT (US) cho từ khóa gốc 'screen translator': Tường Top 6 CHỈ CÓ 0/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.32★, NHƯNG TỔNG CẦU RẤT LỚN: 38.2M lượt tải! Top 5 thực tế màn hình đầu: [Translate On Screen (12.8M, 4.38★) · Instant Translate On Screen (6.8M, 4.39★) · Bubble Screen Translate (8.2M, 4.2★) · Screen Translate (68K, 4.38★) · Gaminik: Auto Screen Translate (787K, 4.37★)]. App yếu mẫu: Bubble Screen Translate (8.2M, 4.2★, ra Apr 27, 2018). Lỗi bị chửi nhiều nhất: ad, ads, offline, lag, doesn't work, greedy. Review 1-2★: [1★] The app is impossible. It includes ads for every click, lags, takes a long time to scan, and the translation is rather unclear and terrible. | [1★] Waste of money Can even start to download the offline language for speed translation. | [1★] not user friendly. doesn't actually translate in real time unless you purchase pro version. otherwise it sits on screen as a circle you keep clicking on trying to get to do the one thing it's for. did work brie | [1★] the worst not useful for manhwas i read | [1★] Unintuitive, want to all apps screen access, full of advertisement | [1★] bruh how do you even use this app",
-      "url": "https://play.google.com/store/apps/details?id=com.niven.translator",
-      "engagement_score": 97.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "head_keyword": "screen translator",
-        "wall_count": 0,
-        "top6_demand": 38277772,
-        "avg_top6_score": 4.33,
-        "app_id": "com.niven.translator",
-        "top_pain_terms": [
-          "ad",
-          "offline",
-          "ads",
-          "lag",
-          "need",
-          "doesn't work"
-        ]
-      }
     }
   ],
   "runs": [
+    {
+      "id": 9,
+      "run_date": "2026-12-24T05:20:42Z",
+      "bots_run": "store,webext,pain,launch,radar",
+      "signals_fetched": 55,
+      "signals_new": 15,
+      "ideas_created": 5,
+      "status": "ok",
+      "notes": ""
+    },
     {
       "id": 8,
       "run_date": "2026-12-23T05:12:50Z",

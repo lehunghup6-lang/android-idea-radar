@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24 05:20 UTC",
+  "generated_at": "2026-12-25 05:01 UTC",
   "version": "v4-wall-killer",
   "stats": {
-    "total_ideas": 82,
-    "passed_ideas": 74,
-    "blocked_walls": 8,
-    "android_open": 47,
-    "chrome_ext": 20,
+    "total_ideas": 87,
+    "passed_ideas": 77,
+    "blocked_walls": 10,
+    "android_open": 49,
+    "chrome_ext": 21,
     "web_ideas": 12,
     "top_score": 93,
     "total_signals": 200
@@ -54,6 +54,51 @@
         "tiktok shop analytics",
         "dropshipping tool",
         "profit calculator"
+      ]
+    },
+    {
+      "id": "ee7082427bc5c02a9c",
+      "title": "Shopee Save Plus",
+      "tagline": "Tiện ích Chrome tải ảnh và video sản phẩm Shopee tốc độ cao, không lỗi.",
+      "platform": "Chrome Extension",
+      "opportunity_type": "Chrome Extension",
+      "market": "Việt Nam",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (VN)",
+      "source_url": "https://chromewebstore.google.com/detail/giaeafdicekjpckngfbdnehblmamlhpa",
+      "pain_summary": "Người bán hàng và dropshipper cần tải ảnh/video gốc từ Shopee để đăng lại nhưng các tool hiện tại trên Chrome Store thường xuyên bị lỗi, quảng cáo bẩn hoặc không tải được video chất lượng cao.",
+      "clone_strategy": "Tối ưu UI/UX đơn giản, chỉ tập trung vào 2 nút: 'Tải tất cả ảnh' và 'Tải video'. SEO từ khóa 'tải ảnh shopee' trên Chrome Store.",
+      "monetization_model": "Freemium (Giới hạn số lần tải/ngày) hoặc Affiliate link sản phẩm",
+      "tech_stack": "JavaScript, Chrome Extension API",
+      "risks": "Shopee thay đổi cấu trúc DOM, cần update extension thường xuyên.",
+      "competition_level": "Chrome Ext (Tường 1/6)",
+      "competition_proof": "Chrome Web Store 'shopee': 1,155 đánh giá, chỉ 1/6 extension mạnh ≥4.6★ → Dễ lên Top hơn CH Play rất nhiều.",
+      "score_total": 91,
+      "score_pain": 18,
+      "score_money": 16,
+      "score_mvp": 20,
+      "score_competition": 19,
+      "score_clone": 18,
+      "created_at": "2026-12-25T05:01:48Z",
+      "updated_at": "2026-12-25T05:01:48Z",
+      "source_signal_ids": [
+        "877227791140aaea8606"
+      ],
+      "customer_quotes": [
+        "Tool cũ hay bị lỗi không tải được video",
+        "Cần tải nhanh cả album ảnh sản phẩm"
+      ],
+      "mvp_features": [
+        "Tải tất cả ảnh sản phẩm",
+        "Tải video sản phẩm",
+        "Tự động đổi tên file theo mã sản phẩm",
+        "Tải ảnh bìa"
+      ],
+      "aso_seo_keywords": [
+        "shopee",
+        "tải ảnh shopee",
+        "download shopee",
+        "shopee image downloader"
       ]
     },
     {
@@ -2205,6 +2250,51 @@
       ]
     },
     {
+      "id": "24579075a80c926cd5",
+      "title": "Hypic Pro Editor",
+      "tagline": "Trình chỉnh sửa ảnh AI chuyên nghiệp, nhẹ, không lag cho Android.",
+      "platform": "iOS -> Android Port",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (77,490★)",
+      "source_url": "https://apps.apple.com/vn/app/hypic-photo-editor-ai-art/id1644042837?uo=2",
+      "pain_summary": "Người dùng Android cần app chỉnh ảnh AI chất lượng như iOS nhưng các app hiện tại trên Android quá nặng, nhiều quảng cáo hoặc bị lỗi crash (1.47★).",
+      "clone_strategy": "Tập trung vào 3 tính năng AI cốt lõi (xóa nền, tăng nét, tạo avatar) với tốc độ xử lý nhanh. ASO tập trung vào từ khóa 'chỉnh ảnh AI'.",
+      "monetization_model": "Subscription (Pro features) hoặc IAP",
+      "tech_stack": "Kotlin/Java với OpenCV hoặc TensorFlow Lite",
+      "risks": "Cạnh tranh cao từ các app lớn, cần tập trung vào sự mượt mà (performance).",
+      "competition_level": "Cửa mở vừa (Tường 2/6 ≥4.5★)",
+      "competition_proof": "Gõ 'chỉnh ảnh' (VN): 2/6 app ≥4.5★ (TB 3.87★), tổng cầu Top 6 đạt 3027.8M tải: [Hypic - Photo Editor & AI Art (137.8M, 1.47★) · Meitu Chỉnh ảnh Flash và video (145.9M, 4.62★) · EPIK - AI Chỉnh ảnh và video (80.1M, 4.37★) · Picsart: Chỉnh Ảnh & Video (1455.1M, 3.72★) · Trình chỉnh sửa ảnh - Polish (333.9M, 4.89★)].",
+      "score_total": 85,
+      "score_pain": 17,
+      "score_money": 19,
+      "score_mvp": 15,
+      "score_competition": 16,
+      "score_clone": 18,
+      "created_at": "2026-12-25T05:01:48Z",
+      "updated_at": "2026-12-25T05:01:48Z",
+      "source_signal_ids": [
+        "b451ef86b592addd8d65"
+      ],
+      "customer_quotes": [
+        "App crash liên tục",
+        "Quảng cáo quá nhiều không dùng được"
+      ],
+      "mvp_features": [
+        "Xóa nền AI",
+        "Tăng độ nét ảnh",
+        "Bộ lọc màu aesthetic",
+        "Xuất ảnh không watermark"
+      ],
+      "aso_seo_keywords": [
+        "chỉnh ảnh",
+        "sửa ảnh",
+        "ai photo editor",
+        "xóa nền"
+      ]
+    },
+    {
       "id": "1026036f07462887fc",
       "title": "Long Chau Health",
       "tagline": "Ứng dụng tra cứu thuốc và tư vấn dược sĩ nhanh chóng, ổn định cho người dùng Android.",
@@ -2876,6 +2966,51 @@
       ]
     },
     {
+      "id": "424b4de3ff8addfb95",
+      "title": "Drone Live Stream",
+      "tagline": "Công cụ livestream drone trực tiếp từ điện thoại, không cần máy tính.",
+      "platform": "Android App",
+      "opportunity_type": "Bọc Tool / Nhu Cầu Mới",
+      "market": "Global + VN",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "source_url": "https://www.producthunt.com/products/dji-live-bridge",
+      "pain_summary": "Người chơi drone muốn livestream lên Facebook/YouTube nhưng các app hiện tại rất phức tạp, yêu cầu kết nối máy tính hoặc phần cứng cồng kềnh.",
+      "clone_strategy": "Làm app Android đơn giản, kết nối trực tiếp với drone qua WiFi/USB, stream thẳng lên RTMP server. SEO từ khóa 'drone live'.",
+      "monetization_model": "IAP (mở khóa livestream chất lượng cao hoặc nhiều nền tảng)",
+      "tech_stack": "Android SDK (DJI Mobile SDK), RTMP library",
+      "risks": "Phụ thuộc vào SDK của hãng drone (DJI).",
+      "competition_level": "Khe hở thật (Tường 0/6 ≥4.5★)",
+      "competition_proof": "XÁC MINH TƯỜNG YẾU — Gõ 'drone live' (VN) chỉ có 0/6 app đạt ≥4.5★ (TB 4.38★), tổng cầu Top 6 đạt 6.0M tải: [Stream My Drone: Live for DJI (202, 0.0★) · Livestream for DJI Drones (1K, 0.0★) · DRONE-UAV (76K, 0.0★) · Drone Camera Stream Live Feed (33K, 0.0★) · Drone Forecast: UAV, DJI Fly (3.9M, 4.47★)].",
+      "score_total": 83,
+      "score_pain": 16,
+      "score_money": 17,
+      "score_mvp": 14,
+      "score_competition": 19,
+      "score_clone": 17,
+      "created_at": "2026-12-25T05:01:48Z",
+      "updated_at": "2026-12-25T05:01:48Z",
+      "source_signal_ids": [
+        "e08358bf3a8238ea6d70"
+      ],
+      "customer_quotes": [
+        "Muốn live drone mà không cần laptop",
+        "App hiện tại quá khó dùng"
+      ],
+      "mvp_features": [
+        "Kết nối drone DJI",
+        "Livestream RTMP",
+        "Cấu hình độ phân giải",
+        "Ghi hình local"
+      ],
+      "aso_seo_keywords": [
+        "drone live",
+        "dji live",
+        "livestream drone",
+        "drone camera"
+      ]
+    },
+    {
       "id": "a989b3be9e0d5a4751",
       "title": "Anime Video Maker",
       "tagline": "Biến kịch bản thành video anime ngắn bằng AI",
@@ -3364,6 +3499,51 @@
       ]
     },
     {
+      "id": "2319387a928fa46ca0",
+      "title": "Long Châu Helper",
+      "tagline": "App hỗ trợ tra cứu thuốc và quản lý đơn hàng Long Châu mượt mà cho Android.",
+      "platform": "iOS -> Android Port",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Việt Nam",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,243★)",
+      "source_url": "https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2",
+      "pain_summary": "App chính chủ trên Android bị người dùng đánh giá thấp (3.79★) vì lag, lỗi đăng nhập và giao diện chậm. Nhu cầu tra cứu thuốc và đặt hàng cực lớn nhưng trải nghiệm Android quá tệ.",
+      "clone_strategy": "Tập trung vào tốc độ load và tính năng tìm kiếm bằng giọng nói/chụp ảnh đơn thuốc. Tối ưu ASO để chiếm top khi người dùng tìm kiếm 'Long Châu'.",
+      "monetization_model": "Affiliate (liên kết đặt hàng) hoặc AdMob (nếu làm app tra cứu độc lập)",
+      "tech_stack": "Flutter hoặc React Native",
+      "risks": "Vấn đề bản quyền thương hiệu, cần làm dưới dạng 'Công cụ tra cứu' thay vì giả mạo app chính chủ.",
+      "competition_level": "Tường đặc (3/6 app ≥4.5★)",
+      "competition_proof": "LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'long châu' (VN) gặp ngay 3/6 app đạt ≥4.5★ (≥50K tải), TB 4.12★ (Tổng cầu 1021.7M): [Long Châu - Chuyên gia thuốc (6.2M, 3.79★) · Zalo (248.4M, 2.76★) · Pharmacity - Nhà thuốc uy tín (963K, 4.67★) · Shopee: Mua Sắm Online (125.6M, 4.14★) · Green SM: Di chuyển thuần điện (25.5M, 4.85★)].",
+      "score_total": 69,
+      "score_pain": 19,
+      "score_money": 18,
+      "score_mvp": 16,
+      "score_competition": 5,
+      "score_clone": 11,
+      "created_at": "2026-12-25T05:01:48Z",
+      "updated_at": "2026-12-25T05:01:48Z",
+      "source_signal_ids": [
+        "0e17a45d492c2bca22ba"
+      ],
+      "customer_quotes": [
+        "App hay bị văng khi thanh toán",
+        "Giao diện chậm chạp, khó tìm thuốc"
+      ],
+      "mvp_features": [
+        "Tra cứu thuốc nhanh",
+        "Quét mã vạch thuốc",
+        "Lưu đơn thuốc cá nhân",
+        "Thông báo nhắc uống thuốc"
+      ],
+      "aso_seo_keywords": [
+        "long châu",
+        "nhà thuốc",
+        "tra cứu thuốc",
+        "mua thuốc online"
+      ]
+    },
+    {
       "id": "4916cf3eaeae756d9b",
       "title": "AdGuard Safari Blocker (Android Port)",
       "tagline": "Chặn quảng cáo trình duyệt hiệu quả cho Android, bảo mật quyền riêng tư.",
@@ -3406,6 +3586,51 @@
         "adblock",
         "duyệt web nhanh",
         "bảo mật"
+      ]
+    },
+    {
+      "id": "962e4a3e7e52383da0",
+      "title": "Shift Swap Pro",
+      "tagline": "Quản lý lịch làm việc và đổi ca cho nhân viên, thay thế HotSchedules.",
+      "platform": "iOS -> Android Port",
+      "opportunity_type": "iOS Đông Khách -> Android",
+      "market": "Global (US)",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (67,448★)",
+      "source_url": "https://apps.apple.com/us/app/hotschedules/id294934058?uo=2",
+      "pain_summary": "HotSchedules là tiêu chuẩn ngành nhưng bản Android bị bỏ hoang, lỗi thời (3.5★). Người dùng cần một app hiện đại, sync lịch nhanh và thông báo đổi ca tức thì.",
+      "clone_strategy": "Tập trung vào tính năng 'Đổi ca' (Shift Swap) với giao diện hiện đại. Đánh vào thị trường nhân viên bán lẻ/nhà hàng tại Mỹ.",
+      "monetization_model": "SaaS (thu phí theo tháng/người dùng)",
+      "tech_stack": "React Native, Firebase",
+      "risks": "Cần tích hợp với hệ thống quản lý của chủ doanh nghiệp.",
+      "competition_level": "Tường đặc (5/6 app ≥4.5★)",
+      "competition_proof": "LOẠI / CẢNH BÁO TƯỜNG ĐẶC — Gõ 'shift schedule' (US) gặp ngay 5/6 app đạt ≥4.5★ (≥50K tải), TB 4.74★ (Tổng cầu 20.5M): [Work Shift Calendar (13.7M, 4.68★) · Shift Calendar (since 2013) (3.3M, 4.63★) · Supershift Shift Work Calendar (2.2M, 4.83★) · NextShift - Shift Calendar (107K, 4.74★) · Shift Schedule - Work Planner (2K, 0.0★)].",
+      "score_total": 68,
+      "score_pain": 18,
+      "score_money": 19,
+      "score_mvp": 15,
+      "score_competition": 5,
+      "score_clone": 11,
+      "created_at": "2026-12-25T05:01:48Z",
+      "updated_at": "2026-12-25T05:01:48Z",
+      "source_signal_ids": [
+        "13d84ef67a116e273fd8"
+      ],
+      "customer_quotes": [
+        "App quá cũ, không nhận được thông báo đổi ca",
+        "Cần app nhanh hơn"
+      ],
+      "mvp_features": [
+        "Xem lịch làm việc",
+        "Yêu cầu đổi ca",
+        "Thông báo đẩy (Push Notification)",
+        "Đồng bộ Google Calendar"
+      ],
+      "aso_seo_keywords": [
+        "shift schedule",
+        "employee schedule",
+        "shift swap",
+        "work calendar"
       ]
     },
     {
@@ -3679,6 +3904,364 @@
     }
   ],
   "signals": [
+    {
+      "id": "f41c3366f25274040ac9",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub New (Self-hosted missing Mobile App (>100★))",
+      "signal_type": "github_wrapper_candidate",
+      "market": "US",
+      "platform_hint": "Android App",
+      "title": "[GitHub 2714★ | Swift] PycKamil/skyfall",
+      "summary": "Repo mới tạo trong 30 ngày đạt 2714★ (Swift). Topics: . Mô tả: A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
+      "url": "https://github.com/PycKamil/skyfall",
+      "engagement_score": 98.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "stars": 2714,
+        "language": "Swift",
+        "topics": [],
+        "category": "Self-hosted missing Mobile App (>100★)"
+      }
+    },
+    {
+      "id": "3dd624957c7a8b4d4623",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "GitHub New (Browser Extension / Web Utility (>40★))",
+      "signal_type": "github_wrapper_candidate",
+      "market": "US",
+      "platform_hint": "Android App",
+      "title": "[GitHub 442★ | TypeScript] dreamshiftdev/dreamshift",
+      "summary": "Repo mới tạo trong 30 ngày đạt 442★ (TypeScript). Topics: agents, ai-agent, ai-agents, android, anthropic, automation. Mô tả: Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.. Cơ hội Blue Ocean: Dự án Self-hosted mới nổi trên GitHub — đa số CHƯA CÓ APP ANDROID NATIVE (Mobile Companion Client) trên Play Store!",
+      "url": "https://github.com/dreamshiftdev/dreamshift",
+      "engagement_score": 98.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "stars": 442,
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "ai-agent",
+          "ai-agents",
+          "android",
+          "anthropic",
+          "automation",
+          "background-agents",
+          "claude"
+        ],
+        "category": "Browser Extension / Web Utility (>40★)"
+      }
+    },
+    {
+      "id": "3211b35c561a751c6653",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (53,186★)",
+      "signal_type": "ios_proven_demand_gap",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 53,186 ratings] Skylight App — Photo & Video",
+      "summary": "App iOS ĐÔNG KHÁCH #53 (US top-free): Skylight App — 53,186 ratings (4.8★), phát hành 2018-10-15. Thể loại: Photo & Video. CẦU THẬT (53,186 đánh giá iOS, 4.8★) NHƯNG CHƯA CÓ BẢN ANDROID CHÍNH CHỦ trên Play US! Mô tả: Skylight is the operating system for your family, bringing everyone’s calendars, lists, routines, and memories into one place. The Skylight App can be used to activate and manage your Skylight Calendar, Skylight Buddy and Skylight Frame.\n\nSkylight Calendar\n- Sync unlimited calendars or create events directly\n- Set recurring chores & routines to keep everyone aligned\n- Share grocery and to-do lists, plus more!\n- Earn stars and unlock Rewards for completed tasks [PLUS]\n- Build",
+      "url": "https://apps.apple.com/us/app/skylight-app/id1438779037?uo=2",
+      "engagement_score": 97.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 53186,
+        "ios_score": 4.8,
+        "release_date": "2018-10-15",
+        "play_check": {
+          "status": "missing_on_android",
+          "closest_android": "Skylight"
+        }
+      }
+    },
+    {
+      "id": "13d84ef67a116e273fd8",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (67,448★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 67,448 ratings | $2.99] HotSchedules — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #13 (US top-paid): HotSchedules | $2.99 — 67,448 ratings (4.59★), phát hành 2008-10-31. Thể loại: Business. CẦU LỚN (67,448 đánh giá iOS) NHƯNG bản Android (HotSchedules) cực tệ: 3.56★, update cuối Dec 9, 2026. Mô tả: HotSchedules is the industry's leading employee scheduling app because it’s the fastest and easiest way to manage your schedule and communicate with your team.  \n\nTeam members love it because they can swap, pick-up or release shifts with one click. Work-life balance is easily managed with automatic shift pick ups when you want more hours, and time off requests for when you don’t.  Calendar sync and notifications keep your Schedules and the roster automatically updated to your",
+      "url": "https://apps.apple.com/us/app/hotschedules/id294934058?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 67448,
+        "ios_score": 4.59,
+        "release_date": "2008-10-31",
+        "play_check": {
+          "status": "exists",
+          "android_title": "HotSchedules",
+          "android_id": "com.tdr3.hs.android",
+          "android_score": 3.56,
+          "real_installs": 1506867,
+          "months_since_update": 0.5,
+          "last_updated": "Dec 9, 2026"
+        }
+      }
+    },
+    {
+      "id": "dd23964f7abfb1f0a850",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store US (36,469★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 36,469 ratings] frenzy - friends only — Utilities",
+      "summary": "App iOS ĐÔNG KHÁCH #2 (US top-free): frenzy - friends only — 36,469 ratings (4.8★), phát hành 2025-12-12. Thể loại: Utilities. CẦU LỚN (36,469 đánh giá iOS) NHƯNG bản Android (frenzy - friends only) cực tệ: 3.0★, update cuối N/A. Mô tả: Frenzy is the free social app ONLY for your BFFs.\n\nShare pics, create your digital scrapbook, raise virtual pets, play daily games and much more.\n\nNo followers. No algorithm. No strangers. Just your bffs.\n\nSHARE REAL MOMENTS\n- Share moments with friends-only snaps and a friends-only feed\n- Capture unfiltered moments\n\nDAILY CHECK-INS WITH FRIENDS\n- Raise a virtual pet with your BFF\n- Track how much water you drink with friends\n- Daily fit check in your private group\n\nDIGITAL S",
+      "url": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 36469,
+        "ios_score": 4.8,
+        "release_date": "2025-12-12",
+        "play_check": {
+          "status": "exists",
+          "android_title": "frenzy - friends only",
+          "android_id": "com.keitamorlaye.orbitrush",
+          "android_score": 3.0,
+          "real_installs": 33271,
+          "months_since_update": null,
+          "last_updated": ""
+        }
+      }
+    },
+    {
+      "id": "f35ca3af1a40451c97da",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,253★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 23,253 ratings] Viettel Tammi — Business",
+      "summary": "App iOS ĐÔNG KHÁCH #1 (VN top-free): Viettel Tammi — 23,253 ratings (2.95★), phát hành 2026-04-15. Thể loại: Business. CẦU LỚN (23,253 đánh giá iOS) NHƯNG bản Android (Viettel Tammi) cực tệ: 3.12★, update cuối 23 thg 12, 2026. Mô tả: Chào mừng bạn đến với Tammi – người bạn đồng hành số giúp cuộc sống của bạn và gia đình trở nên nhẹ nhàng, hài hòa hơn. Chỉ với một ứng dụng, bạn có thể trải nghiệm đầy đủ những nhu cầu, tiện ích dịch vụ thiết yếu của đời sống. Chúng tôi tin rằng công nghệ chỉ thực sự có ý nghĩa khi giúp bạn tiết kiệm thời gian cho những việc quan trọng nhất. \nTammi được thiết kế với giao diện tinh giản, dễ sử dụng cho mọi thành viên trong nhà: \n• Viễn thông thông minh: Quản lý, chia sẻ gói c",
+      "url": "https://apps.apple.com/vn/app/viettel-tammi/id6749427319?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 23253,
+        "ios_score": 2.95,
+        "release_date": "2026-04-15",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Viettel Tammi",
+          "android_id": "com.viettel.appviettel",
+          "android_score": 3.12,
+          "real_installs": 14060909,
+          "months_since_update": 0.0,
+          "last_updated": "23 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "b451ef86b592addd8d65",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (77,490★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 77,490 ratings] Hypic - Photo Editor & AI Art — Photo & Video",
+      "summary": "App iOS ĐÔNG KHÁCH #47 (VN top-free): Hypic - Photo Editor & AI Art — 77,490 ratings (4.35★), phát hành 2022-11-07. Thể loại: Photo & Video. CẦU LỚN (77,490 đánh giá iOS) NHƯNG bản Android (Hypic - Photo Editor & AI Art) cực tệ: 1.47★, update cuối 24 thg 12, 2026. Mô tả: Transform Your Photos with the Power of AI – Say Hello to Hypic!\n\nReady to turn everyday selfies into stunning masterpieces? Hypic is your all-in-one photo editor designed to elevate your pictures with the magic of AI. Whether you're going for artsy, aesthetic, or just ultra-polished, Hypic has everything you need.\n\nWhy You’ll Love Hypic:\nAI Magic in a Tap\nTurn photos into artwork instantly. Remove backgrounds, generate avatars, cartoon yourself, or enhance image quality — al",
+      "url": "https://apps.apple.com/vn/app/hypic-photo-editor-ai-art/id1644042837?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 77490,
+        "ios_score": 4.35,
+        "release_date": "2022-11-07",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Hypic - Photo Editor & AI Art",
+          "android_id": "com.xt.retouchoversea",
+          "android_score": 1.47,
+          "real_installs": 137820346,
+          "months_since_update": 0.0,
+          "last_updated": "24 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "0e17a45d492c2bca22ba",
+      "source_bot": "store_clone_bot",
+      "source_name": "App Store VN (23,243★)",
+      "signal_type": "ios_proven_weak_android",
+      "market": "VN",
+      "platform_hint": "iOS->Android Port",
+      "title": "[iOS 23,243 ratings] Long Châu - Chuyên gia thuốc — Medical",
+      "summary": "App iOS ĐÔNG KHÁCH #49 (VN top-free): Long Châu - Chuyên gia thuốc — 23,243 ratings (4.5★), phát hành 2021-09-16. Thể loại: Medical. CẦU LỚN (23,243 đánh giá iOS) NHƯNG bản Android (Long Châu - Chuyên gia thuốc) cực tệ: 3.79★, update cuối 18 thg 12, 2026. Mô tả: FPT Long Châu - Thuốc & Sức khỏe \r\nChào mừng bạn đến với FPT Long Châu – Ứng dụng chăm sóc sức khỏe toàn diện cho cả gia đình.\r\nTải App ngay để an tâm sống khỏe với các tiện ích vượt trội:\r\n1.  TÌM SẢN PHẨM & TƯ VẤN DỄ DÀNG\r\n  • Chat với Dược sĩ: Chụp hình đơn hàng hoặc sản phẩm gửi ngay cho Dược sĩ để được tư vấn chính xác và tìm đúng sản phẩm bạn cần.\r\n  • Mua sắm đa dạng: Hàng ngàn sản phẩm Thực phẩm chức năng, Dược mỹ phẩm & Thiết bị y tế chính hãng.\r\n2. TIÊM CHỦNG LONG C",
+      "url": "https://apps.apple.com/vn/app/long-ch%C3%A2u-chuy%C3%AAn-gia-thu%E1%BB%91c/id1586071844?uo=2",
+      "engagement_score": 94.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "ios_ratings_count": 23243,
+        "ios_score": 4.5,
+        "release_date": "2021-09-16",
+        "play_check": {
+          "status": "exists",
+          "android_title": "Long Châu - Chuyên gia thuốc",
+          "android_id": "vn.frt.longchau.app",
+          "android_score": 3.79,
+          "real_installs": 6181073,
+          "months_since_update": 0.2,
+          "last_updated": "18 thg 12, 2026"
+        }
+      }
+    },
+    {
+      "id": "877227791140aaea8606",
+      "source_bot": "web_ext_bot",
+      "source_name": "Chrome Web Store (VN)",
+      "signal_type": "chrome_extension_gap",
+      "market": "VN",
+      "platform_hint": "Chrome Extension",
+      "title": "[Chrome Ext | Tường 1/6 | 1,155 ratings] 'shopee' — Shopee Save Plus - Download Images & Videos",
+      "summary": "Chrome Web Store (VN) từ khóa 'shopee': Tổng 1,155 đánh giá trong Top 6, NHƯNG CHỈ CÓ 1/6 extension đạt ≥4.6★ (≥150 ratings) — cạnh tranh nhẹ hơn CH Play gấp nhiều lần! Top 4 thực tế: [Shopee Price Tracker & Image (4.6★, 483 ratings) · Shopee Save - Download Produ (4.4★, 657 ratings) · Shopdora-Shopee Data (5.0★, 5 ratings) · Shopee Save Plus - Download  (3.5★, 10 ratings)]. Extension mẫu để làm sạch & ngon hơn: Shopee Save Plus - Download Images & Videos (3.5★, 10 ratings) — Save Shopee Product Images & Videos.",
+      "url": "https://chromewebstore.google.com/detail/giaeafdicekjpckngfbdnehblmamlhpa",
+      "engagement_score": 92.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "query": "shopee",
+        "total_ratings": 1155,
+        "strong_ext_count": 1,
+        "target_ext": {
+          "id": "giaeafdicekjpckngfbdnehblmamlhpa",
+          "name": "Shopee Save Plus - Download Images & Videos",
+          "score": 3.5,
+          "ratings": 10,
+          "desc": "Save Shopee Product Images & Videos.",
+          "url": "https://chromewebstore.google.com/detail/giaeafdicekjpckngfbdnehblmamlhpa"
+        }
+      }
+    },
+    {
+      "id": "0ee9b592ec971c85f01c",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #1] Clips Collect",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Clips Collect. Mô tả: Chord diagrams that sync to your guitar videos Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "engagement_score": 84.5,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 1
+      }
+    },
+    {
+      "id": "e08358bf3a8238ea6d70",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #2] Stream My Drone",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Stream My Drone. Mô tả: Live stream your DJI drone from your phone, no computer Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "engagement_score": 83.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 2
+      }
+    },
+    {
+      "id": "3ea13cf6cf993571e5a3",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #4] Prismfold",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Prismfold. Mô tả: A kaleidoscope camera you play by folding your iPhone Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "engagement_score": 80.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 4
+      }
+    },
+    {
+      "id": "3748fcb3c649e55dcf98",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "iOS->Android Port",
+      "title": "[Product Hunt #5] Skylight",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Skylight. Mô tả: The best open source dynamic island for Windows, Mac & Linux Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "engagement_score": 78.5,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 5
+      }
+    },
+    {
+      "id": "6f2ed8dce0c71f13afce",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #6] PlainReq",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): PlainReq. Mô tả: Local Git-native .http API client for VS Code & Cursor Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "engagement_score": 77.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 6
+      }
+    },
+    {
+      "id": "b62bc33148644af793e2",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #7] Flights by The Weather Channel",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Flights by The Weather Channel. Mô tả: Know why your flight is late, not only that it is Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "engagement_score": 75.5,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 7
+      }
+    },
+    {
+      "id": "c5d39f00cdcd9785257a",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #8] n8n Werk",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): n8n Werk. Mô tả: Run coding agents and bots in one open-source workspace Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "engagement_score": 74.0,
+      "collected_at": "2026-12-25T05:01:28Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 8
+      }
+    },
     {
       "id": "d0b8b925d51e9730fb25",
       "source_bot": "store_clone_bot",
@@ -4042,7 +4625,7 @@
       "collected_at": "2026-12-23T05:12:08Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 7834,
+        "stars": 9997,
         "language": "C",
         "topics": [
           "blood",
@@ -4434,6 +5017,23 @@
       }
     },
     {
+      "id": "ae69f6a8371c5eeb2ead",
+      "source_bot": "launch_wrapper_bot",
+      "source_name": "Product Hunt Daily",
+      "signal_type": "product_hunt_launch",
+      "market": "US",
+      "platform_hint": "Android + Web",
+      "title": "[Product Hunt #5] GPT-Ada",
+      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): ChatGPT Dot for Meetings. Mô tả: An AI meeting assistant that acts on your next steps Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
+      "url": "https://www.producthunt.com/products/openai",
+      "engagement_score": 81.5,
+      "collected_at": "2026-12-23T05:12:08Z",
+      "analyzed": 1,
+      "metadata": {
+        "rank": 3
+      }
+    },
+    {
       "id": "e52f8a4b011f0d7d3cac",
       "source_bot": "launch_wrapper_bot",
       "source_name": "Product Hunt Daily",
@@ -4448,23 +5048,6 @@
       "analyzed": 1,
       "metadata": {
         "rank": 4
-      }
-    },
-    {
-      "id": "ae69f6a8371c5eeb2ead",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #5] GPT-Ada",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): GPT-Ada. Mô tả: OpenAI's new frontier model for chips, code and robots Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/openai",
-      "engagement_score": 78.5,
-      "collected_at": "2026-12-23T05:12:08Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 5
       }
     },
     {
@@ -4563,7 +5146,7 @@
       "collected_at": "2026-12-22T05:54:09Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 3584,
+        "stars": 3945,
         "language": "Python",
         "topics": [
           "ai-agent",
@@ -4970,7 +5553,7 @@
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 4220,
+        "stars": 4235,
         "language": "Rust",
         "topics": [],
         "category": "CLI/Media/OCR tools (>100★)"
@@ -4990,7 +5573,7 @@
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 1938,
+        "stars": 1936,
         "language": "Unknown",
         "topics": [
           "ai-image-generator-free",
@@ -5013,7 +5596,7 @@
       "collected_at": "2026-12-21T04:33:05Z",
       "analyzed": 1,
       "metadata": {
-        "stars": 469,
+        "stars": 472,
         "language": "JavaScript",
         "topics": [
           "ai-native",
@@ -6048,7 +6631,7 @@
       "analyzed": 1,
       "metadata": {
         "query": "subtitle translator",
-        "total_ratings": 459,
+        "total_ratings": 460,
         "strong_ext_count": 0,
         "target_ext": {
           "id": "oflioiciloahhlekagfajdkigboemklf",
@@ -6098,8 +6681,8 @@
       "metadata": {
         "head_keyword": "in bill bluetooth",
         "wall_count": 2,
-        "top6_demand": 7305342,
-        "avg_top6_score": 4.26,
+        "top6_demand": 9885312,
+        "avg_top6_score": 4.1,
         "app_id": "com.metris.xposed.bluetoothToolkitFree",
         "top_pain_terms": []
       }
@@ -6473,8 +7056,8 @@
       "metadata": {
         "head_keyword": "dịch màn hình",
         "wall_count": 1,
-        "top6_demand": 48859856,
-        "avg_top6_score": 4.36,
+        "top6_demand": 49020537,
+        "avg_top6_score": 4.35,
         "app_id": "com.recognize_text.translate.screen",
         "top_pain_terms": [
           "quảng cáo",
@@ -6500,7 +7083,7 @@
       "metadata": {
         "head_keyword": "tra cứu phạt nguội",
         "wall_count": 1,
-        "top6_demand": 7953046,
+        "top6_demand": 7986270,
         "avg_top6_score": 4.5,
         "app_id": "com.ots.c08.vnetraffic",
         "top_pain_terms": [
@@ -6517,7 +7100,7 @@
       "market": "US",
       "platform_hint": "Android",
       "title": "[TƯỜNG 1/6 | Cầu 1.7M | US] 'receipt maker' — Receipt Maker - Sign & Send",
-      "summary": "XÁC MINH KHE HỞ THẬT (US) cho từ khóa gốc 'receipt maker': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.18★, NHƯNG TỔNG CẦU RẤT LỚN: 1.7M lượt tải! Top 5 thực tế màn hình đầu: [Receipt Maker - Sign & Send (906K, 3.85★) · Receipt Maker (232K, 4.07★) · Receipt Maker - Generate Bills (37K, 4.65★) · Invoice & Receipt Maker (473K, 4.69★) · Receipt Maker - Invoice & Bill (2K, 0.0★)]. App yếu mẫu: Receipt Maker - Sign & Send (906K, 3.85★, ra Apr 8, 2022). Lỗi bị chửi nhiều nhất: ad, subscription, need, charge. Review 1-2★: [1★] I am paying subscription for this app and now I can't raise a receipt; it keeps asking for \"Member receiving\" the funds and when I insert my name it's doesn't allow me to save the receipt. I going to cancel my  | [1★] They didn't use to charge but now they do. Uninstalling! | [1★] It's good for making receipt.The problem is subscription.It should be free | [1★] who can i transfer all data to other devices, its very complicated have you any solution | [1★] oh my god, how narrow minded are the developers that they have support for only one currency? | [1★] Unable to use the signature. I need a guide to that pls",
+      "summary": "XÁC MINH KHE HỞ THẬT (US) cho từ khóa gốc 'receipt maker': Tường Top 6 CHỈ CÓ 1/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.17★, NHƯNG TỔNG CẦU RẤT LỚN: 1.7M lượt tải! Top 5 thực tế màn hình đầu: [Receipt Maker - Sign & Send (907K, 3.82★) · Receipt Maker (232K, 4.07★) · Receipt Maker - Generate Bills (38K, 4.65★) · Invoice & Receipt Maker (475K, 4.69★) · Create Receipt - Receipt Maker (12K, 3.62★)]. App yếu mẫu: Receipt Maker - Sign & Send (907K, 3.82★, ra Apr 8, 2022). Lỗi bị chửi nhiều nhất: ad, subscription, need, charge, lag. Review 1-2★: [1★] I am paying subscription for this app and now I can't raise a receipt; it keeps asking for \"Member receiving\" the funds and when I insert my name it's doesn't allow me to save the receipt. I going to cancel my  | [1★] They didn't use to charge but now they do. Uninstalling! | [1★] It's good for making receipt.The problem is subscription.It should be free | [1★] who can i transfer all data to other devices, its very complicated have you any solution | [1★] oh my god, how narrow minded are the developers that they have support for only one currency? | [1★] Unable to use the signature. I need a guide to that pls",
       "url": "https://play.google.com/store/apps/details?id=com.svgapps.android.receiptmaker",
       "engagement_score": 94.0,
       "collected_at": "2026-12-18T04:25:53Z",
@@ -6525,14 +7108,15 @@
       "metadata": {
         "head_keyword": "receipt maker",
         "wall_count": 1,
-        "top6_demand": 1732822,
-        "avg_top6_score": 4.14,
+        "top6_demand": 1669374,
+        "avg_top6_score": 4.17,
         "app_id": "com.svgapps.android.receiptmaker",
         "top_pain_terms": [
           "ad",
           "subscription",
           "need",
-          "charge"
+          "charge",
+          "lag"
         ]
       }
     },
@@ -6742,7 +7326,7 @@
       "analyzed": 1,
       "metadata": {
         "query": "facebook export",
-        "total_ratings": 727,
+        "total_ratings": 726,
         "strong_ext_count": 1,
         "target_ext": {
           "id": "pcgmeaboohehcdfhgpjccdjmoephandf",
@@ -6836,7 +7420,7 @@
       "market": "VN",
       "platform_hint": "Android",
       "title": "[TƯỜNG 2/6 | Cầu 10.7M | VN] 'lịch cắt điện' — EVN CSKH",
-      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'lịch cắt điện': Tường Top 6 CHỈ CÓ 2/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.33★, NHƯNG TỔNG CẦU RẤT LỚN: 10.7M lượt tải! Top 5 thực tế màn hình đầu: [Lịch Cắt Điện Cả Nước (16K, 4.62★) · EVN CSKH (3.1M, 4.07★) · Lịch Vũ Trụ (11K, 4.8★) · Âm lịch Việt Nam (2.1M, 4.51★) · CalendarDC: Lịch Việt 2027 (72K, 3.32★)]. App yếu mẫu: EVN CSKH (3.1M, 4.07★, ra 19 thg 11, 2025). Lỗi bị chửi nhiều nhất: lỗi. Review 1-2★: [1★] Cài đặt ứng dụng để theo dõi số điện dùng hàng ngày mà rất nhiều ngày không hiển thị. Bên điện lực cũng không khắc phục. Cài app này cũng vô dụng .Quá chán | [1★] Cứ \"gián đoạn truyền dữ liệu\" là sao? Một trong các chức năng của app lỗi mà các nhân viên kĩ thuật cũng không khắc phục. App quá tệ. Mọi người đừng tải về làm gì cho nặng máy thêm. Tôi gỡ đây!!! | [1★] 1 tháng cúp điện 2 lần ngày chủ nhật thì tày rồi | [1★] Tệ, rất tệ. Không xem được tiền điện qua tin nhắn nữa mà phải xem trên app này,phải buộc tải app, đã kích hoạt smart OTP r mà vẫn ko liên kết khách hàng được. Đề nghị nên xem xét lại không phải 1 cá nhân bị giố | [1★] app mới cài vào được 1 ngày giờ vào app không đăng nhập được cứ đứng yên hiện lên không tri cập được máy chủ | [1★] lỗi mạng liên tục app chẳng ra gì",
+      "summary": "XÁC MINH KHE HỞ THẬT (VN) cho từ khóa gốc 'lịch cắt điện': Tường Top 6 CHỈ CÓ 2/6 app ≥4.5★ (≥50K tải), điểm TB Top 6: 4.58★, NHƯNG TỔNG CẦU RẤT LỚN: 10.7M lượt tải! Top 5 thực tế màn hình đầu: [Lịch Cắt Điện Cả Nước (16K, 4.63★) · EVN CSKH (3.2M, 4.09★) · Lịch Vũ Trụ (11K, 4.8★) · Âm lịch Việt Nam (2.2M, 4.51★) · Lịch Ta: Lịch Âm & Tử Vi AI (5K, 4.83★)]. App yếu mẫu: EVN CSKH (3.2M, 4.09★, ra 19 thg 11, 2025). Lỗi bị chửi nhiều nhất: crash, thiếu, cũ quá. Review 1-2★: [1★] app crash hoài vậy. cứ mở lên là tự tắt phải mở lại lần 2 | [1★] sao k hiện chỉ số điện theo khung giờ như app cũ, thường là 00:11, 06:12, 12:32 cho dễ xem, dễ quản lý | [1★] Tốn tiền, chẳng có thông tin gì ngoài thông báo thanh toán tiền gửi đầu tháng sau chỉ sói của tháng trước! Chỉ sói hiện tại, từ đầu tháng chẳng có, gọi tổng đài thì: Tiếp nhận phản ánh! Đánh giá mấy sao chắc to | [1★] Thông tin thiếu thốn, nghèo nàn, chữ và màu chữ hơi mờ nhạt, người khiếm thị hoặc mù màu không thể nhìn rõ, thông báo điện năng thì chung theo 1 ngày, vì sao lại thiếu cách tra cứu theo giờ, tra cứu từng giờ ho | [1★] giao diện thua ap cũ quá xa chữ nhỏ khó nhận dạng chưa nói không biết số điện tiêu thu thực hàng ngày | [1★] app này đểu quá, app EVNCPC CSKH chi tiết hơn nhiều lần",
       "url": "https://play.google.com/store/apps/details?id=com.evn.cskh.vn",
       "engagement_score": 88.0,
       "collected_at": "2026-12-18T04:25:53Z",
@@ -6844,11 +7428,13 @@
       "metadata": {
         "head_keyword": "lịch cắt điện",
         "wall_count": 2,
-        "top6_demand": 10654574,
-        "avg_top6_score": 4.33,
+        "top6_demand": 10716197,
+        "avg_top6_score": 4.58,
         "app_id": "com.evn.cskh.vn",
         "top_pain_terms": [
-          "lỗi"
+          "crash",
+          "thiếu",
+          "cũ quá"
         ]
       }
     },
@@ -7599,8 +8185,8 @@
       "metadata": {
         "head_keyword": "chấm công",
         "wall_count": 2,
-        "top6_demand": 1029707,
-        "avg_top6_score": 4.32,
+        "top6_demand": 1019368,
+        "avg_top6_score": 4.61,
         "app_id": "vn.greenapp.worktrack",
         "top_pain_terms": [
           "lỗi",
@@ -7885,365 +8471,19 @@
           "notification"
         ]
       }
-    },
-    {
-      "id": "d563db7fe1cf6924e3b9",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #5] Paradev Cloud",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Paradev Cloud. Mô tả: Run your coding agents in cloud workspaces Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/superset-5",
-      "engagement_score": 78.5,
-      "collected_at": "2026-12-17T05:02:01Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 5
-      }
-    },
-    {
-      "id": "a6cd8951bcbe73e89d0f",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #6] Cap Table by Lovie",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Cap Table by Lovie. Mô tả: Your cap table, MCP first. Built from the SAFEs you signed. Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/captable-by-lovie",
-      "engagement_score": 77.0,
-      "collected_at": "2026-12-17T05:02:01Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 6
-      }
-    },
-    {
-      "id": "5cb64c2cf00110b156ea",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #7] AIDesigner Desktop",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): AIDesigner Desktop. Mô tả: A design canvas your AI agents can work on Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/aidesigner",
-      "engagement_score": 75.5,
-      "collected_at": "2026-12-17T05:02:01Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 7
-      }
-    },
-    {
-      "id": "f02311c948950e350530",
-      "source_bot": "launch_wrapper_bot",
-      "source_name": "Product Hunt Daily",
-      "signal_type": "product_hunt_launch",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[Product Hunt #8] Zots",
-      "summary": "Sản phẩm mới ra mắt trên Product Hunt (chưa phổ biến trên Android): Zots. Mô tả: The agent-to-agent layer for your coding agents Discussion | Link. Đánh giá cơ hội làm bản Android offline/gọn nhẹ hoặc WebApp/PWA miễn phí cho thị trường VN & Global.",
-      "url": "https://www.producthunt.com/products/zots",
-      "engagement_score": 74.0,
-      "collected_at": "2026-12-17T05:02:01Z",
-      "analyzed": 1,
-      "metadata": {
-        "rank": 8
-      }
-    },
-    {
-      "id": "a9dd6bac19c1c2f0dae2",
-      "source_bot": "demand_radar_bot",
-      "source_name": "Google Trends VN",
-      "signal_type": "trends_spike",
-      "market": "VN",
-      "platform_hint": "Android + Web",
-      "title": "[Google Trends Tech/Utility VN] Từ khóa tăng vọt hôm nay",
-      "summary": "Xu hướng tìm kiếm công cụ/tiện ích đang tăng mạnh: tết dương lịch (1000+) | bảo hiểm (1000+)",
-      "url": "https://trends.google.com/trending?geo=VN",
-      "engagement_score": 72.0,
-      "collected_at": "2026-12-17T05:02:01Z",
-      "analyzed": 1,
-      "metadata": {
-        "matched_tech_trends": [
-          "iphone duo (200+)"
-        ]
-      }
-    },
-    {
-      "id": "dcb8ff65a0468fb01b63",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/androidapps",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/androidapps] Looking for free, offline whisper app",
-      "summary": "Người dùng trên r/androidapps đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (1 pts, 0 bình luận). Tín hiệu: looking for, recommend, offline, android. Nội dung gốc: I'm looking for a free offline android APK that runs a native instace of whisper that would allow me to dictate a text/search query like the built in options for Google keyboard. Anyone have any recommendations? It needs to be able to integrate with my keyboard/ replace my keyboard app.",
-      "url": "https://www.reddit.com/r/androidapps/comments/1ymcdar/looking_for_free_offline_whisper_app/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "androidapps",
-        "upvotes": 2,
-        "comments": 8,
-        "matched_signals": [
-          "looking for",
-          "recommend",
-          "offline",
-          "android"
-        ]
-      }
-    },
-    {
-      "id": "02580a59f7036f5ef584",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/androidapps",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/androidapps] Is there an android app that can transfer files from internal to sd card silently?",
-      "summary": "Người dùng trên r/androidapps đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (10 pts, 20 bình luận). Tín hiệu: looking for, android. Nội dung gốc: My mom's internal storage of her phone has too many files. Transferring them one by one through windows and even through robocopy will take a lot of time. Moving only 100 files takes 3-4 hours. She has 8000 files.\n\nWhat I am looking for is an app that can do it inside the phone directly and in the background so that it still runs even when she's using or not her phone.",
-      "url": "https://www.reddit.com/r/androidapps/comments/1ym6wed/is_there_an_android_app_that_can_transfer_files/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "androidapps",
-        "upvotes": 10,
-        "comments": 20,
-        "matched_signals": [
-          "looking for",
-          "android"
-        ]
-      }
-    },
-    {
-      "id": "e8fb9b82ca822c1ac15f",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/androidapps",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/androidapps] Offline Music Player App with Apple Music UI",
-      "summary": "Người dùng trên r/androidapps đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (9 pts, 30 bình luận). Tín hiệu: looking for, offline. Nội dung gốc: I've been looking for an offline music player application that can handle lossy as well as lossless formats. I'd prefer the app having a UI as close to Apple Music as possible (since it's most pleasing to look at imho), but I'm open to any suggestions.\n\nThe app should strictly be offline but I wouldn't mind a few online features like word-by-word lyrics or Apple Music's animated artwork/Spotify canvas. Not looking for a YTM client since I'm already using bitchord.\n\nSome players that I've tried: poweramp, musicolet, oto music, pixel player",
-      "url": "https://www.reddit.com/r/androidapps/comments/1yljhxi/offline_music_player_app_with_apple_music_ui/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "androidapps",
-        "upvotes": 9,
-        "comments": 30,
-        "matched_signals": [
-          "looking for",
-          "offline"
-        ]
-      }
-    },
-    {
-      "id": "ad29ab1e68cf809a0c0d",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/somebodymakethis",
-      "signal_type": "reddit_missing_app_request",
-      "market": "US",
-      "platform_hint": "Android + Web",
-      "title": "[r/somebodymakethis] An open concept for an AI-powered problem-solving platform. Would you use something like this?",
-      "summary": "Người dùng trên r/somebodymakethis đang trực tiếp hỏi tìm hoặc yêu cầu tạo app cho nhu cầu chưa được đáp ứng. (0 pts, 6 bình luận). Tín hiệu: looking for, recommend, willing to pay, automatically, missing. Nội dung gốc: # Cognitive Architect\n\n# A Concept, Not a Specification\n\nThis document describes a concept, not a technical specification or a business plan.\n\nThe idea is open. Do whatever you want with it. Build it as described, implement only parts of it, take the underlying idea and develop it in your own way.\n\nI'm not looking for a partner, investor, or contractor. I'm not trying to sell this idea or retain control over it. I simply want to use a product like this, and I'm willing to pay for it just like any other user.\n\nIf you're already building something similar, please share a link so I can try your product.\n\nThe product name, internal logic, prompt engineering, implementation details, monetization, business logic, technical requirements, metrics, LLM context retention and dialogue management, as well as any other questions or hypotheses mentioned or left unexplored in this document, are entirely up to the developer.\n\n# Cognitive Architect\n\n# Project Idea\n\nI want everyone who is interested to have access to a tool for developing their thinking skills, finding solutions to their own problems, and connecting with people they would enjoy thinking and working with.\n\nOr, to put it more accurate",
-      "url": "https://www.reddit.com/r/SomebodyMakeThis/comments/1yiic65/an_open_concept_for_an_aipowered_problemsolving/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "somebodymakethis",
-        "upvotes": 0,
-        "comments": 6,
-        "matched_signals": [
-          "looking for",
-          "recommend",
-          "willing to pay",
-          "automatically",
-          "missing"
-        ]
-      }
-    },
-    {
-      "id": "990e63cbf98f0f5b6948",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/tasker",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/tasker] HELP? DEV. OR ANYONE?",
-      "summary": "Người dùng trên r/tasker đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (1 pts, 3 bình luận). Tín hiệu: notification, tasker, android. Nội dung gốc: Hi João/ANYONE,\n\nI'm using Tasker and AutoNotification to intercept Blink camera motion notifications and mirror their snapshot images to my Galaxy Watch using AutoWear.\n\nMy problem is that %animagesbig(1) always returns the same content URI: content://com.joaomgcd.autonotification/com.immediasemi.android.blink\\_0\n\nBlink generates new motion snapshots, but AutoNotification keeps providing the old image when that same URI is reused.\n\nI've confirmed that clearing AutoNotification's cache temporarily fixes the problem. The next motion notification displays the correct new image, but subsequent notifications return the old image again.\n\nIs there a way to force AutoNotification to refresh or invalidate the cached image associated with this URI?\n\nAlternatively, is there another variable or method to retrieve the actual latest notification image without using the cached reference?\n\nThank you in advance!",
-      "url": "https://www.reddit.com/r/tasker/comments/1ylixv2/help_dev_or_anyone/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "tasker",
-        "upvotes": 1,
-        "comments": 3,
-        "matched_signals": [
-          "notification",
-          "tasker",
-          "android"
-        ]
-      }
-    },
-    {
-      "id": "46f57f5d27f543aca64c",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/tasker",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/tasker] Use a Physical Wall Switch to Control a Smart Light with Shelly + Tasker (No Home Assistant!)",
-      "summary": "Người dùng trên r/tasker đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (10 pts, 0 bình luận). Tín hiệu: trigger, tasker, android. Nội dung gốc: I recently figured out a simple way to solve this problem, and thought I'd share it with the community in case it helps someone else.\n\nWhen I bought my [Yeelight smart ceiling light](https://he.aliexpress.com/item/1005009452805123.html), I didn't realize that I would practically lose the ability to use my wall switch.\n\nThe problem is simple: turning off a smart light using a regular wall switch cuts its power completely, meaning you can't control it with the remote until you turn the wall switch back on.\n\nI really like being able to adjust brightness and color, but controlling everything only through the remote was frustrating.\n\nAbout a year ago, I bought a [Shelly](https://he.aliexpress.com/item/1005008678828872.html) smart relay, hoping to solve this. For regular lights, it works great: you can control the light from both your phone and the physical wall switch.\n\nBut smart lights are different. You want to keep their power permanently ON and use the wall switch to trigger commands instead of cutting the power. This usually requires something like Home Assistant to receive the switch event and control the smart light.\n\nI didn't have Home Assistant and didn't want to set up a serve",
-      "url": "https://www.reddit.com/r/tasker/comments/1ylga9t/use_a_physical_wall_switch_to_control_a_smart/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "tasker",
-        "upvotes": 10,
-        "comments": 0,
-        "matched_signals": [
-          "trigger",
-          "tasker",
-          "android"
-        ]
-      }
-    },
-    {
-      "id": "aacc24fbffdd02793ed1",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/tasker",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/tasker] [Project Share] Automatic ADB WiFi Setup & Connection - Tasker + LADB Binaries Only - No LADB App or Third-Party Apps Required",
-      "summary": "Người dùng trên r/tasker đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (28 pts, 21 bình luận). Tín hiệu: one-time, automate, automatically, trigger, notification, tasker. Nội dung gốc: ### A standalone, Tasker-based implementation of the LADB ADB workflow, using its native binaries and Android APIs to automate ADB Wireless Debugging and establish an ADB WiFi connection.\n\nThis Tasker project automates the process of enabling ADB over WiFi using standalone LADB binaries directly from Tasker.\n\nThe main purpose is to **grant Tasker ADB WiFi access without requiring any third-party applications**.\n\n### Features\n\n- ADB WiFi status check: Detects whether Tasker already has ADB WiFi access and exits immediately if access is already granted.\n- WiFi network verification: Checks the currently connected WiFi network using Tasker's native Test Net action, with automatic retries and error handling.\n- Automatic Developer Settings configuration: Enables the \"adb_wifi_enabled\" global setting and verifies that the change was successful.\n- ADB server management: Checks whether an ADB server is running, handles the existing server process, and starts a new server when necessary.\n- Pairing file verification: Checks for the required ADB pairing and authentication files in Tasker's private storage.\n- Automatic Wireless Debugging pairing: Opens Android's Wireless Debugging pairing inter",
-      "url": "https://www.reddit.com/r/tasker/comments/1yk8ohw/project_share_automatic_adb_wifi_setup_connection/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "tasker",
-        "upvotes": 28,
-        "comments": 21,
-        "matched_signals": [
-          "one-time",
-          "automate",
-          "automatically",
-          "trigger",
-          "notification",
-          "tasker"
-        ]
-      }
-    },
-    {
-      "id": "2e7956ebb3d9d12d7adb",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/tasker",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "Android",
-      "title": "[r/tasker] [Proof of Concept] Auto-Sort Newly Installed Apps by Play Store Category in Total Launcher (via Tasker)",
-      "summary": "Người dùng trên r/tasker đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (9 pts, 0 bình luận). Tín hiệu: one-time, automate, automatically, widget, tasker. Nội dung gốc: &#x200B;\n\n\\[Full Step-by-Step Self-Build Guide uiTotalLauncherManual\\\\\\](https://uitlm.com/howto/howto-sort\\\\\\_using\\\\\\_play\\\\\\_store\\\\\\_categories\\\\\\_tasker\\\\\\_integration)\n\nTotal Launcher's App Group widgets are great for tag-based app lists, but tags still need to be assigned manually whenever a new app is installed.\n\nNoticing a post by u/ParasaurPal, I put together an initial beta of a **Tasker + Total Launcher** workflow and then improved many features in this v1 Proof of Concept that automates (and documents) the whole process:\n\n\\* **Auto-Detect & Categorize:** Watches for new Play Store installs, fetches the app's official Google Play category (\\`TOOLS\\`, \\`PRODUCTIVITY\\`, \\`FINANCE\\`, etc.), and logs it automatically.\n\n\\* **Instant Alphabetical Cache:** Compiles categories and app names into sorted global variables so menus pop open instantly from any Total Launcher icon, text object, or gesture.\n\n\\* **Auto-Cleanup on Uninstall:** Detects app removals and automatically strips them from category lists.\n\n\\* **One-Time Backfill:** Includes a setup task to scan and categorize apps already installed on your phone.\n\n\\*\\*\\\\\\[Full Step-by-Step Self-Build Guide uiTotalLauncherManual",
-      "url": "https://www.reddit.com/r/tasker/comments/1yjyhps/proof_of_concept_autosort_newly_installed_apps_by/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "tasker",
-        "upvotes": 9,
-        "comments": 0,
-        "matched_signals": [
-          "one-time",
-          "automate",
-          "automatically",
-          "widget",
-          "tasker"
-        ]
-      }
-    },
-    {
-      "id": "897ba6e5e9c738a4f30d",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/shortcuts",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "iOS->Android Port",
-      "title": "[r/shortcuts] Why does this one shortcut stay here after running it when all my others do not?",
-      "summary": "Người dùng trên r/shortcuts đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (2 pts, 4 bình luận). Tín hiệu: notification, shortcut. Nội dung gốc: As the title says.  \nIt checks my calendar for any travel events within the next XX hours, displays a list of them, and creates alarms for the event I choose, shows a notification, and switches to the clock app so I can adjust my sleep timer. It’s run from the Home Screen. No other shortcut behaves in this way.   \nAnyone here have an idea why?",
-      "url": "https://www.reddit.com/r/shortcuts/comments/1yl1qnk/why_does_this_one_shortcut_stay_here_after/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "shortcuts",
-        "upvotes": 2,
-        "comments": 4,
-        "matched_signals": [
-          "notification",
-          "shortcut"
-        ]
-      }
-    },
-    {
-      "id": "eff078493de7b28596cd",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/shortcuts",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "iOS->Android Port",
-      "title": "[r/shortcuts] Claude now lets you create any iOS widget - how will use it with Shortcuts?",
-      "summary": "Người dùng trên r/shortcuts đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (365 pts, 58 bình luận). Tín hiệu: widget, shortcut, android. Nội dung gốc: This looks like it has some insane possibilities? I haven't played with it yet, but it sounds like it can be integrated with Shortcuts to do some very powerful things. \n\n>Make your own phone widgets with Claude\n\n>You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get started",
-      "url": "https://www.reddit.com/r/shortcuts/comments/1ykyett/claude_now_lets_you_create_any_ios_widget_how/",
-      "engagement_score": 100.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "shortcuts",
-        "upvotes": 365,
-        "comments": 58,
-        "matched_signals": [
-          "widget",
-          "shortcut",
-          "android"
-        ]
-      }
-    },
-    {
-      "id": "887b07190f31201eaaad",
-      "source_bot": "pain_hunter_bot",
-      "source_name": "Reddit r/shortcuts",
-      "signal_type": "reddit_automation_hack",
-      "market": "US",
-      "platform_hint": "iOS->Android Port",
-      "title": "[r/shortcuts] Automation to set daily wallpaper not applying depth effect on lock screen or blur on home screen",
-      "summary": "Người dùng trên r/shortcuts đang phải tự viết macro/script phức tạp vì CHƯA CÓ APP RIÊNG đóng gói sẵn cho nhu cầu này → Rất tiềm năng biến thành 1 app Android 1-chạm! (2 pts, 3 bình luận). Tín hiệu: automatically, shortcut, workaround. Nội dung gốc: I set up a Shortcut / automation to download the Bing daily wallpaper and apply it to my Home and Lock screen. It works fine except for two issues.\n\n\\- On the Lock screen I have it set to have depth effect for the wallpaper and clock. However when a new wallpaper is applied via the automation, only the depth effect for the image works, the clock remains overlay over the image (no depth) Then when I long press and select customize, the depth effect for the clock automatically activates without me doing anything (because it was already selected before)\n\n\\- On the Home screen I have the wallpaper set to blur, however when the automation runs and sets the new wallpaper, the blur setting is reset and I have manually long press the wallpaper and reselect blur option.\n\nDoes anyone know if there is a workaround for either of these issues? Are they a bug? Or a limitation of using automations to set wallpaper?",
-      "url": "https://www.reddit.com/r/shortcuts/comments/1ykyg1k/automation_to_set_daily_wallpaper_not_applying/",
-      "engagement_score": 99.0,
-      "collected_at": "2026-12-16T15:50:37Z",
-      "analyzed": 1,
-      "metadata": {
-        "subreddit": "shortcuts",
-        "upvotes": 2,
-        "comments": 3,
-        "matched_signals": [
-          "automatically",
-          "shortcut",
-          "workaround"
-        ]
-      }
     }
   ],
   "runs": [
+    {
+      "id": 10,
+      "run_date": "2026-12-25T05:01:48Z",
+      "bots_run": "store,webext,pain,launch,radar",
+      "signals_fetched": 52,
+      "signals_new": 16,
+      "ideas_created": 5,
+      "status": "ok",
+      "notes": ""
+    },
     {
       "id": 9,
       "run_date": "2026-12-24T05:20:42Z",
